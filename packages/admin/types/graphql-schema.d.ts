@@ -1853,6 +1853,11 @@ export type ChildEntity = {
    */
   canManageAccess: AuthorizationResult;
   /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
+  /**
    * Whether the current user has permission to purge this entity.
    *
    */
@@ -1936,7 +1941,7 @@ export type ChildEntity = {
   /** Configurable metadata for the hero_image attachment */
   heroImageMetadata?: Maybe<ImageMetadata>;
   /**
-   * Whether the entity's visibility is set to `HIDDEN`
+   * Whether the entity's visibility is set to `HIDDEN`.
    *
    */
   hidden: Scalars['Boolean']['output'];
@@ -1945,7 +1950,10 @@ export type ChildEntity = {
    *
    */
   hiddenAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp the entity was hidden at */
+  /**
+   * If present, this is the timestamp the entity was hidden at.
+   *
+   */
   hiddenAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * The depth of the hierarchical entity, taking into account any parent types.
@@ -2074,21 +2082,30 @@ export type ChildEntity = {
   updatedAt: Scalars['ISO8601DateTime']['output'];
   /** The date this record was last updated within the API (date only). */
   updatedOn: Scalars['ISO8601Date']['output'];
-  /** If an entity is available in the frontend */
+  /**
+   * If an entity is available in the frontend.
+   *
+   */
   visibility: EntityVisibility;
   /**
    * Whether the entity's visibility is set to `VISIBLE`.
    *
    */
   visible: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible after */
+  /**
+   * If present, this is the timestamp an entity is visible after.
+   *
+   */
   visibleAfterAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * Specify a time to check to see if the entity will be visible.
    *
    */
   visibleAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible until */
+  /**
+   * If present, this is the timestamp an entity is visible until.
+   *
+   */
   visibleUntilAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
 };
 
@@ -2472,6 +2489,11 @@ export type Collection = Accessible & Attachable & Attributable & ChildEntity & 
    */
   canManageAccess: AuthorizationResult;
   /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
+  /**
    * Whether the current user has permission to purge this entity.
    *
    */
@@ -2583,7 +2605,7 @@ export type Collection = Accessible & Attachable & Attributable & ChildEntity & 
   /** Configurable metadata for the hero_image attachment */
   heroImageMetadata?: Maybe<ImageMetadata>;
   /**
-   * Whether the entity's visibility is set to `HIDDEN`
+   * Whether the entity's visibility is set to `HIDDEN`.
    *
    */
   hidden: Scalars['Boolean']['output'];
@@ -2592,7 +2614,10 @@ export type Collection = Accessible & Attachable & Attributable & ChildEntity & 
    *
    */
   hiddenAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp the entity was hidden at */
+  /**
+   * If present, this is the timestamp the entity was hidden at.
+   *
+   */
   hiddenAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * The depth of the hierarchical entity, taking into account any parent types.
@@ -2743,21 +2768,30 @@ export type Collection = Accessible & Attachable & Attributable & ChildEntity & 
   userAccessGrants: UserCollectionAccessGrantConnection;
   /** Not presently used */
   userGroupAccessGrants: UserGroupCollectionAccessGrantConnection;
-  /** If an entity is available in the frontend */
+  /**
+   * If an entity is available in the frontend.
+   *
+   */
   visibility: EntityVisibility;
   /**
    * Whether the entity's visibility is set to `VISIBLE`.
    *
    */
   visible: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible after */
+  /**
+   * If present, this is the timestamp an entity is visible after.
+   *
+   */
   visibleAfterAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * Specify a time to check to see if the entity will be visible.
    *
    */
   visibleAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible until */
+  /**
+   * If present, this is the timestamp an entity is visible until.
+   *
+   */
   visibleUntilAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
 };
 
@@ -3414,6 +3448,11 @@ export type Community = Accessible & Attachable & CommonModel & CommonPermission
    *
    */
   canManageAccess: AuthorizationResult;
+  /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
   /**
    * Whether the current user has permission to purge this entity.
    *
@@ -8614,6 +8653,11 @@ export type Entity = {
    */
   canManageAccess: AuthorizationResult;
   /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
+  /**
    * Whether the current user has permission to purge this entity.
    *
    */
@@ -9334,6 +9378,11 @@ export type EntityPermissions = {
    *
    */
   canManageAccess: AuthorizationResult;
+  /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
   /**
    * Whether the current user has permission to purge this entity.
    *
@@ -10281,6 +10330,11 @@ export type HarvestAttempt = CommonModel & CommonPermissions & HasDefaultTimesta
    *
    */
   slug: Scalars['Slug']['output'];
+  /**
+   * This specifies the time the attempt is sorted by, which is either the `scheduledAt` or `beganAt` time, depending on the `mode` of the attempt.
+   *
+   */
+  sortedAt: Scalars['ISO8601DateTime']['output'];
   /**
    * The target entity for the attempt. All harvest entities will be nested under this entity, unless otherwise specified.
    *
@@ -11753,7 +11807,7 @@ export type HarvestMetadataMappingOrder =
 export type HarvestModificationStatus =
   /**
    * This record was created through harvesting actions and **has**
-   * been modified in the admin section. Harvest
+   * been modified in the admin section.
    *
    * Harvesting actions will leave this record alone.
    *
@@ -13950,6 +14004,11 @@ export type Item = Accessible & Attachable & Attributable & ChildEntity & Common
    */
   canManageAccess: AuthorizationResult;
   /**
+   * Whether the current user has permission to preview this entity.
+   *
+   */
+  canPreview: AuthorizationResult;
+  /**
    * Whether the current user has permission to purge this entity.
    *
    */
@@ -14051,7 +14110,7 @@ export type Item = Accessible & Attachable & Attributable & ChildEntity & Common
   /** Configurable metadata for the hero_image attachment */
   heroImageMetadata?: Maybe<ImageMetadata>;
   /**
-   * Whether the entity's visibility is set to `HIDDEN`
+   * Whether the entity's visibility is set to `HIDDEN`.
    *
    */
   hidden: Scalars['Boolean']['output'];
@@ -14060,7 +14119,10 @@ export type Item = Accessible & Attachable & Attributable & ChildEntity & Common
    *
    */
   hiddenAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp the entity was hidden at */
+  /**
+   * If present, this is the timestamp the entity was hidden at.
+   *
+   */
   hiddenAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * The depth of the hierarchical entity, taking into account any parent types.
@@ -14212,21 +14274,30 @@ export type Item = Accessible & Attachable & Attributable & ChildEntity & Common
   userAccessGrants: UserCollectionAccessGrantConnection;
   /** Not presently used */
   userGroupAccessGrants: UserGroupCollectionAccessGrantConnection;
-  /** If an entity is available in the frontend */
+  /**
+   * If an entity is available in the frontend.
+   *
+   */
   visibility: EntityVisibility;
   /**
    * Whether the entity's visibility is set to `VISIBLE`.
    *
    */
   visible: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible after */
+  /**
+   * If present, this is the timestamp an entity is visible after.
+   *
+   */
   visibleAfterAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * Specify a time to check to see if the entity will be visible.
    *
    */
   visibleAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible until */
+  /**
+   * If present, this is the timestamp an entity is visible until.
+   *
+   */
   visibleUntilAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
 };
 
@@ -16524,6 +16595,11 @@ export type Mutation = {
    */
   submissionCreate?: Maybe<SubmissionCreatePayload>;
   /**
+   * Destroy a single `Submission` record.
+   *
+   */
+  submissionDestroy?: Maybe<SubmissionDestroyPayload>;
+  /**
    * Leave a review on a submission.
    *
    * This effectively acts as an upsert and can be run by itself,
@@ -17233,6 +17309,15 @@ export type MutationSubmissionCommentUpdateArgs = {
  */
 export type MutationSubmissionCreateArgs = {
   input: SubmissionCreateInput;
+};
+
+
+/**
+ * The entry point for making changes to the data within the Meru API.
+ *
+ */
+export type MutationSubmissionDestroyArgs = {
+  input: SubmissionDestroyInput;
 };
 
 
@@ -21506,7 +21591,7 @@ export type ReferencesEntityVisibility = {
    */
   currentlyVisible: Scalars['Boolean']['output'];
   /**
-   * Whether the entity's visibility is set to `HIDDEN`
+   * Whether the entity's visibility is set to `HIDDEN`.
    *
    */
   hidden: Scalars['Boolean']['output'];
@@ -21515,23 +21600,35 @@ export type ReferencesEntityVisibility = {
    *
    */
   hiddenAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp the entity was hidden at */
+  /**
+   * If present, this is the timestamp the entity was hidden at.
+   *
+   */
   hiddenAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
-  /** If an entity is available in the frontend */
+  /**
+   * If an entity is available in the frontend.
+   *
+   */
   visibility: EntityVisibility;
   /**
    * Whether the entity's visibility is set to `VISIBLE`.
    *
    */
   visible: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible after */
+  /**
+   * If present, this is the timestamp an entity is visible after.
+   *
+   */
   visibleAfterAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
   /**
    * Specify a time to check to see if the entity will be visible.
    *
    */
   visibleAsOf: Scalars['Boolean']['output'];
-  /** If present, this is the timestamp an entity is visible until */
+  /**
+   * If present, this is the timestamp an entity is visible until.
+   *
+   */
   visibleUntilAt?: Maybe<Scalars['ISO8601DateTime']['output']>;
 };
 
@@ -23939,6 +24036,34 @@ export type SubmissionDepositTarget = CommonModel & CommonPermissions & HasDefau
   updatedAt: Scalars['ISO8601DateTime']['output'];
   /** The date this record was last updated within the API (date only). */
   updatedOn: Scalars['ISO8601Date']['output'];
+};
+
+/** Autogenerated input type of SubmissionDestroy */
+export type SubmissionDestroyInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars['String']['input']>;
+  /**
+   * The submission to destroy.
+   *
+   */
+  submissionId: Scalars['ID']['input'];
+};
+
+/** Autogenerated return type of SubmissionDestroy. */
+export type SubmissionDestroyPayload = DestroyMutationPayload & StandardMutationPayload & {
+  __typename?: 'SubmissionDestroyPayload';
+  attributeErrors: Array<MutationAttributeError>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: Maybe<Scalars['String']['output']>;
+  /** Whether or not the model was successfully destroyed. If false, check globalErrors */
+  destroyed?: Maybe<Scalars['Boolean']['output']>;
+  /** The ID of the deleted model */
+  destroyedId?: Maybe<Scalars['ID']['output']>;
+  /** @deprecated Use attributeErrors or globalErrors */
+  errors: Array<UserError>;
+  globalErrors: Array<MutationGlobalError>;
+  /** Not presently used */
+  haltCode?: Maybe<Scalars['String']['output']>;
 };
 
 /**
@@ -27829,6 +27954,11 @@ export type User = AccessGrantSubject & CommonModel & CommonPermissions & Expose
    */
   canDestroy: AuthorizationResult;
   /**
+   * Whether this user has the ability to preview content in the system.
+   *
+   */
+  canPreview: AuthorizationResult;
+  /**
    * Whether this user is a reviewer on **any** submission targets, and should see information about
    * potential review requests in the UI.
    *
@@ -28954,7 +29084,7 @@ export type ResolversInterfaceTypes<RefType extends Record<string, unknown>> = {
   ContributorAttribution: ( ContributorCollectionAttribution ) | ( ContributorItemAttribution );
   ContributorBase: ( OrganizationContributor ) | ( PersonContributor );
   DescribesSchema: ( HierarchicalSchemaRank ) | ( HierarchicalSchemaVersionRank ) | ( SchemaDefinition ) | ( SchemaVersion );
-  DestroyMutationPayload: ( ContributorUserLinkDestroyPayload ) | ( ControlledVocabularyDestroyPayload ) | ( DestroyAnnouncementPayload ) | ( DestroyAssetPayload ) | ( DestroyCollectionPayload ) | ( DestroyCommunityPayload ) | ( DestroyContributionPayload ) | ( DestroyContributorPayload ) | ( DestroyEntityLinkPayload ) | ( DestroyItemPayload ) | ( DestroyOrderingPayload ) | ( DestroyPagePayload ) | ( EntityPurgePayload ) | ( HarvestMappingDestroyPayload ) | ( HarvestMetadataMappingDestroyPayload ) | ( HarvestSourceDestroyPayload ) | ( PermalinkDestroyPayload ) | ( SubmissionCommentDestroyPayload ) | ( SubmissionTargetReviewerDestroyPayload );
+  DestroyMutationPayload: ( ContributorUserLinkDestroyPayload ) | ( ControlledVocabularyDestroyPayload ) | ( DestroyAnnouncementPayload ) | ( DestroyAssetPayload ) | ( DestroyCollectionPayload ) | ( DestroyCommunityPayload ) | ( DestroyContributionPayload ) | ( DestroyContributorPayload ) | ( DestroyEntityLinkPayload ) | ( DestroyItemPayload ) | ( DestroyOrderingPayload ) | ( DestroyPagePayload ) | ( EntityPurgePayload ) | ( HarvestMappingDestroyPayload ) | ( HarvestMetadataMappingDestroyPayload ) | ( HarvestSourceDestroyPayload ) | ( PermalinkDestroyPayload ) | ( SubmissionCommentDestroyPayload ) | ( SubmissionDestroyPayload ) | ( SubmissionTargetReviewerDestroyPayload );
   Entity: ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( Community ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } );
   EntityBase: ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( Community ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } );
   EntityContextualPermissions: ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( Community ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } );
@@ -29017,7 +29147,7 @@ export type ResolversInterfaceTypes<RefType extends Record<string, unknown>> = {
   Searchable: ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( Community ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } ) | ( Ordering ) | ( Query ) | ( SchemaVersion );
   SearchableProperty: ( BooleanProperty ) | ( DateProperty ) | ( FloatProperty ) | ( FullTextProperty ) | ( IntegerProperty ) | ( MarkdownProperty ) | ( MultiselectProperty ) | ( SearchableCoreProperty ) | ( SelectProperty ) | ( StringProperty ) | ( TimestampProperty ) | ( VariableDateProperty );
   Sluggable: ( Announcement ) | ( AssetAudio ) | ( AssetDocument ) | ( AssetImage ) | ( AssetPdf ) | ( AssetUnknown ) | ( AssetVideo ) | ( BlurbTemplateDefinition ) | ( BlurbTemplateInstance ) | ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( CollectionAttribution ) | ( CollectionContribution ) | ( Community ) | ( ContextualPermission ) | ( ContributionRoleConfiguration ) | ( ContributorCollectionAttribution ) | ( ContributorItemAttribution ) | ( ContributorListTemplateDefinition ) | ( ContributorListTemplateInstance ) | ( ContributorUserLink ) | ( ControlledVocabulary ) | ( ControlledVocabularyItem ) | ( ControlledVocabularySource ) | ( DepositorAgreement ) | ( DepositorAgreementTransition ) | ( DepositorRequest ) | ( DepositorRequestTransition ) | ( DescendantListTemplateDefinition ) | ( DescendantListTemplateInstance ) | ( DetailTemplateDefinition ) | ( DetailTemplateInstance ) | ( EntityLink ) | ( HarvestAttempt ) | ( HarvestAttemptEntityStatus ) | ( HarvestAttemptRecordStatus ) | ( HarvestEntity ) | ( HarvestError ) | ( HarvestMapping ) | ( HarvestMessage ) | ( HarvestMetadataMapping ) | ( HarvestRecord ) | ( HarvestSet ) | ( HarvestSource ) | ( Omit<HeroLayoutDefinition, 'templates'> & { templates: Array<RefType['AnyHeroTemplateDefinition']> } ) | ( Omit<HeroLayoutInstance, 'templates'> & { templates: Array<RefType['AnyHeroTemplateInstance']> } ) | ( HeroTemplateDefinition ) | ( HeroTemplateInstance ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } ) | ( ItemAttribution ) | ( ItemContribution ) | ( LinkListTemplateDefinition ) | ( LinkListTemplateInstance ) | ( Omit<ListItemLayoutDefinition, 'templates'> & { templates: Array<RefType['AnyListItemTemplateDefinition']> } ) | ( Omit<ListItemLayoutInstance, 'templates'> & { templates: Array<RefType['AnyListItemTemplateInstance']> } ) | ( ListItemTemplateDefinition ) | ( ListItemTemplateInstance ) | ( Omit<MainLayoutDefinition, 'templates'> & { templates: Array<RefType['AnyMainTemplateDefinition']> } ) | ( Omit<MainLayoutInstance, 'templates'> & { templates: Array<RefType['AnyMainTemplateInstance']> } ) | ( Omit<MetadataLayoutDefinition, 'templates'> & { templates: Array<RefType['AnyMetadataTemplateDefinition']> } ) | ( Omit<MetadataLayoutInstance, 'templates'> & { templates: Array<RefType['AnyMetadataTemplateInstance']> } ) | ( MetadataTemplateDefinition ) | ( MetadataTemplateInstance ) | ( Omit<NavigationLayoutDefinition, 'templates'> & { templates: Array<RefType['AnyNavigationTemplateDefinition']> } ) | ( Omit<NavigationLayoutInstance, 'templates'> & { templates: Array<RefType['AnyNavigationTemplateInstance']> } ) | ( NavigationTemplateDefinition ) | ( NavigationTemplateInstance ) | ( Ordering ) | ( OrderingEntry ) | ( OrderingTemplateDefinition ) | ( OrderingTemplateInstance ) | ( OrganizationContributor ) | ( PageListTemplateDefinition ) | ( PageListTemplateInstance ) | ( Permalink ) | ( PersonContributor ) | ( Role ) | ( SchemaDefinition ) | ( SchemaVersion ) | ( SearchResult ) | ( Submission ) | ( SubmissionBatchPublication ) | ( SubmissionBatchPublicationTransition ) | ( SubmissionComment ) | ( SubmissionDepositTarget ) | ( SubmissionPublication ) | ( SubmissionPublicationTransition ) | ( SubmissionReview ) | ( SubmissionReviewTransition ) | ( SubmissionTarget ) | ( SubmissionTargetReviewer ) | ( SubmissionTargetTransition ) | ( SubmissionTransition ) | ( Omit<SupplementaryLayoutDefinition, 'templates'> & { templates: Array<RefType['AnySupplementaryTemplateDefinition']> } ) | ( Omit<SupplementaryLayoutInstance, 'templates'> & { templates: Array<RefType['AnySupplementaryTemplateInstance']> } ) | ( SupplementaryTemplateDefinition ) | ( SupplementaryTemplateInstance ) | ( TemplateInstanceSibling ) | ( User ) | ( UserCollectionAccessGrant ) | ( UserCommunityAccessGrant ) | ( UserGroup ) | ( UserGroupCollectionAccessGrant ) | ( UserGroupCommunityAccessGrant ) | ( UserGroupItemAccessGrant ) | ( UserItemAccessGrant );
-  StandardMutationPayload: ( Omit<AlterSchemaVersionPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( Omit<ApplySchemaPropertiesPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( ContributorClaimPayload ) | ( ContributorMergePayload ) | ( ContributorUserLinkDestroyPayload ) | ( ContributorUserLinkUpsertPayload ) | ( ControlledVocabularyDestroyPayload ) | ( ControlledVocabularySourceUpdatePayload ) | ( ControlledVocabularyUpsertPayload ) | ( CreateAnnouncementPayload ) | ( Omit<CreateAssetPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( CreateCollectionPayload ) | ( CreateCommunityPayload ) | ( CreateItemPayload ) | ( CreateOrderingPayload ) | ( CreateOrganizationContributorPayload ) | ( CreatePagePayload ) | ( CreatePersonContributorPayload ) | ( CreateRolePayload ) | ( DepositorAgreementAcceptPayload ) | ( DepositorAgreementResetAllPayload ) | ( DepositorAgreementResetPayload ) | ( DepositorRequestChangeStatePayload ) | ( DepositorRequestCreatePayload ) | ( DestroyAnnouncementPayload ) | ( DestroyAssetPayload ) | ( DestroyCollectionPayload ) | ( DestroyCommunityPayload ) | ( DestroyContributionPayload ) | ( DestroyContributorPayload ) | ( DestroyEntityLinkPayload ) | ( DestroyItemPayload ) | ( DestroyOrderingPayload ) | ( DestroyPagePayload ) | ( EntityPurgePayload ) | ( FrontendCacheRevalidateEntityPayload ) | ( FrontendCacheRevalidateInstancePayload ) | ( Omit<GrantAccessPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( HarvestAttemptFromMappingPayload ) | ( HarvestAttemptFromSourcePayload ) | ( HarvestAttemptPruneEntitiesPayload ) | ( HarvestMappingCreatePayload ) | ( HarvestMappingDestroyPayload ) | ( HarvestMappingUpdatePayload ) | ( HarvestMetadataMappingCreatePayload ) | ( HarvestMetadataMappingDestroyPayload ) | ( HarvestSourceCreatePayload ) | ( HarvestSourceDestroyPayload ) | ( HarvestSourcePruneEntitiesPayload ) | ( HarvestSourceUpdatePayload ) | ( LinkEntityPayload ) | ( PermalinkCreatePayload ) | ( PermalinkDestroyPayload ) | ( PermalinkUpdatePayload ) | ( PreviewSlotPayload ) | ( Omit<RenderLayoutsPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( Omit<ReparentEntityPayload, 'child'> & { child?: Maybe<RefType['AnyChildEntity']> } ) | ( ResetOrderingPayload ) | ( Omit<RevokeAccessPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( SubmissionBatchPublishPayload ) | ( SubmissionChangeStatePayload ) | ( SubmissionCommentCreatePayload ) | ( SubmissionCommentDestroyPayload ) | ( SubmissionCommentUpdatePayload ) | ( SubmissionCreatePayload ) | ( SubmissionLeaveReviewPayload ) | ( SubmissionPublishPayload ) | ( SubmissionRequestReviewPayload ) | ( SubmissionTargetClosePayload ) | ( SubmissionTargetConfigurePayload ) | ( SubmissionTargetOpenPayload ) | ( SubmissionTargetReviewerCreatePayload ) | ( SubmissionTargetReviewerDestroyPayload ) | ( UpdateAnnouncementPayload ) | ( Omit<UpdateAssetAttachmentPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( Omit<UpdateAssetPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( UpdateCollectionPayload ) | ( UpdateCommunityPayload ) | ( Omit<UpdateContributionPayload, 'contribution'> & { contribution?: Maybe<RefType['AnyContribution']> } ) | ( UpdateGlobalConfigurationPayload ) | ( UpdateItemPayload ) | ( UpdateOrderingPayload ) | ( UpdateOrganizationContributorPayload ) | ( UpdatePagePayload ) | ( UpdatePersonContributorPayload ) | ( UpdateRolePayload ) | ( UpdateUserPayload ) | ( UpdateViewerSettingsPayload ) | ( Omit<UpsertContributionPayload, 'contribution'> & { contribution?: Maybe<RefType['AnyContribution']> } ) | ( UserResetPasswordPayload );
+  StandardMutationPayload: ( Omit<AlterSchemaVersionPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( Omit<ApplySchemaPropertiesPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( ContributorClaimPayload ) | ( ContributorMergePayload ) | ( ContributorUserLinkDestroyPayload ) | ( ContributorUserLinkUpsertPayload ) | ( ControlledVocabularyDestroyPayload ) | ( ControlledVocabularySourceUpdatePayload ) | ( ControlledVocabularyUpsertPayload ) | ( CreateAnnouncementPayload ) | ( Omit<CreateAssetPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( CreateCollectionPayload ) | ( CreateCommunityPayload ) | ( CreateItemPayload ) | ( CreateOrderingPayload ) | ( CreateOrganizationContributorPayload ) | ( CreatePagePayload ) | ( CreatePersonContributorPayload ) | ( CreateRolePayload ) | ( DepositorAgreementAcceptPayload ) | ( DepositorAgreementResetAllPayload ) | ( DepositorAgreementResetPayload ) | ( DepositorRequestChangeStatePayload ) | ( DepositorRequestCreatePayload ) | ( DestroyAnnouncementPayload ) | ( DestroyAssetPayload ) | ( DestroyCollectionPayload ) | ( DestroyCommunityPayload ) | ( DestroyContributionPayload ) | ( DestroyContributorPayload ) | ( DestroyEntityLinkPayload ) | ( DestroyItemPayload ) | ( DestroyOrderingPayload ) | ( DestroyPagePayload ) | ( EntityPurgePayload ) | ( FrontendCacheRevalidateEntityPayload ) | ( FrontendCacheRevalidateInstancePayload ) | ( Omit<GrantAccessPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( HarvestAttemptFromMappingPayload ) | ( HarvestAttemptFromSourcePayload ) | ( HarvestAttemptPruneEntitiesPayload ) | ( HarvestMappingCreatePayload ) | ( HarvestMappingDestroyPayload ) | ( HarvestMappingUpdatePayload ) | ( HarvestMetadataMappingCreatePayload ) | ( HarvestMetadataMappingDestroyPayload ) | ( HarvestSourceCreatePayload ) | ( HarvestSourceDestroyPayload ) | ( HarvestSourcePruneEntitiesPayload ) | ( HarvestSourceUpdatePayload ) | ( LinkEntityPayload ) | ( PermalinkCreatePayload ) | ( PermalinkDestroyPayload ) | ( PermalinkUpdatePayload ) | ( PreviewSlotPayload ) | ( Omit<RenderLayoutsPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( Omit<ReparentEntityPayload, 'child'> & { child?: Maybe<RefType['AnyChildEntity']> } ) | ( ResetOrderingPayload ) | ( Omit<RevokeAccessPayload, 'entity'> & { entity?: Maybe<RefType['AnyEntity']> } ) | ( SubmissionBatchPublishPayload ) | ( SubmissionChangeStatePayload ) | ( SubmissionCommentCreatePayload ) | ( SubmissionCommentDestroyPayload ) | ( SubmissionCommentUpdatePayload ) | ( SubmissionCreatePayload ) | ( SubmissionDestroyPayload ) | ( SubmissionLeaveReviewPayload ) | ( SubmissionPublishPayload ) | ( SubmissionRequestReviewPayload ) | ( SubmissionTargetClosePayload ) | ( SubmissionTargetConfigurePayload ) | ( SubmissionTargetOpenPayload ) | ( SubmissionTargetReviewerCreatePayload ) | ( SubmissionTargetReviewerDestroyPayload ) | ( UpdateAnnouncementPayload ) | ( Omit<UpdateAssetAttachmentPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( Omit<UpdateAssetPayload, 'asset'> & { asset?: Maybe<RefType['AnyAsset']> } ) | ( UpdateCollectionPayload ) | ( UpdateCommunityPayload ) | ( Omit<UpdateContributionPayload, 'contribution'> & { contribution?: Maybe<RefType['AnyContribution']> } ) | ( UpdateGlobalConfigurationPayload ) | ( UpdateItemPayload ) | ( UpdateOrderingPayload ) | ( UpdateOrganizationContributorPayload ) | ( UpdatePagePayload ) | ( UpdatePersonContributorPayload ) | ( UpdateRolePayload ) | ( UpdateUserPayload ) | ( UpdateViewerSettingsPayload ) | ( Omit<UpsertContributionPayload, 'contribution'> & { contribution?: Maybe<RefType['AnyContribution']> } ) | ( UserResetPasswordPayload );
   Submittable: ( Omit<Collection, 'parent'> & { parent?: Maybe<RefType['CollectionParent']> } ) | ( Community ) | ( Omit<Item, 'parent'> & { parent?: Maybe<RefType['ItemParent']> } );
   TemplateDefinition: ( BlurbTemplateDefinition ) | ( ContributorListTemplateDefinition ) | ( DescendantListTemplateDefinition ) | ( DetailTemplateDefinition ) | ( HeroTemplateDefinition ) | ( LinkListTemplateDefinition ) | ( ListItemTemplateDefinition ) | ( MetadataTemplateDefinition ) | ( NavigationTemplateDefinition ) | ( OrderingTemplateDefinition ) | ( PageListTemplateDefinition ) | ( SupplementaryTemplateDefinition );
   TemplateHasContributionList: ( ContributorListTemplateInstance );
@@ -29722,6 +29852,8 @@ export type ResolversTypes = {
   SubmissionCreatePayload: ResolverTypeWrapper<SubmissionCreatePayload>;
   SubmissionDepositMode: SubmissionDepositMode;
   SubmissionDepositTarget: ResolverTypeWrapper<SubmissionDepositTarget>;
+  SubmissionDestroyInput: SubmissionDestroyInput;
+  SubmissionDestroyPayload: ResolverTypeWrapper<SubmissionDestroyPayload>;
   SubmissionEdge: ResolverTypeWrapper<SubmissionEdge>;
   SubmissionFilterInput: SubmissionFilterInput;
   SubmissionLeaveReviewInput: SubmissionLeaveReviewInput;
@@ -30467,6 +30599,8 @@ export type ResolversParentTypes = {
   SubmissionCreateInput: SubmissionCreateInput;
   SubmissionCreatePayload: SubmissionCreatePayload;
   SubmissionDepositTarget: SubmissionDepositTarget;
+  SubmissionDestroyInput: SubmissionDestroyInput;
+  SubmissionDestroyPayload: SubmissionDestroyPayload;
   SubmissionEdge: SubmissionEdge;
   SubmissionFilterInput: SubmissionFilterInput;
   SubmissionLeaveReviewInput: SubmissionLeaveReviewInput;
@@ -31327,6 +31461,7 @@ export type ChildEntityResolvers<ContextType = any, ParentType extends Resolvers
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -31412,6 +31547,7 @@ export type CollectionResolvers<ContextType = any, ParentType extends ResolversP
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -31609,6 +31745,7 @@ export type CommunityResolvers<ContextType = any, ParentType extends ResolversPa
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -32728,7 +32865,7 @@ export type DestroyItemPayloadResolvers<ContextType = any, ParentType extends Re
 };
 
 export type DestroyMutationPayloadResolvers<ContextType = any, ParentType extends ResolversParentTypes['DestroyMutationPayload'] = ResolversParentTypes['DestroyMutationPayload']> = {
-  __resolveType: TypeResolveFn<'ContributorUserLinkDestroyPayload' | 'ControlledVocabularyDestroyPayload' | 'DestroyAnnouncementPayload' | 'DestroyAssetPayload' | 'DestroyCollectionPayload' | 'DestroyCommunityPayload' | 'DestroyContributionPayload' | 'DestroyContributorPayload' | 'DestroyEntityLinkPayload' | 'DestroyItemPayload' | 'DestroyOrderingPayload' | 'DestroyPagePayload' | 'EntityPurgePayload' | 'HarvestMappingDestroyPayload' | 'HarvestMetadataMappingDestroyPayload' | 'HarvestSourceDestroyPayload' | 'PermalinkDestroyPayload' | 'SubmissionCommentDestroyPayload' | 'SubmissionTargetReviewerDestroyPayload', ParentType, ContextType>;
+  __resolveType: TypeResolveFn<'ContributorUserLinkDestroyPayload' | 'ControlledVocabularyDestroyPayload' | 'DestroyAnnouncementPayload' | 'DestroyAssetPayload' | 'DestroyCollectionPayload' | 'DestroyCommunityPayload' | 'DestroyContributionPayload' | 'DestroyContributorPayload' | 'DestroyEntityLinkPayload' | 'DestroyItemPayload' | 'DestroyOrderingPayload' | 'DestroyPagePayload' | 'EntityPurgePayload' | 'HarvestMappingDestroyPayload' | 'HarvestMetadataMappingDestroyPayload' | 'HarvestSourceDestroyPayload' | 'PermalinkDestroyPayload' | 'SubmissionCommentDestroyPayload' | 'SubmissionDestroyPayload' | 'SubmissionTargetReviewerDestroyPayload', ParentType, ContextType>;
   attributeErrors?: Resolver<Array<ResolversTypes['MutationAttributeError']>, ParentType, ContextType>;
   destroyed?: Resolver<Maybe<ResolversTypes['Boolean']>, ParentType, ContextType>;
   destroyedId?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
@@ -32887,6 +33024,7 @@ export type EntityResolvers<ContextType = any, ParentType extends ResolversParen
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -33034,6 +33172,7 @@ export type EntityPermissionsResolvers<ContextType = any, ParentType extends Res
   canCreateItems?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -33240,6 +33379,7 @@ export type HarvestAttemptResolvers<ContextType = any, ParentType extends Resolv
   recordStatus?: Resolver<Maybe<ResolversTypes['HarvestAttemptRecordStatus']>, ParentType, ContextType>;
   scheduledAt?: Resolver<Maybe<ResolversTypes['ISO8601DateTime']>, ParentType, ContextType>;
   slug?: Resolver<ResolversTypes['Slug'], ParentType, ContextType>;
+  sortedAt?: Resolver<ResolversTypes['ISO8601DateTime'], ParentType, ContextType>;
   targetEntity?: Resolver<ResolversTypes['HarvestTarget'], ParentType, ContextType>;
   updatedAt?: Resolver<ResolversTypes['ISO8601DateTime'], ParentType, ContextType>;
   updatedOn?: Resolver<ResolversTypes['ISO8601Date'], ParentType, ContextType>;
@@ -34091,6 +34231,7 @@ export type ItemResolvers<ContextType = any, ParentType extends ResolversParentT
   canDeposit?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canManageAccess?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canPurge?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReparent?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidate?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -34735,6 +34876,7 @@ export type MutationResolvers<ContextType = any, ParentType extends ResolversPar
   submissionCommentDestroy?: Resolver<Maybe<ResolversTypes['SubmissionCommentDestroyPayload']>, ParentType, ContextType, RequireFields<MutationSubmissionCommentDestroyArgs, 'input'>>;
   submissionCommentUpdate?: Resolver<Maybe<ResolversTypes['SubmissionCommentUpdatePayload']>, ParentType, ContextType, RequireFields<MutationSubmissionCommentUpdateArgs, 'input'>>;
   submissionCreate?: Resolver<Maybe<ResolversTypes['SubmissionCreatePayload']>, ParentType, ContextType, RequireFields<MutationSubmissionCreateArgs, 'input'>>;
+  submissionDestroy?: Resolver<Maybe<ResolversTypes['SubmissionDestroyPayload']>, ParentType, ContextType, RequireFields<MutationSubmissionDestroyArgs, 'input'>>;
   submissionLeaveReview?: Resolver<Maybe<ResolversTypes['SubmissionLeaveReviewPayload']>, ParentType, ContextType, RequireFields<MutationSubmissionLeaveReviewArgs, 'input'>>;
   submissionPublish?: Resolver<Maybe<ResolversTypes['SubmissionPublishPayload']>, ParentType, ContextType, RequireFields<MutationSubmissionPublishArgs, 'input'>>;
   submissionRequestReview?: Resolver<Maybe<ResolversTypes['SubmissionRequestReviewPayload']>, ParentType, ContextType, RequireFields<MutationSubmissionRequestReviewArgs, 'input'>>;
@@ -35978,7 +36120,7 @@ export type SluggableResolvers<ContextType = any, ParentType extends ResolversPa
 };
 
 export type StandardMutationPayloadResolvers<ContextType = any, ParentType extends ResolversParentTypes['StandardMutationPayload'] = ResolversParentTypes['StandardMutationPayload']> = {
-  __resolveType: TypeResolveFn<'AlterSchemaVersionPayload' | 'ApplySchemaPropertiesPayload' | 'ContributorClaimPayload' | 'ContributorMergePayload' | 'ContributorUserLinkDestroyPayload' | 'ContributorUserLinkUpsertPayload' | 'ControlledVocabularyDestroyPayload' | 'ControlledVocabularySourceUpdatePayload' | 'ControlledVocabularyUpsertPayload' | 'CreateAnnouncementPayload' | 'CreateAssetPayload' | 'CreateCollectionPayload' | 'CreateCommunityPayload' | 'CreateItemPayload' | 'CreateOrderingPayload' | 'CreateOrganizationContributorPayload' | 'CreatePagePayload' | 'CreatePersonContributorPayload' | 'CreateRolePayload' | 'DepositorAgreementAcceptPayload' | 'DepositorAgreementResetAllPayload' | 'DepositorAgreementResetPayload' | 'DepositorRequestChangeStatePayload' | 'DepositorRequestCreatePayload' | 'DestroyAnnouncementPayload' | 'DestroyAssetPayload' | 'DestroyCollectionPayload' | 'DestroyCommunityPayload' | 'DestroyContributionPayload' | 'DestroyContributorPayload' | 'DestroyEntityLinkPayload' | 'DestroyItemPayload' | 'DestroyOrderingPayload' | 'DestroyPagePayload' | 'EntityPurgePayload' | 'FrontendCacheRevalidateEntityPayload' | 'FrontendCacheRevalidateInstancePayload' | 'GrantAccessPayload' | 'HarvestAttemptFromMappingPayload' | 'HarvestAttemptFromSourcePayload' | 'HarvestAttemptPruneEntitiesPayload' | 'HarvestMappingCreatePayload' | 'HarvestMappingDestroyPayload' | 'HarvestMappingUpdatePayload' | 'HarvestMetadataMappingCreatePayload' | 'HarvestMetadataMappingDestroyPayload' | 'HarvestSourceCreatePayload' | 'HarvestSourceDestroyPayload' | 'HarvestSourcePruneEntitiesPayload' | 'HarvestSourceUpdatePayload' | 'LinkEntityPayload' | 'PermalinkCreatePayload' | 'PermalinkDestroyPayload' | 'PermalinkUpdatePayload' | 'PreviewSlotPayload' | 'RenderLayoutsPayload' | 'ReparentEntityPayload' | 'ResetOrderingPayload' | 'RevokeAccessPayload' | 'SubmissionBatchPublishPayload' | 'SubmissionChangeStatePayload' | 'SubmissionCommentCreatePayload' | 'SubmissionCommentDestroyPayload' | 'SubmissionCommentUpdatePayload' | 'SubmissionCreatePayload' | 'SubmissionLeaveReviewPayload' | 'SubmissionPublishPayload' | 'SubmissionRequestReviewPayload' | 'SubmissionTargetClosePayload' | 'SubmissionTargetConfigurePayload' | 'SubmissionTargetOpenPayload' | 'SubmissionTargetReviewerCreatePayload' | 'SubmissionTargetReviewerDestroyPayload' | 'UpdateAnnouncementPayload' | 'UpdateAssetAttachmentPayload' | 'UpdateAssetPayload' | 'UpdateCollectionPayload' | 'UpdateCommunityPayload' | 'UpdateContributionPayload' | 'UpdateGlobalConfigurationPayload' | 'UpdateItemPayload' | 'UpdateOrderingPayload' | 'UpdateOrganizationContributorPayload' | 'UpdatePagePayload' | 'UpdatePersonContributorPayload' | 'UpdateRolePayload' | 'UpdateUserPayload' | 'UpdateViewerSettingsPayload' | 'UpsertContributionPayload' | 'UserResetPasswordPayload', ParentType, ContextType>;
+  __resolveType: TypeResolveFn<'AlterSchemaVersionPayload' | 'ApplySchemaPropertiesPayload' | 'ContributorClaimPayload' | 'ContributorMergePayload' | 'ContributorUserLinkDestroyPayload' | 'ContributorUserLinkUpsertPayload' | 'ControlledVocabularyDestroyPayload' | 'ControlledVocabularySourceUpdatePayload' | 'ControlledVocabularyUpsertPayload' | 'CreateAnnouncementPayload' | 'CreateAssetPayload' | 'CreateCollectionPayload' | 'CreateCommunityPayload' | 'CreateItemPayload' | 'CreateOrderingPayload' | 'CreateOrganizationContributorPayload' | 'CreatePagePayload' | 'CreatePersonContributorPayload' | 'CreateRolePayload' | 'DepositorAgreementAcceptPayload' | 'DepositorAgreementResetAllPayload' | 'DepositorAgreementResetPayload' | 'DepositorRequestChangeStatePayload' | 'DepositorRequestCreatePayload' | 'DestroyAnnouncementPayload' | 'DestroyAssetPayload' | 'DestroyCollectionPayload' | 'DestroyCommunityPayload' | 'DestroyContributionPayload' | 'DestroyContributorPayload' | 'DestroyEntityLinkPayload' | 'DestroyItemPayload' | 'DestroyOrderingPayload' | 'DestroyPagePayload' | 'EntityPurgePayload' | 'FrontendCacheRevalidateEntityPayload' | 'FrontendCacheRevalidateInstancePayload' | 'GrantAccessPayload' | 'HarvestAttemptFromMappingPayload' | 'HarvestAttemptFromSourcePayload' | 'HarvestAttemptPruneEntitiesPayload' | 'HarvestMappingCreatePayload' | 'HarvestMappingDestroyPayload' | 'HarvestMappingUpdatePayload' | 'HarvestMetadataMappingCreatePayload' | 'HarvestMetadataMappingDestroyPayload' | 'HarvestSourceCreatePayload' | 'HarvestSourceDestroyPayload' | 'HarvestSourcePruneEntitiesPayload' | 'HarvestSourceUpdatePayload' | 'LinkEntityPayload' | 'PermalinkCreatePayload' | 'PermalinkDestroyPayload' | 'PermalinkUpdatePayload' | 'PreviewSlotPayload' | 'RenderLayoutsPayload' | 'ReparentEntityPayload' | 'ResetOrderingPayload' | 'RevokeAccessPayload' | 'SubmissionBatchPublishPayload' | 'SubmissionChangeStatePayload' | 'SubmissionCommentCreatePayload' | 'SubmissionCommentDestroyPayload' | 'SubmissionCommentUpdatePayload' | 'SubmissionCreatePayload' | 'SubmissionDestroyPayload' | 'SubmissionLeaveReviewPayload' | 'SubmissionPublishPayload' | 'SubmissionRequestReviewPayload' | 'SubmissionTargetClosePayload' | 'SubmissionTargetConfigurePayload' | 'SubmissionTargetOpenPayload' | 'SubmissionTargetReviewerCreatePayload' | 'SubmissionTargetReviewerDestroyPayload' | 'UpdateAnnouncementPayload' | 'UpdateAssetAttachmentPayload' | 'UpdateAssetPayload' | 'UpdateCollectionPayload' | 'UpdateCommunityPayload' | 'UpdateContributionPayload' | 'UpdateGlobalConfigurationPayload' | 'UpdateItemPayload' | 'UpdateOrderingPayload' | 'UpdateOrganizationContributorPayload' | 'UpdatePagePayload' | 'UpdatePersonContributorPayload' | 'UpdateRolePayload' | 'UpdateUserPayload' | 'UpdateViewerSettingsPayload' | 'UpsertContributionPayload' | 'UserResetPasswordPayload', ParentType, ContextType>;
   attributeErrors?: Resolver<Array<ResolversTypes['MutationAttributeError']>, ParentType, ContextType>;
   errors?: Resolver<Array<ResolversTypes['UserError']>, ParentType, ContextType>;
   globalErrors?: Resolver<Array<ResolversTypes['MutationGlobalError']>, ParentType, ContextType>;
@@ -36198,6 +36340,17 @@ export type SubmissionDepositTargetResolvers<ContextType = any, ParentType exten
   slug?: Resolver<ResolversTypes['Slug'], ParentType, ContextType>;
   updatedAt?: Resolver<ResolversTypes['ISO8601DateTime'], ParentType, ContextType>;
   updatedOn?: Resolver<ResolversTypes['ISO8601Date'], ParentType, ContextType>;
+  __isTypeOf?: IsTypeOfResolverFn<ParentType, ContextType>;
+};
+
+export type SubmissionDestroyPayloadResolvers<ContextType = any, ParentType extends ResolversParentTypes['SubmissionDestroyPayload'] = ResolversParentTypes['SubmissionDestroyPayload']> = {
+  attributeErrors?: Resolver<Array<ResolversTypes['MutationAttributeError']>, ParentType, ContextType>;
+  clientMutationId?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
+  destroyed?: Resolver<Maybe<ResolversTypes['Boolean']>, ParentType, ContextType>;
+  destroyedId?: Resolver<Maybe<ResolversTypes['ID']>, ParentType, ContextType>;
+  errors?: Resolver<Array<ResolversTypes['UserError']>, ParentType, ContextType>;
+  globalErrors?: Resolver<Array<ResolversTypes['MutationGlobalError']>, ParentType, ContextType>;
+  haltCode?: Resolver<Maybe<ResolversTypes['String']>, ParentType, ContextType>;
   __isTypeOf?: IsTypeOfResolverFn<ParentType, ContextType>;
 };
 
@@ -37085,6 +37238,7 @@ export type UserResolvers<ContextType = any, ParentType extends ResolversParentT
   canAccessAdmin?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canClaimContributor?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canDestroy?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
+  canPreview?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canReceiveReviewRequests?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canResetPassword?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
   canRevalidateInstance?: Resolver<ResolversTypes['AuthorizationResult'], ParentType, ContextType>;
@@ -37873,6 +38027,7 @@ export type Resolvers<ContextType = any> = {
   SubmissionConnection?: SubmissionConnectionResolvers<ContextType>;
   SubmissionCreatePayload?: SubmissionCreatePayloadResolvers<ContextType>;
   SubmissionDepositTarget?: SubmissionDepositTargetResolvers<ContextType>;
+  SubmissionDestroyPayload?: SubmissionDestroyPayloadResolvers<ContextType>;
   SubmissionEdge?: SubmissionEdgeResolvers<ContextType>;
   SubmissionLeaveReviewPayload?: SubmissionLeaveReviewPayloadResolvers<ContextType>;
   SubmissionPublication?: SubmissionPublicationResolvers<ContextType>;
