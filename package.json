@@ -14,7 +14,7 @@
     "packages/lib/node_modules",
     "packages/tsconfig/node_modules"
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NGLP Web Delivery Platform client application",
   "main": "index.js",
   "engines": {
