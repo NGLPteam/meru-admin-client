@@ -4,7 +4,79 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
-    labels:
-      - "Type: Chore"
     commit-message:
-      prefix: "[C]"
+      prefix: "build"
+      include: "scope"
+    cooldown:
+      default-days: 3
+      semver-major-days: 21
+      exclude:
+        - "@castiron/*"
+    groups:
+      next:
+        patterns:
+          - "next"
+          - "@next/*"
+          - "eslint-config-next"
+      react:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "@types/react"
+          - "@types/react-dom"
+      relay:
+        patterns:
+          - "react-relay"
+          - "react-relay-*"
+          - "relay-*"
+          - "@types/react-relay"
+          - "@types/relay-*"
+      graphql:
+        patterns:
+          - "graphql"
+          - "@graphql-codegen/*"
+      lint:
+        patterns:
+          - "eslint"
+          - "eslint-*"
+          - "@eslint/*"
+          - "@graphql-eslint/*"
+          - "@typescript-eslint/*"
+          - "globals"
+          - "prettier"
+      i18n:
+        patterns:
+          - "i18next"
+          - "i18next-*"
+          - "*-i18next"
+      codemirror:
+        patterns:
+          - "@codemirror/*"
+          - "@uiw/*"
+      uppy:
+        patterns:
+          - "@uppy/*"
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+    ignore:
+      - dependency-name: "typescript"
+        versions:
+          - "7.x"
+
+  - package-ecosystem: "github-actions"
+    directories:
+      - "/"
+      - "/.github/actions/*"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "ci"
+      include: "scope"
+    cooldown:
+      default-days: 3
+    groups:
+      github-actions:
+        patterns:
+          - "*"
