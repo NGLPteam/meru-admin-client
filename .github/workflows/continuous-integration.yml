@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: "Check out code"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: "Install tools and Node dependencies"
         uses: ./.github/actions/setup
@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     name: "Ensure build completes"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
       - env:
           NODE_ENV: development
