@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<fe0d14b7a2fc98601f7d8d2524fd5b23>>
+ * @generated SignedSource<<7c36bbe6b1f42fb7ca2fbe9d4034a2b4>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type IntegerPropertyFragment$data = {
   readonly defaultInteger: number | null | undefined;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a75bbffedacf73e9928844c0aa0d50e2>>
+ * @generated SignedSource<<e975b576bbb61418df5dd5aa9efd6b7c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaCheckboxGroupFragment$data = {
   readonly schemaVersions: {

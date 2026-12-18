@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<5642c3259ba32bfdf79c9e5ddf3f8b6a>>
+ * @generated SignedSource<<4787945f7a788d06e2a1530551d38f31>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ModelPaginationFragment$data = {
   readonly pageInfo: {

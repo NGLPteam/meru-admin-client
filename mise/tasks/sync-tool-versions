@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #MISE description = "Sync packageManager, Node engine, and Docker Node image with the tool versions in mise.toml (called as part of a hook)"
 #MISE hide = true
-#MISE env = { "MISE_YARN_VERSION" = "{{vars.yarn_version}}", "MISE_NODE_VERSION" = "{{vars.node_version}}", "MISE_NODE_ENGINE" = "{{vars.node_engine}}" }
+#MISE env = { "MISE_PNPM_VERSION" = "{{vars.pnpm_version}}", "MISE_NODE_VERSION" = "{{vars.node_version}}", "MISE_NODE_ENGINE" = "{{vars.node_engine}}" }
 
 if [ -f package.json ]; then
-  : "${MISE_YARN_VERSION:?yarn_version is not set in the mise environment}"
+  : "${MISE_PNPM_VERSION:?pnpm_version is not set in the mise environment}"
   : "${MISE_NODE_ENGINE:?node_engine is not set in the mise environment}"
-  npm pkg set "packageManager=yarn@$MISE_YARN_VERSION" \
+  npm pkg set "packageManager=pnpm@$MISE_PNPM_VERSION" \
     "engines.node=$MISE_NODE_ENGINE"
 fi
 

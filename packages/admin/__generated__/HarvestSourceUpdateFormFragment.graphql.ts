@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<0317822fff9f20faf1c0bca90f11fd4e>>
+ * @generated SignedSource<<9ba3be83f620c5563f832c7ef36dd6a5>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestSourceUpdateFormFragment$data = {
   readonly id: string;

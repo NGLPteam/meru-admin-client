@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8ca902ef09c2a681448a95a4d4e7d604>>
+ * @generated SignedSource<<338a56c71a347fd684aece24df7b1d65>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ParentSelectorFragment$data = {
   readonly __typename: "Collection";

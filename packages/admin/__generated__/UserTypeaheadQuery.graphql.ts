@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<1182c0bff57fb25979513a7afb7fe68a>>
+ * @generated SignedSource<<9723b5ea6eeac5aa43230f0ad75c544b>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserTypeaheadQuery$variables = {
   query: string;

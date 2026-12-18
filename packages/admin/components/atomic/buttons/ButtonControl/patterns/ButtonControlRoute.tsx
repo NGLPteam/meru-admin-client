@@ -6,8 +6,8 @@ type NamedLinkProps = React.ComponentProps<typeof NamedLink>;
 /**
  * A button control that opens a drawer
  */
-const ButtonControlRoute = forwardRef(
-  ({ icon, children, iconChecked, className, ...linkProps }: Props, ref) => {
+const ButtonControlRoute = forwardRef<HTMLButtonElement, Props>(
+  ({ icon, children, iconChecked, className, ...linkProps }, ref) => {
     return (
       <NamedLink passHref {...linkProps}>
         <ButtonControl

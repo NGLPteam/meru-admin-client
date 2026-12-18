@@ -96,9 +96,9 @@ const Typeahead = forwardRef(
           <Styled.List {...getMenuProps()} open={isOpen}>
             {isOpen &&
               options?.map((item, index) => (
-                /* eslint-disable-next-line react/jsx-key */
                 <Styled.ListItem
-                  {...getItemProps({ key: item.value, index, item })}
+                  key={item.value}
+                  {...getItemProps({ index, item })}
                 >
                   {item.node ? item.node : item.label}
                 </Styled.ListItem>

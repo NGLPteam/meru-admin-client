@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a450f7ad1a68ea188541ca28636f6874>>
+ * @generated SignedSource<<6963cb05df1faf279665c9f172603898>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 export type AttachmentStorage = "CACHE" | "DERIVATIVES" | "REMOTE" | "STORE" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type AssetThumbnailColumnFragment$data = {

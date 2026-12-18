@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8bc3119f271a4d56d0f7e2b3938f619e>>
+ * @generated SignedSource<<9b0c09d7a8c92cd4c4413894b439e7ac>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type PermalinkCreateInput = {
   canonical?: boolean | null | undefined;

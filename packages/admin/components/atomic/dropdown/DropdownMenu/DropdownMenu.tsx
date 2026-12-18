@@ -11,7 +11,9 @@ const DropdownMenu = forwardRef<HTMLButtonElement, Props>(
     return (
       <>
         <MenuButton ref={ref} {...menu} {...props} {...disclosure.props}>
-          {(disclosureProps) => cloneElement(disclosure, disclosureProps)}
+          {(disclosureProps: React.HTMLAttributes<HTMLElement>) =>
+            cloneElement(disclosure, disclosureProps)
+          }
         </MenuButton>
         <Styled.MenuWrapper {...menu} {...menuProps} role="none">
           <Styled.Menu $isMainNav={isMainNav}>

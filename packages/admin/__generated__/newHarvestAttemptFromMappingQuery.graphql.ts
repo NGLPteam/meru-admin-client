@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4632564f3c35b34f59aff52a4694a312>>
+ * @generated SignedSource<<491c1696197caf0e0dcaf6abbc0acf31>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 export type HarvestTargetKind = "COLLECTION" | "COMMUNITY" | "%future added value";
 export type newHarvestAttemptFromMappingQuery$variables = {

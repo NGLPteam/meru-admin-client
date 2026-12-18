@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<c521249849798013e7e1112a23ce3943>>
+ * @generated SignedSource<<85793227ad4b36e65e4d531524e914b6>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type ContributorTypeaheadQuery$variables = {
   query: string;
 };

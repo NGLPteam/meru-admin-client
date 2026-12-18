@@ -1,5 +1,5 @@
 [vars]
-yarn_version = "4.18.1"
+pnpm_version = "12.29.0"
 node_version = "24.24.0"
 node_engine = '{{ vars.node_version | split(pat=".") | first }}.x'
 
@@ -7,8 +7,8 @@ node_engine = '{{ vars.node_version | split(pat=".") | first }}.x'
 corepack = false
 version = "{{vars.node_version}}"
 
-[tools.yarn]
-version = "{{vars.yarn_version}}"
+[tools.pnpm]
+version = "{{vars.pnpm_version}}"
 
 [hooks.postinstall]
 task = "sync-tool-versions"

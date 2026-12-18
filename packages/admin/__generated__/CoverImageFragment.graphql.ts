@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<bdcfcf6b097f900240c994e769d87fff>>
+ * @generated SignedSource<<b2b5a33cd72e88490a597243d4cad8d8>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type AttachmentStorage = "CACHE" | "DERIVATIVES" | "REMOTE" | "STORE" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type CoverImageFragment$data = {

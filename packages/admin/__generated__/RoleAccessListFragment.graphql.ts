@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<748079702187feb8a7c4291fde2d72ea>>
+ * @generated SignedSource<<1f15f43ee4e9971d7d3026722fbe076c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type RoleAccessListFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"RoleAccessGrantsListFragment" | "RoleAssignedUsersListFragment">;

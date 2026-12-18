@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<23b73e59f3d9e5e92a3eb4404e802aa7>>
+ * @generated SignedSource<<87b464134ead30189099ba02c71fab7d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityOrderingAddFormFragment$data = {
   readonly collection: {

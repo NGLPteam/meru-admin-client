@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<25db71ee6dff6eb8c484647053da6bfe>>
+ * @generated SignedSource<<097be0db96a139d6d43b585580d10c1c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UpsertContributionInput = {
   clientMutationId?: string | null | undefined;

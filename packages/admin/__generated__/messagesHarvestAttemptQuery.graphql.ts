@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<195d2ef963a28cd333a6202c7efb0825>>
+ * @generated SignedSource<<1ccfda0ac2404fb38a15c7308aa74812>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMessageLevel = "DEBUG" | "ERROR" | "FATAL" | "INFO" | "TRACE" | "WARN" | "%future added value";
 export type messagesHarvestAttemptQuery$variables = {

@@ -4,7 +4,7 @@ import {
   Draggable,
   Droppable,
   DragUpdate,
-} from "react-beautiful-dnd";
+} from "@hello-pangea/dnd";
 import { useCombobox, useMultipleSelection } from "downshift";
 import { useTranslation } from "react-i18next";
 import BaseInputWrapper from "../BaseInputWrapper";
@@ -12,7 +12,7 @@ import BaseArrayList, { BaseArrayListItem } from "../BaseArrayList";
 import HiddenMultiselect from "./HiddenMultiselect";
 import * as Styled from "./Multiselect.styles";
 import type InputProps from "../inputType";
-import type { DraggingStyle, NotDraggingStyle } from "react-beautiful-dnd";
+import type { DraggingStyle, NotDraggingStyle } from "@hello-pangea/dnd";
 
 // Redecalare forwardRef
 declare module "react" {
@@ -200,9 +200,9 @@ function Multiselect<T extends Record<string, unknown>>(
           </Styled.Button>
           <Styled.List {...getMenuProps()} open={isOpen}>
             {getFilteredOptions().map((item, index) => (
-              /* eslint-disable react/jsx-key */
               <Styled.ListItem
-                {...getItemProps({ key: `item${index}`, index, item })}
+                key={`item${index}`}
+                {...getItemProps({ index, item })}
               >
                 {item.node || item.label}
               </Styled.ListItem>

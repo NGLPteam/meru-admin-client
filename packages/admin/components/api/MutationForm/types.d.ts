@@ -81,10 +81,8 @@ export type MutationName<M extends MutationParameters> = {
     : never;
 }[keyof M["response"]];
 
-// eslint-disable-next-line prettier/prettier
-export type PayloadWithErrors<
-  M extends MutationParameters
-> = M["response"][MutationName<M>] & MutationForm_mutationErrors$key;
+export type PayloadWithErrors<M extends MutationParameters> =
+  M["response"][MutationName<M>] & MutationForm_mutationErrors$key;
 
 interface PayloadFragments {
   __fragments?: {
@@ -92,7 +90,6 @@ interface PayloadFragments {
   };
 }
 
-// eslint-disable-next-line prettier/prettier
 export type PayloadWithFragments<M extends MutationParameters> = NonNullable<
   M["response"][MutationName<M>] & PayloadFragments
 >;

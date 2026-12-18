@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9fd8a3b461772f95357a08e130c65928>>
+ * @generated SignedSource<<04baafc0bf2b1a23db643d1d41e3a9ad>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ChildEntityKind = "COLLECTION" | "ITEM" | "%future added value";
 export type CollectionUpdateDrawerQuery$variables = {

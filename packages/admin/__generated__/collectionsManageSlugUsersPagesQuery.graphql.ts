@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7cbbcb43a3d5e0e30207f28cbaa457e8>>
+ * @generated SignedSource<<6cd1b7fe73f4bb4ed80d56c874c8d5da>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SimpleOrder = "OLDEST" | "RECENT" | "%future added value";
 export type collectionsManageSlugUsersPagesQuery$variables = {

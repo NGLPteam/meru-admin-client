@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b2574dc8610f70815f647161bffb3078>>
+ * @generated SignedSource<<6f57030e3b79fd86a20edf674dee1fc1>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type MarkdownPropertyFragment$data = {
   readonly content: string | null | undefined;

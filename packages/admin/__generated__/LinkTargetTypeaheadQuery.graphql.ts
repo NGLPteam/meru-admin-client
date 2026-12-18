@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b6be9eab7d129c613af3bcbf9bffb2a3>>
+ * @generated SignedSource<<c476d6ee715236df529921e58e8cd704>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type LinkTargetTypeaheadQuery$variables = {
   slug: string;

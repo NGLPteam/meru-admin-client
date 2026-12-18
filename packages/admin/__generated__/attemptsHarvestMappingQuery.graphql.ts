@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7e9f40df572d70ecba3c877e7fb2cbc2>>
+ * @generated SignedSource<<33fb68d92724ea6c0b80fdb547714837>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestAttemptOrder = "DEFAULT" | "OLDEST" | "RECENT" | "%future added value";
 export type attemptsHarvestMappingQuery$variables = {

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b36913ebe4e773655912ba3ca15dab24>>
+ * @generated SignedSource<<2ac4ab78053569b7caf784aec89b605b>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserLayoutFragment$data = {
   readonly email: string | null | undefined;

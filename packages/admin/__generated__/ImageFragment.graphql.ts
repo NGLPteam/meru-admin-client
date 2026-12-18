@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<5d4fa860f6bc80fb9aa356be515851c7>>
+ * @generated SignedSource<<e7927ac4f7acfab1280b44af99c300ed>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ImageFragment$data = {
   readonly alt: string | null | undefined;

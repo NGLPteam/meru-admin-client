@@ -4,7 +4,7 @@ import {
   Droppable,
   Draggable,
   DragUpdate,
-} from "react-beautiful-dnd";
+} from "@hello-pangea/dnd";
 import { OrderDefinition } from "types/graphql-schema";
 import { IconFactory } from "components/factories";
 import capitalize from "lodash/capitalize";

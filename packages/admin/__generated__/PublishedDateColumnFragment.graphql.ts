@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<04ed691c7c1367b1b51858ac7e7098a5>>
+ * @generated SignedSource<<5a3e6c1dcb3fe6be38494ec657ccc985>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type PublishedDateColumnFragment$data = {
   readonly published: {

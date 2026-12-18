@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9f57596ea36ba84f3caca38b9359c325>>
+ * @generated SignedSource<<0557f55acbd446e3ddcd16f35cab693e>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPermalinksUpdateDrawerQuery$variables = {
   permalinkSlug: string;

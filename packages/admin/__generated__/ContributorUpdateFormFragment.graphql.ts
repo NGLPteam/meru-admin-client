@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4f7f5f5a0521cdd2eac2e6c683033756>>
+ * @generated SignedSource<<46d60dca8b0137237175aef8b8f0c009>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ContributorUpdateFormFragment$data = {
   readonly __typename: "OrganizationContributor";

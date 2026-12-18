@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<6aad927702ddc7b7c0fecd32693e99f7>>
+ * @generated SignedSource<<df5c8e1b46171d4d836233abe105879b>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPurgeInput = {
   clientMutationId?: string | null | undefined;

@@ -1,4 +1,4 @@
-import { Ref, useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { Controller } from "react-hook-form";
 import { graphql, useRelayEnvironment, fetchQuery } from "react-relay";
 import { useTranslation } from "react-i18next";
@@ -13,11 +13,13 @@ import type { FieldValues, Control, Path } from "react-hook-form";
 
 type TypeaheadProps = React.ComponentProps<typeof BaseTypeahead>;
 
-const ContributorTypeahead = <T extends FieldValues = FieldValues>(
-  { control, name, label, disabled, required }: Props<T>,
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
-  _ref: Ref<HTMLInputElement>,
-) => {
+const ContributorTypeahead = <T extends FieldValues = FieldValues>({
+  control,
+  name,
+  label,
+  disabled,
+  required,
+}: Props<T>) => {
   const [q, setQ] = useState("a");
   const [data, setData] = useState<Query["response"]>();
 
@@ -88,8 +90,10 @@ const ContributorTypeahead = <T extends FieldValues = FieldValues>(
   );
 };
 
-interface Props<T extends FieldValues = FieldValues>
-  extends Omit<TypeaheadProps, "options" | "name"> {
+interface Props<T extends FieldValues = FieldValues> extends Omit<
+  TypeaheadProps,
+  "options" | "name"
+> {
   control: Control<T>;
   name: Path<T>;
 }

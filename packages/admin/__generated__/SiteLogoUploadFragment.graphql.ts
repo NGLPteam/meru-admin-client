@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d32b3268d86ca708a47b13313ac8cf44>>
+ * @generated SignedSource<<fa7b86d8e78fc0303b873dc081679379>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type AttachmentStorage = "CACHE" | "DERIVATIVES" | "REMOTE" | "STORE" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type SiteLogoUploadFragment$data = {

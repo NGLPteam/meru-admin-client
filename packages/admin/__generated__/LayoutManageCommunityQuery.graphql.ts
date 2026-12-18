@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<41b04b423108634727a0f4ac4426b0ab>>
+ * @generated SignedSource<<aaf2e95d375546dd0bb6d35feb0dabb0>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type LayoutManageCommunityQuery$variables = {
   slug: string;

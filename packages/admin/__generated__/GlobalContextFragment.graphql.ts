@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<16f1d4df36fa84a1a4a941504d28e279>>
+ * @generated SignedSource<<1fc3b066abdfa14da5870f6116bd639f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type GlobalContextFragment$data = {
   readonly globalConfiguration: {

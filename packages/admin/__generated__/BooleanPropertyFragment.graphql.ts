@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<84fdfe35d0ce358ecef7c43e7420c6c4>>
+ * @generated SignedSource<<d7e89de72a8edfee4aa79a0e6d173cc3>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type BooleanPropertyFragment$data = {
   readonly checked: boolean | null | undefined;

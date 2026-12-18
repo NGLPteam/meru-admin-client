@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<076ed2b0de1c9c2668788625a6476636>>
+ * @generated SignedSource<<92115246159441ce6800d75ae6fb4ead>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type ChildEntityKind = "COLLECTION" | "ITEM" | "%future added value";
 export type HarvestModificationStatus = "MODIFIED" | "PRISTINE" | "UNHARVESTED" | "%future added value";
 import { FragmentRefs } from "relay-runtime";

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<db9d9f81fde8282b99ef872b215169d6>>
+ * @generated SignedSource<<935f09c1f161527eb3860f398e66f76a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type EntityDescendantScopeFilter = "ALL" | "ANY_ENTITY" | "ANY_LINK" | "COLLECTION" | "COLLECTION_OR_LINK" | "ITEM" | "ITEM_OR_LINK" | "LINKED_COLLECTION" | "LINKED_ITEM" | "%future added value";
 export type EntityTypeaheadQuery$variables = {
   query: string;

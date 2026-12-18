@@ -5,7 +5,7 @@ import * as Styled from "./ButtonControl.styles";
 type IconFactoryProps = React.ComponentProps<typeof IconFactory>;
 type AuthorizeProps = React.ComponentProps<typeof Authorize>;
 
-const ButtonControl = forwardRef(
+const ButtonControl = forwardRef<HTMLButtonElement, Props>(
   (
     {
       children,
@@ -18,7 +18,7 @@ const ButtonControl = forwardRef(
       size,
       onClick,
       ...props
-    }: Props,
+    },
     ref,
   ) => {
     const handleClick = onClick

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<31129f5315f6721981c83cc0ccf63a6e>>
+ * @generated SignedSource<<1b00e7df228f7121de9b5e8209d63cf2>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SearchWithFiltersFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"SearchFilterDrawerFragment">;

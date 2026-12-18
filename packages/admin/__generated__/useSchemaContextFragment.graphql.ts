@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<53fd03db74d3330a20875b701cae0620>>
+ * @generated SignedSource<<70fcf14e8e68e9f4033c8261e5679d9e>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type AssetKind = "archive" | "audio" | "document" | "image" | "pdf" | "unknown" | "video" | "%future added value";
 export type ContributorKind = "organization" | "person" | "%future added value";
 import { FragmentRefs } from "relay-runtime";

@@ -5,8 +5,8 @@ type BaseProps = React.ComponentProps<typeof ButtonControl>;
 /**
  * A button control that opens a drawer
  */
-const ButtonControlDownload = forwardRef(
-  ({ children, ...props }: Props, ref) => {
+const ButtonControlDownload = forwardRef<HTMLButtonElement, Props>(
+  ({ children, ...props }, ref) => {
     return (
       <ButtonControl
         as="a"

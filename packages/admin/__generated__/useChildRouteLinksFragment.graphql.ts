@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<158bce4264039da0077d877a825708bd>>
+ * @generated SignedSource<<e283d11609ff60b908a374b081c45d88>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type ChildEntityKind = "COLLECTION" | "ITEM" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type useChildRouteLinksFragment$data = {

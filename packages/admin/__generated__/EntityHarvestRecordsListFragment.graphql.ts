@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b0187b18d1c693b9d835c8aac4655811>>
+ * @generated SignedSource<<336b2c8cb450d0f90ad0543496bb7013>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestRecordStatus = "ACTIVE" | "DELETED" | "PENDING" | "SKIPPED" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type EntityHarvestRecordsListFragment$data = {

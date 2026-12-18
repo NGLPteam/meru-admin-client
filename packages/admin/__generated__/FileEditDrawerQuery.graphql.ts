@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<70bedfcf306f4499e71219ee51049ec4>>
+ * @generated SignedSource<<69e77ee7ee99a8d9e810de9fe20fa978>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type FileEditDrawerQuery$variables = {
   slug: string;

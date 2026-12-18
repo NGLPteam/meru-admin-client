@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8fafd4124b577ff5411c5f4a6d346f2f>>
+ * @generated SignedSource<<2fc8a10c76c7fa97c129062e72385430>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type RoleSelectFragment$data = {
   readonly assignableRoles: ReadonlyArray<{

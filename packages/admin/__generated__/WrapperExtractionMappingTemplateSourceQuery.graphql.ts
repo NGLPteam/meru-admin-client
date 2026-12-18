@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<febd517dc5cd8bff8df56b1883924e72>>
+ * @generated SignedSource<<4f291ccc9f24a021badc401c632d78cc>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type WrapperExtractionMappingTemplateSourceQuery$variables = {
   slug: string;
 };

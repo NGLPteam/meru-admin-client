@@ -11,7 +11,7 @@ type Props = {
   mode?: string;
   type: "attempt" | "source";
   title?: string;
-  formRef: React.MutableRefObject<HTMLFormElement | null>;
+  formRef: React.RefObject<HTMLFormElement | null>;
 };
 
 export default function PruneEntitiesForm({

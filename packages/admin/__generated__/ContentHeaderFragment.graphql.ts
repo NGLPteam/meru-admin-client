@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<6257677434342b82c988ffffea8922f2>>
+ * @generated SignedSource<<92d2c41d69748218c397eb3950eb248f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ContentHeaderFragment$data = {
   readonly markedForPurge: boolean;

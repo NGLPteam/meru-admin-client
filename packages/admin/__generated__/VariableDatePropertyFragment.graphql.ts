@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a0f598cb5ae16525c5929821eb3bf740>>
+ * @generated SignedSource<<63bdde3c12a3d92c6cdd98d4ce47230b>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type VariableDatePropertyFragment$data = {
   readonly dateWithPrecision: {

@@ -17,7 +17,6 @@ updates:
         patterns:
           - "next"
           - "@next/*"
-          - "eslint-config-next"
       react:
         patterns:
           - "react"
@@ -43,7 +42,7 @@ updates:
           - "@graphql-eslint/*"
           - "@typescript-eslint/*"
           - "globals"
-          - "prettier"
+          - "oxfmt"
       i18n:
         patterns:
           - "i18next"

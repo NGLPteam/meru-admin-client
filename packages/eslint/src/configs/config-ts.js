@@ -49,6 +49,8 @@ module.exports = {
     "react-hooks/rules-of-hooks": ["warn"],
     "react/react-in-jsx-scope": ["off"],
     "react/display-name": ["off"],
+    // React 19 ignores propTypes; TypeScript checks props instead.
+    "react/prop-types": ["off"],
 
     // Import rules
     "import/order": [

@@ -16,7 +16,7 @@ import ErrorFallback from "./ErrorFallback";
 import type { OperationType } from "relay-runtime";
 
 interface Props<T extends OperationType> {
-  query: OperationType | GraphQLTaggedNode;
+  query: GraphQLTaggedNode;
   variables?: T["variables"];
   children: PreloadQueryRenderer<T>;
   options?: QueryOptions;

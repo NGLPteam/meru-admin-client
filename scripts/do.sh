@@ -18,7 +18,7 @@ run_command() {
     admin)
       >&2 echo "Running command '${cmd}' for WDP App '${app}'"
 
-      yarn workspace "@wdp/$app" run "$cmd"
+      pnpm --filter "@wdp/$app" run "$cmd"
       ;;
     *)
       npm-run-all -l --parallel "$cmd":*

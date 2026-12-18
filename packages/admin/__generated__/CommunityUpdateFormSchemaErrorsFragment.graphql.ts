@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8c1f4e6c7c9257cd278e9cf0e25d7676>>
+ * @generated SignedSource<<672438cc3c7a58451a131c4bc5d6b887>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CommunityUpdateFormSchemaErrorsFragment$data = {
   readonly schemaErrors: ReadonlyArray<{

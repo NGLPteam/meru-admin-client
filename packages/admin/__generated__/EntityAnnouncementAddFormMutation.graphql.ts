@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9d7347e09a8f5338dada6a1e36fb6c5d>>
+ * @generated SignedSource<<abdc966cf2625c5e3f5581bfc9fef883>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CreateAnnouncementInput = {
   body: string;

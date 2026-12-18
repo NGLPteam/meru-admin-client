@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<423427d5a385d8d381a02ea504ec9c7b>>
+ * @generated SignedSource<<e4248b70853739c73fe3cb7cefeb6411>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityOrderingEditDrawerQuery$variables = {
   identifier: string;

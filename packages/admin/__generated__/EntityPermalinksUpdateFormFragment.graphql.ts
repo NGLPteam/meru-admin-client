@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<55d44496e5e4e44ac187fc402e46a878>>
+ * @generated SignedSource<<a5e11afed85d043756cbaff50e50544a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPermalinksUpdateFormFragment$data = {
   readonly canonical: boolean;

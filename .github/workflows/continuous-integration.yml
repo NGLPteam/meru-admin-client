@@ -22,8 +22,11 @@ jobs:
 
       - name: "Lint Client"
         run: |
-          yarn lint
+          pnpm lint
         working-directory: ./
+
+      - name: "Check formatting"
+        run: pnpm format:check
 
   build:
     runs-on: ubuntu-latest
@@ -31,6 +34,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup
-      - env:
-          NODE_ENV: development
-        run: yarn build:ci
+      - run: pnpm build:ci

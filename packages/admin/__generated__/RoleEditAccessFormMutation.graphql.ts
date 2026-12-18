@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<cfbd1baf5bef8ec02bf08af4094c60e4>>
+ * @generated SignedSource<<12261ca983a9c2118e31d785c3169234>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type GrantAccessInput = {
   clientMutationId?: string | null | undefined;

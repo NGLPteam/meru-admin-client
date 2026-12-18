@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<0b474a5a8c726639b7fcfcf091d1ce01>>
+ * @generated SignedSource<<d16195c678d77c9c4cc79e5641dade3f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type FullTextKind = "HTML" | "MARKDOWN" | "TEXT" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type FullTextPropertyFragment$data = {

@@ -83,7 +83,7 @@ export default class AppDocument extends Document<Props> {
 
   render() {
     return (
-      <Html lang="en-US">
+      <Html lang="en-US" data-scroll-behavior="smooth">
         <Head>
           <link rel="icon" href="/favicon.ico" />
           {FONTS.map((font) => (

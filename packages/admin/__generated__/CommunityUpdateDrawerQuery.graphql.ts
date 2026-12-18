@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<70f57c17ad928e90423cd88b6c1d6334>>
+ * @generated SignedSource<<e88b74335b62eeae32511ea54ee3439f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CommunityUpdateDrawerQuery$variables = {
   communitySlug: string;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<c90eb12cd27eef42859013b637f02c83>>
+ * @generated SignedSource<<ff3805b8ff5fc0b0dab48cbea34bb169>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type Direction = "ASCENDING" | "DESCENDING" | "%future added value";
 export type OrderingDirectSelection = "CHILDREN" | "DESCENDANTS" | "NONE" | "%future added value";
 export type OrderingRenderMode = "FLAT" | "TREE" | "%future added value";

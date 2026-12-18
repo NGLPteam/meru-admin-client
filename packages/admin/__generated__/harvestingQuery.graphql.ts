@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7cdb3e8e9e70456736f756db3866c72a>>
+ * @generated SignedSource<<b3972f44764bfb2dbdabf2358a46bf4b>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type harvestingQuery$variables = {
   page: number;

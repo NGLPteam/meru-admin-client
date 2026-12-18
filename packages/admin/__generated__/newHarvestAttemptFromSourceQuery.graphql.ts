@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8b45ce773e775406c0160448380f0728>>
+ * @generated SignedSource<<69b259482df1239de11e6da835767965>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 export type newHarvestAttemptFromSourceQuery$variables = {
   slug: string;

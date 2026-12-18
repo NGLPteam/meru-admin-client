@@ -4,11 +4,6 @@ const images = {
   remotePatterns: [
     {
       protocol: "https",
-      hostname: "https://api.sandbox.meru.host/graphql",
-      port: "",
-    },
-    {
-      protocol: "https",
       hostname: "wdp-api-staging.s3.us-west-2.amazonaws.com",
       port: "",
     },
@@ -45,7 +40,7 @@ const images = {
     {
       protocol: "http",
       hostname: "localhost",
-      port: "6224"
+      port: "6224",
     },
   ],
   deviceSizes: [640, 750, 828, 1080, 1200, 1310, 1920],
@@ -63,6 +58,9 @@ const compiler = {
 };
 
 const nextConfig = {
+  // Stop `next dev` from writing an AGENTS.md file into the repo.
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   transpilePackages: ["@spissvinkel/alea"],
   images,
   logging: {

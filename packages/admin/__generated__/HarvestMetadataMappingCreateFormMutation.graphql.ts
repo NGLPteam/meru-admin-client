@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<141e6d384cb8656974ed6216af9b7614>>
+ * @generated SignedSource<<d713edf579ec8fbcba82ca8709e96695>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMetadataMappingField = "IDENTIFIER" | "RELATION" | "TITLE" | "%future added value";
 export type HarvestMetadataMappingCreateInput = {

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<c700c16ce9d8929164820d40f4e934a5>>
+ * @generated SignedSource<<675e24c09cd67435b497dd8b1aefb2bb>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type AssetKind = "archive" | "audio" | "document" | "image" | "pdf" | "unknown" | "video" | "%future added value";
 export type UploadStorage = "CACHE" | "%future added value";

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f528c04567f86a1e4d8fab7d1b12a891>>
+ * @generated SignedSource<<7df68d70fb23f01cbef1063988c9b844>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ItemListSearchFragment$data = {
   readonly results?: {

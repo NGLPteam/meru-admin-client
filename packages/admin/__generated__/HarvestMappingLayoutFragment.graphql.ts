@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<bbcd929344aa0f5e3fe5924a5a9cc625>>
+ * @generated SignedSource<<77f415c70e0cf069ba363602ffd47d0d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestTargetKind = "COLLECTION" | "COMMUNITY" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMappingLayoutFragment$data = {

@@ -6,7 +6,7 @@ import { useRef } from "react";
  * @returns the lazily-initalized value
  */
 export default function useLazyRef<T>(init: LazyRefInit<T>): T {
-  const ref = useRef<T>();
+  const ref = useRef<T | undefined>(undefined);
 
   if (!ref.current) {
     ref.current = init();

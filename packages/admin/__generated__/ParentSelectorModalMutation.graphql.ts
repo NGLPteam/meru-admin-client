@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<255c5dcbfc09de215f6e7477dc727c61>>
+ * @generated SignedSource<<be5e93c165d91e4c516aa350ca20c4aa>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ReparentEntityInput = {
   childId: string;

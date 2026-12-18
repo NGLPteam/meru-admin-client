@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<08052d397cac7057e7ea6b477f4b0f25>>
+ * @generated SignedSource<<ace1c76b85eca657483acb11eb2e4771>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type PropertyApplicationStrategy = "APPLY" | "SKIP" | "%future added value";
 export type AlterSchemaVersionInput = {

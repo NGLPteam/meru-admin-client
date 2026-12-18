@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<ab0756a596e93860438ae9640b538da9>>
+ * @generated SignedSource<<ca891fb52b92580c9b806d9afd2ea76e>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type DestroyPageInput = {
   clientMutationId?: string | null | undefined;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f1ba37bf4a1cf24cdc1b5304fec115ed>>
+ * @generated SignedSource<<79ea1bc93a2256fdd53d17d80de726d7>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type OrderingSchemaFilterInput = {
   identifier: string;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a751f62aa3792405e740f68272efa436>>
+ * @generated SignedSource<<6020ad0485df343614dbe7925cbb1b2d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type SchemaKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 export type EntitySelectorControllerCommunitiesQuery$variables = Record<PropertyKey, never>;
 export type EntitySelectorControllerCommunitiesQuery$data = {

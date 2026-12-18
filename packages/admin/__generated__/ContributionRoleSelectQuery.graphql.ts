@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9cdf409f9bd9dfb93c0372abc1aecee9>>
+ * @generated SignedSource<<5f7a4f010b0d58a73c86e343d7142adb>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type ContributionRoleSelectQuery$variables = {
   id?: string | null | undefined;
 };

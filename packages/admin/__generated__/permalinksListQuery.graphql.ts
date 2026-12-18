@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a186ca04b052fca21668bd8073f369d7>>
+ * @generated SignedSource<<3d785db72ca38e7e3694a570ee866310>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type PermalinkOrder = "DEFAULT" | "OLDEST" | "RECENT" | "%future added value";
 export type permalinksListQuery$variables = {

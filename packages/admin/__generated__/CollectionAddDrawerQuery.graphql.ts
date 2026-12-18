@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<73949155dacad761f352130432495804>>
+ * @generated SignedSource<<dbc3229f16feb8f05c5d4be5dc5e7994>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 export type CollectionAddDrawerQuery$variables = {

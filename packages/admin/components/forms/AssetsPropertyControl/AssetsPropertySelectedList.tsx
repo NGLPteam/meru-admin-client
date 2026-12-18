@@ -4,7 +4,7 @@ import {
   Draggable,
   Droppable,
   DragUpdate,
-} from "react-beautiful-dnd";
+} from "@hello-pangea/dnd";
 import BaseArrayList, { BaseArrayListItem } from "../BaseArrayList";
 import { Option, Value } from "./AssetsPropertySelect";
 

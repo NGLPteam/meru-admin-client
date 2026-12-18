@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<17b029e65563c670dab51e8ecc94f314>>
+ * @generated SignedSource<<31382e9de47ab42a80a59a44ea8e56db>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaSelectorDataFragment$data = {
   readonly entityId?: string;

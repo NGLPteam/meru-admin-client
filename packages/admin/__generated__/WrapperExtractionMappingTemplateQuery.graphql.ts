@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<cfd9f08f06595849a4eebc3b30496fba>>
+ * @generated SignedSource<<be7a54e388b2cf3496d736df4f25bc5a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type WrapperExtractionMappingTemplateQuery$variables = Record<PropertyKey, never>;
 export type WrapperExtractionMappingTemplateQuery$data = {
   readonly harvestExamples: ReadonlyArray<{

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<1d935658bd91c8c6a96a4f9c18f75100>>
+ * @generated SignedSource<<5a496577a76b8571ab1be286cde59c63>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestMetadataMappingField = "IDENTIFIER" | "RELATION" | "TITLE" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMetadataMappingsListFragment$data = {

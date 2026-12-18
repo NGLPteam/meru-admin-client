@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<6ba2ca2bed240e52c2f917c65f4f0d28>>
+ * @generated SignedSource<<aa22e159236d3a08441742cee742adff>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type getEntityTitleFragment$data = {
   readonly __typename: string;

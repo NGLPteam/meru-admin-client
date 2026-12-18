@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4ed66344c86747d289b9d3b9265c119a>>
+ * @generated SignedSource<<6444894b8f7a24250b22bd55bea8e29c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestModificationStatus = "MODIFIED" | "PRISTINE" | "UNHARVESTED" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type ItemLayoutFragment$data = {

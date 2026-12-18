@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<fd17f3ce6abb444aec1b618d4cb36f83>>
+ * @generated SignedSource<<4409be94143770f669af39dd31e70a06>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaFormFieldsContextRefetchQuery$variables = {
   id: string;

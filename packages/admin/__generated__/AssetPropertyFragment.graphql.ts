@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a452d261b758657a36188ac18765419c>>
+ * @generated SignedSource<<67b44e3f6eea32278fca70951f8c1d9a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type AssetPropertyFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"ScalarPropertyFragment">;

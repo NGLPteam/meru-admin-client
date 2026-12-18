@@ -1,6 +1,6 @@
 /* eslint-disable */
 import { useCallback, useEffect, useReducer, useRef } from "react";
-import type { ChangeEventHandler, Dispatch, MutableRefObject } from "react";
+import type { ChangeEventHandler, Dispatch, RefObject } from "react";
 import clamp from "lodash/clamp";
 
 import type {
@@ -26,7 +26,7 @@ export default function useUploadReducer({
   const fileInputRef = useWatchUppy(dispatch, uppy);
 
   const selectFile = useCallback(function (
-    event: React.ChangeEvent<HTMLInputElement>
+    event: React.ChangeEvent<HTMLInputElement>,
   ) {
     event.stopPropagation();
 
@@ -37,8 +37,7 @@ export default function useUploadReducer({
     } else {
       dispatch({ type: "deselect" });
     }
-  },
-  []);
+  }, []);
 
   useEffect(
     function startUpload() {
@@ -74,7 +73,7 @@ export default function useUploadReducer({
         }
       };
     },
-    [state.file]
+    [state.file],
   );
 
   return { state, dispatch, fileInputRef, selectFile };
@@ -87,7 +86,7 @@ interface UploadReducerReturn {
   fileInputRef: FileInputRef;
 }
 
-type FileInputRef = MutableRefObject<HTMLInputElement | undefined>;
+type FileInputRef = RefObject<HTMLInputElement | undefined>;
 
 /**
  * A hook that sets up various event handlers with the provided uppy instance,
@@ -96,7 +95,7 @@ type FileInputRef = MutableRefObject<HTMLInputElement | undefined>;
  * It also sets up a ref that needs to be attached to the file input.
  */
 function useWatchUppy(dispatch: Dispatch<Action>, uppy: Uppy<"strict">) {
-  const fileInputRef = useRef<HTMLInputElement>();
+  const fileInputRef = useRef<HTMLInputElement | undefined>(undefined);
 
   useEffect(function addUppyEvents() {
     const onUploadComplete: UploadCompleteCallback<AssetMeta> = (result) => {
@@ -112,7 +111,7 @@ function useWatchUppy(dispatch: Dispatch<Action>, uppy: Uppy<"strict">) {
 
     const onUploadSuccess: UploadSuccessCallback<AssetMeta> = (
       file,
-      body: { uploadURL?: string }
+      body: { uploadURL?: string },
     ) => {
       const { uploadURL } = body;
 
@@ -207,7 +206,7 @@ function calculatePercentUploaded(progress?: Progress): number | null {
 
 function toFileUpload(
   file: UppyFile<AssetMeta>,
-  uploadURL: string
+  uploadURL: string,
 ): UploadedFileInput {
   const input: UploadedFileInput = {
     id: uploadURL,

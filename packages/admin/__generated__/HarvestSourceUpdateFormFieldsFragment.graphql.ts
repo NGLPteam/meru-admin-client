@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<99bf7cec1328124e97c5598268d3563a>>
+ * @generated SignedSource<<3d9fcc2118b1c4505149da1bc42a9425>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 export type HarvestProtocol = "OAI" | "PRESSBOOKS" | "UNKNOWN" | "%future added value";
 import { FragmentRefs } from "relay-runtime";

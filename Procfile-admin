@@ -1,1 +1,1 @@
-web: yarn start:admin
+web: pnpm start:admin

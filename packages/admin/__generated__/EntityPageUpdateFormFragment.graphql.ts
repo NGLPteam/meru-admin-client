@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<5c5ef57047c7dcca57882836ad278e1f>>
+ * @generated SignedSource<<5d69eab63d34d168f6ecd426c011643d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPageUpdateFormFragment$data = {
   readonly page: {

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<90c849936bc230e849029ecd96916836>>
+ * @generated SignedSource<<ff8e90a6ccee6d0e5264a551739fd916>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CommunityLayoutFragment$data = {
   readonly id: string;
