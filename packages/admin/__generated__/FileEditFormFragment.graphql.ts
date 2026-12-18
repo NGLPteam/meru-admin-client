@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<079e7e5c75a9c6040bc097a3d4f47745>>
+ * @generated SignedSource<<5f87514f80a0b2ebbe04ea58e51bd9d9>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type AssetKind = "archive" | "audio" | "document" | "image" | "pdf" | "unknown" | "video" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type FileEditFormFragment$data = {

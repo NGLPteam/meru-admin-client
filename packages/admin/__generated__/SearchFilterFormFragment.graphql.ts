@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7944f2d538b5bb2310ca587113b9ff2b>>
+ * @generated SignedSource<<af4627a4feaf2cbf8a4df5c74df49465>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SearchFilterFormFragment$data = {
   readonly coreProperties: ReadonlyArray<{

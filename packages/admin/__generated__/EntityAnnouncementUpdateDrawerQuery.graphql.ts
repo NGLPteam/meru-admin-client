@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d653e922a9e5374205fa19b809a2e42e>>
+ * @generated SignedSource<<f340d43beb4b14e8104cfe25ddca0002>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityAnnouncementUpdateDrawerQuery$variables = {
   announcementSlug: string;

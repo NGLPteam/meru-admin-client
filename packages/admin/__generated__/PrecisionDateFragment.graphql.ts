@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<ba6ca8235ed9fd40028ac955ae1e637b>>
+ * @generated SignedSource<<1d1ef7f0c96084fe440f9a2ac6451d34>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type DatePrecision = "DAY" | "MONTH" | "NONE" | "YEAR" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type PrecisionDateFragment$data = {

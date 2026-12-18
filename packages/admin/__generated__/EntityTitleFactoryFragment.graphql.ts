@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2d67c03d4820eeb38050d784b759d184>>
+ * @generated SignedSource<<ecbf86bb3329319c7dd5d7bef9e82d86>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityTitleFactoryFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"getEntityTitleFragment">;

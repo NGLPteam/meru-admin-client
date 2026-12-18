@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7e5bff3664c3af316270143c3c0f8f45>>
+ * @generated SignedSource<<a0f91df2486df1db9274bc2b08a4e767>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HeroImageLayout = "ONE_COLUMN" | "TWO_COLUMN" | "%future added value";
 export type UploadStorage = "CACHE" | "%future added value";

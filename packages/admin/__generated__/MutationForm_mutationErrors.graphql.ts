@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<eb20a14127ccb9d8e1874e6b5fe6a77f>>
+ * @generated SignedSource<<3435bbff0499d7d6b0955a285a160cef>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type MutationForm_mutationErrors$data = {
   readonly attributeErrors: ReadonlyArray<{

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<3b3f1945167bd054a8e0d8eceabc91ee>>
+ * @generated SignedSource<<8a71bd61ef893cebf21d4b044b1594e6>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ProviderBarFragment$data = {
   readonly site: {

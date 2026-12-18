@@ -13,6 +13,6 @@
     "depcheck": "depcheck"
   },
   "devDependencies": {
-    "depcheck": "^1.4.7"
+    "depcheck": "catalog:"
   }
 }

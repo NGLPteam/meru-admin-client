@@ -32,7 +32,7 @@ export default function TitleMarkdown({ children, ...props }: MarkdownProps) {
       components={{
         p: "span",
         li: "span",
-        ol: FakeList as unknown as keyof Components,
+        ol: FakeList as Components["ol"],
         ul: "span",
       }}
       {...props}

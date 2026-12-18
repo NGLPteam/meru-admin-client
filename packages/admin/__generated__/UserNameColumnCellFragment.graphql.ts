@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<25ff48922227f93f84527f5835c973b3>>
+ * @generated SignedSource<<610ac610303d0113ac938999de08a4a1>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserNameColumnCellFragment$data = {
   readonly name: string | null | undefined;

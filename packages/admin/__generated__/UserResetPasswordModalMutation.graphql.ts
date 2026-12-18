@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<692caa82eb29a82c5d253e421ddb5eb0>>
+ * @generated SignedSource<<a1d3dd7e0ea76d499db7f8f51af8db06>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type ClientLocation = "ADMIN" | "FRONTEND" | "%future added value";
 export type UserResetPasswordInput = {
   clientId: string;

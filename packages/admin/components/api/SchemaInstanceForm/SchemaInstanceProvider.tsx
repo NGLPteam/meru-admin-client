@@ -30,10 +30,8 @@ export default function SchemaInstanceProvider({
   const notify = useNotify();
   const { t } = useTranslation();
 
-  // eslint-disable-next-line prettier/prettier
-  const [apply] = useMutation<SchemaInstanceProviderApplyMutation>(
-    applyMutation
-  );
+  const [apply] =
+    useMutation<SchemaInstanceProviderApplyMutation>(applyMutation);
 
   const form = useForm({
     defaultValues: context.fieldValues,

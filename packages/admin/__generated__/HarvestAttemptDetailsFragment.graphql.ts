@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2365c8bd074345c05f82823d181e9743>>
+ * @generated SignedSource<<1737068ebb68d031e58496ca8f332836>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestAttemptState = "CANCELLED" | "EXECUTING" | "EXTRACTED" | "PENDING" | "SCHEDULED" | "%future added value";
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 export type HarvestScheduleMode = "MANUAL" | "SCHEDULED" | "%future added value";

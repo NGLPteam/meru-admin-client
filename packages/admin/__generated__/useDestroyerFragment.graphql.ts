@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<1e24cf347f2c5c35beae868f926f5b75>>
+ * @generated SignedSource<<5512e70f05f7d0430be6873e3bdcd7ba>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type useDestroyerFragment$data = {
   readonly destroyed?: boolean | null | undefined;

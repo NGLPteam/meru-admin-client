@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f808f55483f6f898480aeda24af2900a>>
+ * @generated SignedSource<<d4db177547bd8f4ba91f9d54bfe0b1d5>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type GroupPropertyFragment$data = {
   readonly legend: string | null | undefined;

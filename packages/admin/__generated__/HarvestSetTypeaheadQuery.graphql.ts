@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<cc5114cbdfe19a639457f84b9b5dcaff>>
+ * @generated SignedSource<<134b17f321e0702a2cd0f8e5e10801a0>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type HarvestSetTypeaheadQuery$variables = {
   q: string;
   slug: string;

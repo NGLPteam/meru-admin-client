@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<485317d1041ac3b96b398253b046d338>>
+ * @generated SignedSource<<66c8e174367d48768b6c1d1aca194a07>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPageUpdateDrawerQuery$variables = {
   entitySlug: string;

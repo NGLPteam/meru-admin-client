@@ -2,7 +2,6 @@ import { Suspense } from "react";
 import Head from "next/head";
 import { SSRKeycloakProvider, SSRCookies } from "@react-keycloak/ssr";
 import { RecordMap } from "relay-runtime/lib/store/RelayStoreTypes";
-import { appWithTranslation } from "next-i18next";
 import { useRouter } from "next/router";
 import { KeycloakRelayProvider, keycloakConfig } from "@wdp/lib/keycloak";
 import {
@@ -125,4 +124,4 @@ interface InitialProps {
 
 type KeycloakProviderProps = React.ComponentProps<typeof SSRKeycloakProvider>;
 
-export default appWithTranslation(NGLPApp);
+export default NGLPApp;

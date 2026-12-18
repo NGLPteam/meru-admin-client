@@ -1,0 +1,26 @@
+packages:
+  - "packages/*"
+
+nodeLinker: hoisted
+
+# Packages must be published at least 3 days (in minutes) before they can be
+# installed. `@castiron/*` is our own scope, so it's exempt.
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@castiron/*"
+
+# No dependency needs its install script to work here. List one as `true` if that
+# changes; pnpm fails the install when a new one shows up.
+allowBuilds:
+  core-js: false
+  preact: false
+  sharp: false
+
+# Dependencies shared by more than one workspace. Each workspace references these
+# as `catalog:`, so the version is set here once and can't drift.
+catalog:
+  concurrently: ^8.2.2
+  depcheck: ^1.4.7
+  eslint: ^8.57.0
+  graphql: ^16.8.1
+  oxfmt: ^0.83.0

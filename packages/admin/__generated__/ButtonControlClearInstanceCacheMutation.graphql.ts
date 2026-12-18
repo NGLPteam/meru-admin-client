@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a7f4b46619a4cd75f2b082d80c9982de>>
+ * @generated SignedSource<<ef670e96a82f9f1742cfae5af9827f01>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type FrontendCacheRevalidateInstanceInput = {
   clientMutationId?: string | null | undefined;
 };

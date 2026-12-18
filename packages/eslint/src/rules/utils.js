@@ -57,7 +57,7 @@ function getModuleName(filePath) {
   // foo-bar -> fooBar
   // Relay compatibility mode splits on _, so we can't use that here.
   moduleName = moduleName.replace(/[^a-zA-Z0-9]+(\w?)/g, (match, next) =>
-    next.toUpperCase()
+    next.toUpperCase(),
   );
 
   return moduleName;

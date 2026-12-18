@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d0f9d9f767b5445bcefa2eec09d1cd98>>
+ * @generated SignedSource<<9ae434fa9db62bd3fdbb8f032711fccf>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type FooterFragment$data = {
   readonly site: {

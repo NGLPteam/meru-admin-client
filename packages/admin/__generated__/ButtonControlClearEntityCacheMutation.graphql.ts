@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a905a43506adc046de2e2fba80e71ed1>>
+ * @generated SignedSource<<7f9213029a88b3433da901613f84657d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type FrontendCacheRevalidateEntityInput = {
   clientMutationId?: string | null | undefined;
   entityId: string;

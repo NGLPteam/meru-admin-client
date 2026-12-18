@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<408ec69d7b29945bddc0072641d3d320>>
+ * @generated SignedSource<<c8db63b0ed9ecce2b100b26b5e2de616>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UploadStorage = "CACHE" | "%future added value";
 export type UpdateViewerSettingsInput = {

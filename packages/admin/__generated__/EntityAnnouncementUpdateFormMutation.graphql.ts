@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<54f89a94e7169d0c6835987686535b51>>
+ * @generated SignedSource<<af0501202a3cb52dcdac4d54fd72d9db>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UpdateAnnouncementInput = {
   announcementId: string;

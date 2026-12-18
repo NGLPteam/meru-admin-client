@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<86fa2fc388bdc1923cc822799698e969>>
+ * @generated SignedSource<<e8c265546fb0965a49e13242f63a54ec>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestAttemptState = "CANCELLED" | "EXECUTING" | "EXTRACTED" | "PENDING" | "SCHEDULED" | "%future added value";
 export type HarvestScheduleMode = "MANUAL" | "SCHEDULED" | "%future added value";
 import { FragmentRefs } from "relay-runtime";

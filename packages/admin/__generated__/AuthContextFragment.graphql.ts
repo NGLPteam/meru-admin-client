@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f3718ea8a488c4be6dfe78f970d7f205>>
+ * @generated SignedSource<<32ca261b038a243ed5a96dd7ed8f1e80>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type AuthContextFragment$data = {
   readonly allowedActions: ReadonlyArray<string>;

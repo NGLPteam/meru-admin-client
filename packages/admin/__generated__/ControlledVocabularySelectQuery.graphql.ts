@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<91f6a36c6ad7811fe396fce4ead083d0>>
+ * @generated SignedSource<<9d0e199b797e095d38243a6f06a7a4ff>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type ControlledVocabularySelectQuery$variables = Record<PropertyKey, never>;
 export type ControlledVocabularySelectQuery$data = {
   readonly controlledVocabularies: {

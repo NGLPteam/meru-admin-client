@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2a1acbf3f9d607e891221c397a31dc0c>>
+ * @generated SignedSource<<633df6fd166509d6927b3bf18596ed36>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type newHarvestMappingQuery$variables = {
   slug: string;
 };

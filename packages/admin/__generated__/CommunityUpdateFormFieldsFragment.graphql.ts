@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d0e89d0a8a2bf04490e9e468456ad6b6>>
+ * @generated SignedSource<<bdef272c71c5d9ff77988812cb6948e6>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HeroImageLayout = "ONE_COLUMN" | "TWO_COLUMN" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type CommunityUpdateFormFieldsFragment$data = {

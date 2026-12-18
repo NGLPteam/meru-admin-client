@@ -20,7 +20,8 @@ function LinksRepeater<T extends FieldValues = FieldValues>({
 }: Props<T>) {
   const { t } = useTranslation();
   const { fields, append, remove } = useFieldArray({
-    control,
+    // The links array isn't part of `T`, so it can't be looked up by path here.
+    control: control as unknown as Control,
     name,
   });
   const isMobile = useIsMobile();
@@ -81,7 +82,7 @@ interface Props<T extends FieldValues = FieldValues> {
   label: string;
   itemLabel: string;
   register: UseFormRegister<Partial<T>>;
-  control: Control;
+  control: Control<T>;
   name: string;
 }
 

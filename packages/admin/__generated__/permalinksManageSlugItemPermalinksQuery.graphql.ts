@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<82af242ebc38fa5cb382b0585787cf39>>
+ * @generated SignedSource<<51f979d87c3ee22f069d4cc4f1f8be6a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type permalinksManageSlugItemPermalinksQuery$variables = {
   slug: string;

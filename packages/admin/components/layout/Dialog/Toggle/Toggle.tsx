@@ -19,9 +19,12 @@ export default function Toggle({ children, ...props }: Props) {
     [onToggleClick],
   );
 
-  return cloneElement(children as React.ReactElement, {
-    ...props,
-    ref: toggleRef,
-    onClick: handleToggleClick,
-  });
+  return cloneElement(
+    children as React.ReactElement<React.ComponentProps<"button">>,
+    {
+      ...props,
+      ref: toggleRef,
+      onClick: handleToggleClick,
+    },
+  );
 }

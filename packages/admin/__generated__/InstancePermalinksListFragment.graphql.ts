@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d8852ecd09743f089f83f2e5241af2af>>
+ * @generated SignedSource<<58bea6987151713e1919a86e46558477>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type PermalinkableKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type InstancePermalinksListFragment$data = {

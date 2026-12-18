@@ -6,16 +6,9 @@ type DrawerLinkProps = React.ComponentProps<typeof DrawerLink>;
 /**
  * A button control that opens a drawer
  */
-const ButtonControlDrawer = forwardRef(
+const ButtonControlDrawer = forwardRef<HTMLButtonElement, Props>(
   (
-    {
-      drawer,
-      drawerQuery,
-      icon,
-      children,
-      $closeDropdown,
-      ...buttonProps
-    }: Props,
+    { drawer, drawerQuery, icon, children, $closeDropdown, ...buttonProps },
     ref,
   ) => {
     return (

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<183aca9c3e5cbfc4709d596fba425097>>
+ * @generated SignedSource<<d6d456b92b4df3bc3207cc1a08afdae4>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type SlugToIDCommunityQuery$variables = {
   slug: string;
 };

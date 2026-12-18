@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<21700425c43239b9ebbc0e39faa3b21b>>
+ * @generated SignedSource<<eeb0792c02182272195dda8bda2ed961>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CommunityListFragment$data = {
   readonly communities: {

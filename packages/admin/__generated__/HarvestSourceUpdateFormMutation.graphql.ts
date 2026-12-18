@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<92c8e7be8d1d61da589b7c3948d41e0b>>
+ * @generated SignedSource<<904010befec53ba730ce5a4e51b0cd39>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestSourceUpdateInput = {
   baseURL: string;

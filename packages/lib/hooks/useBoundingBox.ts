@@ -21,7 +21,7 @@ const init = {
  * <div ref={elRef} />
  * */
 export default function useBoundingBox<T extends HTMLElement>(): [
-  RefObject<T>,
+  RefObject<T | null>,
   BoundingRect,
 ] {
   const elRef = useRef<T>(null);

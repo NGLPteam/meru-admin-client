@@ -1,11 +1,16 @@
 {
   "extends": "@wdp/tsconfig/config.json",
   "compilerOptions": {
-    "baseUrl": ".",
     "paths": {
-      "@/relay/*": ["__generated__/*"]
+      "@/relay/*": ["./__generated__/*"],
+      "*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "components/forms/ExtractionMappingTemplateInput/ExtractionMappingTemplateWrapper.tsx"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "components/forms/ExtractionMappingTemplateInput/ExtractionMappingTemplateWrapper.tsx"
+  ],
   "exclude": ["node_modules"]
 }

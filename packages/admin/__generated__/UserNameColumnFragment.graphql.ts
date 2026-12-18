@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<ddddcdabbdc16332813e9de3dae16982>>
+ * @generated SignedSource<<f3b66410c7eda1862723ebe7f6318821>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserNameColumnFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"UserNameColumnCellFragment">;

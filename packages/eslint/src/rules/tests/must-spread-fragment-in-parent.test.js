@@ -36,7 +36,7 @@ const testFragmentSpreads = ruleTester.run(
         ],
       },
     ],
-  }
+  },
 );
 
 module.exports = testFragmentSpreads;

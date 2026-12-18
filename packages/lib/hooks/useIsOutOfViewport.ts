@@ -9,7 +9,10 @@ interface Out {
   all: boolean;
 }
 
-function useIsOutOfViewport<T extends HTMLElement>(): [RefObject<T>, Out] {
+function useIsOutOfViewport<T extends HTMLElement>(): [
+  RefObject<T | null>,
+  Out,
+] {
   const elRef = useRef<T>(null);
   const [out, setOut] = useState<Out>({
     top: false,

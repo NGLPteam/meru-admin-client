@@ -1,6 +1,4 @@
-import { forwardRef } from "react";
-import { MaybeInputRef } from "@castiron/common-types";
-import { useId } from "react";
+import { forwardRef, Ref, useId } from "react";
 import { IconFactory } from "components/factories";
 import * as Styled from "./EntitySelectorItem.styles";
 import type { EntityOption } from "../EntitySelectorController";
@@ -27,7 +25,7 @@ const EntitySelectorItem = forwardRef(
       isSelectable,
       ...props
     }: Props,
-    ref: MaybeInputRef,
+    ref: Ref<HTMLInputElement>,
   ) => {
     const id = useId();
 

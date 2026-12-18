@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<05d653089e4b01df3c2cb6119425f391>>
+ * @generated SignedSource<<11a0a23beca220e9c6d90784197e83aa>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type EntityKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type useBreadcrumbsFragment$data = {
