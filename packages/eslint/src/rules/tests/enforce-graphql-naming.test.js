@@ -10,26 +10,22 @@ const testGQLNaming = ruleTester.run(
     valid: [
       {
         filename: "path/to/Form.js",
-        code:
-          "const FormQuery = graphql(`query Form {...RentalItemUpdateFragment ...RSCFetchFragment}`);",
+        code: "const FormQuery = graphql(`query Form {...RentalItemUpdateFragment ...RSCFetchFragment}`);",
       },
       {
         filename: "path/to/Format.js",
-        code:
-          "const FormatFragment = graphql(`fragment FormatFragment on Format { slug title }`);",
+        code: "const FormatFragment = graphql(`fragment FormatFragment on Format { slug title }`);",
       },
       {
         filename: "path/to/Mutation.js",
-        code:
-          "const RentalItemUpdate = graphql(`mutation MutationRentalItemUpdate($input: UpdateRentalItemInput!) { updateRentalItem(input: $input) {...MutationFormFragment rentalItem { id title } }}`);",
+        code: "const RentalItemUpdate = graphql(`mutation MutationRentalItemUpdate($input: UpdateRentalItemInput!) { updateRentalItem(input: $input) {...MutationFormFragment rentalItem { id title } }}`);",
       },
     ],
     // 'invalid' checks cases that should not pass
     invalid: [
       {
         filename: "path/to/Format.js",
-        code:
-          "const FormatFragment = graphql(`fragment WrongFormat on Format { slug title }`);",
+        code: "const FormatFragment = graphql(`fragment WrongFormat on Format { slug title }`);",
         errors: [
           {
             message:
@@ -43,8 +39,7 @@ const testGQLNaming = ruleTester.run(
       },
       {
         filename: "path/to/Format.js",
-        code:
-          "const FormatFragment = graphql(`fragment Format on Format { slug title }`);",
+        code: "const FormatFragment = graphql(`fragment Format on Format { slug title }`);",
         errors: [
           {
             message:
@@ -57,7 +52,7 @@ const testGQLNaming = ruleTester.run(
         ],
       },
     ],
-  }
+  },
 );
 
 module.exports = testGQLNaming;

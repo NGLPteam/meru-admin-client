@@ -45,14 +45,14 @@ const validateFragmentSpreads = (
   literal,
   foundImportedModules,
   fragmentsInTheSameModule,
-  context
+  context,
 ) => {
   const { node, graphQLAST } = literal ?? {};
   const queriedFragments = getGraphQLFragmentSpreads(graphQLAST);
 
   for (const fragment in queriedFragments) {
     const matchedModuleName = foundImportedModules.find((name) =>
-      fragment.startsWith(name)
+      fragment.startsWith(name),
     );
     if (!matchedModuleName && !fragmentsInTheSameModule.includes(fragment)) {
       context.report({
@@ -93,8 +93,8 @@ module.exports = {
             literal,
             foundImportedModules,
             fragmentsInTheSameModule,
-            context
-          )
+            context,
+          ),
         );
       },
 

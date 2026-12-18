@@ -109,7 +109,7 @@ export default function BaseFileUpload<T extends FieldValues = FieldValues>({
       fileInputRef.current = instance;
 
       setRef.current(instance);
-    }
+    },
   );
 
   useEffect(
@@ -121,14 +121,14 @@ export default function BaseFileUpload<T extends FieldValues = FieldValues>({
         trigger(name);
       }
     },
-    [name, state.fileID]
+    [name, state.fileID],
   );
 
   useEffect(
     function watchUpload() {
       changeRef.current(state.upload ?? undefined);
     },
-    [name, state.upload, setValue]
+    [name, state.upload, setValue],
   );
 
   function handleClear() {
@@ -182,7 +182,7 @@ export default function BaseFileUpload<T extends FieldValues = FieldValues>({
                     {t(
                       clearName
                         ? "forms.file.or_upload_new"
-                        : "forms.file.upload_new"
+                        : "forms.file.upload_new",
                     )}
                   </Styled.UploadText>
                 </>
@@ -234,8 +234,10 @@ export default function BaseFileUpload<T extends FieldValues = FieldValues>({
   );
 }
 
-export interface Props<T extends FieldValues = FieldValues>
-  extends Omit<InputProps<T>, "onChange"> {
+export interface Props<T extends FieldValues = FieldValues> extends Omit<
+  InputProps<T>,
+  "onChange"
+> {
   /** Type accepted by file input */
   accept?: string;
   /** Name for the file input */
@@ -255,7 +257,7 @@ export interface Props<T extends FieldValues = FieldValues>
 
 function useWaitForUpload<T extends FieldValues>(
   name: Path<T>,
-  options: ValidationOptions
+  options: ValidationOptions,
 ): WaitForUploadReturn<T> {
   const uploadRef = useActiveUploadRef();
 
@@ -276,7 +278,7 @@ function useActiveUploadRef(): ActiveUploadRef {
 function useValidateUpload<T extends FieldValues>(
   name: Path<T>,
   uploadRef: ActiveUploadRef,
-  options: ValidationOptions
+  options: ValidationOptions,
 ): Validate<PathValue<T, Path<T>>, T> {
   return useCallback(
     async function (value) {
@@ -302,7 +304,7 @@ function useValidateUpload<T extends FieldValues>(
       // We're valid
       return true;
     },
-    [options]
+    [options],
   );
 }
 

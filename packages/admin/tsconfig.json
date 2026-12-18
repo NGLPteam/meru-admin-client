@@ -6,6 +6,11 @@
       "*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "components/forms/ExtractionMappingTemplateInput/ExtractionMappingTemplateWrapper.tsx"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "components/forms/ExtractionMappingTemplateInput/ExtractionMappingTemplateWrapper.tsx"
+  ],
   "exclude": ["node_modules"]
 }

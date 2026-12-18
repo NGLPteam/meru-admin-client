@@ -1,11 +1,6 @@
 "use strict";
 
-const {
-  getGraphQLAST,
-  getLoc,
-  getModuleName,
-  shouldLint,
-} = require("./utils");
+const { getGraphQLAST, getLoc, getModuleName, shouldLint } = require("./utils");
 
 const operationLabels = {
   query: "Query",
