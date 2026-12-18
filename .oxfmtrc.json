@@ -7,7 +7,6 @@
     "**/__schema__/**",
     "**/schema.graphql",
     "**/types/graphql-schema.d.ts",
-    "**/types/controlled-vocabulary-item-sets.d.ts",
     "CHANGELOG.md",
     "pnpm-lock.yaml"
   ]

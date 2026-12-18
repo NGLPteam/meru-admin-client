@@ -1990,6 +1990,11 @@ interface ChildEntity implements Accessible & CommonPermissions & Entity & Entit
   """
   canManageAccess: AuthorizationResult!
   """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
+  """
   Whether the current user has permission to purge this entity.
   
   """
@@ -2095,7 +2100,7 @@ interface ChildEntity implements Accessible & CommonPermissions & Entity & Entit
   """Configurable metadata for the hero_image attachment"""
   heroImageMetadata: ImageMetadata
   """
-  Whether the entity's visibility is set to `HIDDEN`
+  Whether the entity's visibility is set to `HIDDEN`.
   
   """
   hidden: Boolean!
@@ -2110,7 +2115,10 @@ interface ChildEntity implements Accessible & CommonPermissions & Entity & Entit
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp the entity was hidden at"""
+  """
+  If present, this is the timestamp the entity was hidden at.
+  
+  """
   hiddenAt: ISO8601DateTime
   """
   The depth of the hierarchical entity, taking into account any parent types.
@@ -2344,14 +2352,20 @@ interface ChildEntity implements Accessible & CommonPermissions & Entity & Entit
   updatedAt: ISO8601DateTime!
   """The date this record was last updated within the API (date only)."""
   updatedOn: ISO8601Date!
-  """If an entity is available in the frontend"""
+  """
+  If an entity is available in the frontend.
+  
+  """
   visibility: EntityVisibility!
   """
   Whether the entity's visibility is set to `VISIBLE`.
   
   """
   visible: Boolean!
-  """If present, this is the timestamp an entity is visible after"""
+  """
+  If present, this is the timestamp an entity is visible after.
+  
+  """
   visibleAfterAt: ISO8601DateTime
   """
   Specify a time to check to see if the entity will be visible.
@@ -2364,7 +2378,10 @@ interface ChildEntity implements Accessible & CommonPermissions & Entity & Entit
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp an entity is visible until"""
+  """
+  If present, this is the timestamp an entity is visible until.
+  
+  """
   visibleUntilAt: ISO8601DateTime
 }
 
@@ -2625,6 +2642,11 @@ type Collection implements Accessible & Attachable & Attributable & ChildEntity 
   """
   canManageAccess: AuthorizationResult!
   """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
+  """
   Whether the current user has permission to purge this entity.
   
   """
@@ -2882,7 +2904,7 @@ type Collection implements Accessible & Attachable & Attributable & ChildEntity 
   """Configurable metadata for the hero_image attachment"""
   heroImageMetadata: ImageMetadata
   """
-  Whether the entity's visibility is set to `HIDDEN`
+  Whether the entity's visibility is set to `HIDDEN`.
   
   """
   hidden: Boolean!
@@ -2897,7 +2919,10 @@ type Collection implements Accessible & Attachable & Attributable & ChildEntity 
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp the entity was hidden at"""
+  """
+  If present, this is the timestamp the entity was hidden at.
+  
+  """
   hiddenAt: ISO8601DateTime
   """
   The depth of the hierarchical entity, taking into account any parent types.
@@ -3252,14 +3277,20 @@ type Collection implements Accessible & Attachable & Attributable & ChildEntity 
     """The amount of edges / nodes to fetch per page"""
     perPage: Int
   ): UserGroupCollectionAccessGrantConnection!
-  """If an entity is available in the frontend"""
+  """
+  If an entity is available in the frontend.
+  
+  """
   visibility: EntityVisibility!
   """
   Whether the entity's visibility is set to `VISIBLE`.
   
   """
   visible: Boolean!
-  """If present, this is the timestamp an entity is visible after"""
+  """
+  If present, this is the timestamp an entity is visible after.
+  
+  """
   visibleAfterAt: ISO8601DateTime
   """
   Specify a time to check to see if the entity will be visible.
@@ -3272,7 +3303,10 @@ type Collection implements Accessible & Attachable & Attributable & ChildEntity 
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp an entity is visible until"""
+  """
+  If present, this is the timestamp an entity is visible until.
+  
+  """
   visibleUntilAt: ISO8601DateTime
 }
 
@@ -3694,6 +3728,11 @@ type Community implements Accessible & Attachable & CommonModel & CommonPermissi
   
   """
   canManageAccess: AuthorizationResult!
+  """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
   """
   Whether the current user has permission to purge this entity.
   
@@ -8870,6 +8909,11 @@ interface Entity implements Accessible & CommonPermissions & EntityBase & Entity
   """
   canManageAccess: AuthorizationResult!
   """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
+  """
   Whether the current user has permission to purge this entity.
   
   """
@@ -9532,6 +9576,11 @@ interface EntityPermissions implements Submittable {
   
   """
   canManageAccess: AuthorizationResult!
+  """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
   """
   Whether the current user has permission to purge this entity.
   
@@ -10515,6 +10564,11 @@ type HarvestAttempt implements CommonModel & CommonPermissions & HasDefaultTimes
   
   """
   slug: Slug!
+  """
+  This specifies the time the attempt is sorted by, which is either the `scheduledAt` or `beganAt` time, depending on the `mode` of the attempt.
+  
+  """
+  sortedAt: ISO8601DateTime!
   """
   The target entity for the attempt. All harvest entities will be nested under this entity, unless otherwise specified.
   
@@ -11940,7 +11994,7 @@ a given record.
 enum HarvestModificationStatus {
   """
   This record was created through harvesting actions and **has**
-  been modified in the admin section. Harvest
+  been modified in the admin section.
   
   Harvesting actions will leave this record alone.
   
@@ -14333,6 +14387,11 @@ type Item implements Accessible & Attachable & Attributable & ChildEntity & Comm
   """
   canManageAccess: AuthorizationResult!
   """
+  Whether the current user has permission to preview this entity.
+  
+  """
+  canPreview: AuthorizationResult!
+  """
   Whether the current user has permission to purge this entity.
   
   """
@@ -14551,7 +14610,7 @@ type Item implements Accessible & Attachable & Attributable & ChildEntity & Comm
   """Configurable metadata for the hero_image attachment"""
   heroImageMetadata: ImageMetadata
   """
-  Whether the entity's visibility is set to `HIDDEN`
+  Whether the entity's visibility is set to `HIDDEN`.
   
   """
   hidden: Boolean!
@@ -14566,7 +14625,10 @@ type Item implements Accessible & Attachable & Attributable & ChildEntity & Comm
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp the entity was hidden at"""
+  """
+  If present, this is the timestamp the entity was hidden at.
+  
+  """
   hiddenAt: ISO8601DateTime
   """
   The depth of the hierarchical entity, taking into account any parent types.
@@ -14920,14 +14982,20 @@ type Item implements Accessible & Attachable & Attributable & ChildEntity & Comm
     """The amount of edges / nodes to fetch per page"""
     perPage: Int
   ): UserGroupCollectionAccessGrantConnection!
-  """If an entity is available in the frontend"""
+  """
+  If an entity is available in the frontend.
+  
+  """
   visibility: EntityVisibility!
   """
   Whether the entity's visibility is set to `VISIBLE`.
   
   """
   visible: Boolean!
-  """If present, this is the timestamp an entity is visible after"""
+  """
+  If present, this is the timestamp an entity is visible after.
+  
+  """
   visibleAfterAt: ISO8601DateTime
   """
   Specify a time to check to see if the entity will be visible.
@@ -14940,7 +15008,10 @@ type Item implements Accessible & Attachable & Attributable & ChildEntity & Comm
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp an entity is visible until"""
+  """
+  If present, this is the timestamp an entity is visible until.
+  
+  """
   visibleUntilAt: ISO8601DateTime
 }
 
@@ -17058,6 +17129,14 @@ type Mutation {
     """Parameters for SubmissionCreate"""
     input: SubmissionCreateInput!
   ): SubmissionCreatePayload
+  """
+  Destroy a single `Submission` record.
+  
+  """
+  submissionDestroy(
+    """Parameters for SubmissionDestroy"""
+    input: SubmissionDestroyInput!
+  ): SubmissionDestroyPayload
   """
   Leave a review on a submission.
   
@@ -21360,7 +21439,7 @@ interface ReferencesEntityVisibility {
   """
   currentlyVisible: Boolean!
   """
-  Whether the entity's visibility is set to `HIDDEN`
+  Whether the entity's visibility is set to `HIDDEN`.
   
   """
   hidden: Boolean!
@@ -21375,16 +21454,25 @@ interface ReferencesEntityVisibility {
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp the entity was hidden at"""
+  """
+  If present, this is the timestamp the entity was hidden at.
+  
+  """
   hiddenAt: ISO8601DateTime
-  """If an entity is available in the frontend"""
+  """
+  If an entity is available in the frontend.
+  
+  """
   visibility: EntityVisibility!
   """
   Whether the entity's visibility is set to `VISIBLE`.
   
   """
   visible: Boolean!
-  """If present, this is the timestamp an entity is visible after"""
+  """
+  If present, this is the timestamp an entity is visible after.
+  
+  """
   visibleAfterAt: ISO8601DateTime
   """
   Specify a time to check to see if the entity will be visible.
@@ -21397,7 +21485,10 @@ interface ReferencesEntityVisibility {
     """
     time: ISO8601DateTime
   ): Boolean!
-  """If present, this is the timestamp an entity is visible until"""
+  """
+  If present, this is the timestamp an entity is visible until.
+  
+  """
   visibleUntilAt: ISO8601DateTime
 }
 
@@ -23814,6 +23905,34 @@ type SubmissionDepositTarget implements CommonModel & CommonPermissions & HasDef
   updatedAt: ISO8601DateTime!
   """The date this record was last updated within the API (date only)."""
   updatedOn: ISO8601Date!
+}
+
+"""Autogenerated input type of SubmissionDestroy"""
+input SubmissionDestroyInput {
+  """A unique identifier for the client performing the mutation."""
+  clientMutationId: String
+  """
+  The submission to destroy.
+  
+  """
+  submissionId: ID!
+}
+
+"""Autogenerated return type of SubmissionDestroy."""
+type SubmissionDestroyPayload implements DestroyMutationPayload & StandardMutationPayload {
+  attributeErrors: [MutationAttributeError!]!
+  """A unique identifier for the client performing the mutation."""
+  clientMutationId: String
+  """
+  Whether or not the model was successfully destroyed. If false, check globalErrors
+  """
+  destroyed: Boolean
+  """The ID of the deleted model"""
+  destroyedId: ID
+  errors: [UserError!]! @deprecated(reason: "Use attributeErrors or globalErrors")
+  globalErrors: [MutationGlobalError!]!
+  """Not presently used"""
+  haltCode: String
 }
 
 """
@@ -27705,6 +27824,11 @@ type User implements AccessGrantSubject & CommonModel & CommonPermissions & Expo
   
   """
   canDestroy: AuthorizationResult!
+  """
+  Whether this user has the ability to preview content in the system.
+  
+  """
+  canPreview: AuthorizationResult!
   """
   Whether this user is a reviewer on **any** submission targets, and should see information about
   potential review requests in the UI.
