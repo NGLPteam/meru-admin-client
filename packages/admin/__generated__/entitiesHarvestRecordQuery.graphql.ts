@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9dabe7e96dad49e16bfcc6e8a75d17ad>>
+ * @generated SignedSource<<c4f2cddbfb77e97f0b7b8ed7dc9e54db>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type entitiesHarvestRecordQuery$variables = {
   slug: string;

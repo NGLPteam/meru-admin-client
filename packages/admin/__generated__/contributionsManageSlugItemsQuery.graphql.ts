@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<bfb365aaaf0e1642ceec659f1e29c1bc>>
+ * @generated SignedSource<<9ccae0f87a081954f4285fc35417e5e8>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ContributionOrder = "OLDEST" | "RECENT" | "TARGET_TITLE_ASCENDING" | "TARGET_TITLE_DESCENDING" | "%future added value";
 export type contributionsManageSlugItemsQuery$variables = {

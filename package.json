@@ -1,44 +1,32 @@
 {
   "name": "wdp",
-  "workspaces": [
-    "packages/admin",
-    "packages/lib",
-    "packages/eslint",
-    "packages/tsconfig"
-  ],
-  "cacheDirectories": [
-    "node_modules",
-    "packages/admin/node_modules",
-    "packages/admin/.next/cache",
-    "packages/eslint/node_modules",
-    "packages/lib/node_modules",
-    "packages/tsconfig/node_modules"
-  ],
   "version": "1.0.0",
   "description": "NGLP Web Delivery Platform client application",
   "main": "index.js",
   "engines": {
     "node": "24.x"
   },
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
-    "dev": "yarn workspace @wdp/admin run dev",
+    "dev": "pnpm --filter @wdp/admin dev",
     "build": "scripts/do.sh build",
-    "build:ci": "yarn build:admin",
-    "build:admin": "yarn workspace @wdp/admin run build",
+    "build:ci": "pnpm build:admin",
+    "build:admin": "pnpm --filter @wdp/admin build",
     "start": "scripts/do.sh start",
-    "start:admin": "yarn workspace @wdp/admin run next start -p ${PORT:-3000}",
-    "lint": "concurrently -c \"auto\" \"yarn:lint:*\"",
-    "lint:admin": "yarn workspace @wdp/admin run lint",
-    "lint:lib": "yarn workspace @wdp/lib run lint",
-    "fix": "concurrently -c \"auto\" \"yarn:fix:*\"",
-    "fix:admin": "yarn workspace @wdp/admin run fix",
-    "fix:lib": "yarn workspace @wdp/lib run fix",
-    "schema": "yarn workspace @wdp/admin run schema",
-    "relay": "yarn workspace @wdp/admin run relay",
-    "types": "concurrently -c \"auto\" \"yarn:types:*\"",
-    "types:admin": "yarn workspace @wdp/admin run types",
-    "types:lib": "yarn workspace @wdp/lib run types"
+    "start:admin": "pnpm --filter @wdp/admin exec next start -p ${PORT:-3000}",
+    "lint": "concurrently -c \"auto\" \"pnpm:lint:*\"",
+    "lint:admin": "pnpm --filter @wdp/admin lint",
+    "lint:lib": "pnpm --filter @wdp/lib lint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "fix": "concurrently -c \"auto\" \"pnpm:fix:*\" && pnpm format",
+    "fix:admin": "pnpm --filter @wdp/admin fix",
+    "fix:lib": "pnpm --filter @wdp/lib fix",
+    "schema": "pnpm --filter @wdp/admin schema",
+    "relay": "pnpm --filter @wdp/admin relay",
+    "types": "concurrently -c \"auto\" \"pnpm:types:*\"",
+    "types:admin": "pnpm --filter @wdp/admin types",
+    "types:lib": "pnpm --filter @wdp/lib types"
   },
   "repository": {
     "type": "git",
@@ -51,12 +39,11 @@
   },
   "homepage": "https://github.com/nglpteam/wdp-client#readme",
   "devDependencies": {
-    "@yarnpkg/types": "^4.0.1",
-    "concurrently": "^8.2.2",
+    "concurrently": "catalog:",
+    "oxfmt": "catalog:",
     "turbo": "^2.5.3"
   },
   "dependencies": {
-    "next-auth": "^4.24.7",
-    "react-hook-form": "7.53.0"
+    "react-hook-form": "^7.93.0"
   }
 }

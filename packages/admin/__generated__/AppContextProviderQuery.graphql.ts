@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<c83f8255ecfb8b6ac14e4343ae98e425>>
+ * @generated SignedSource<<95a5e40af288e3a38d41855603db404a>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type AppContextProviderQuery$variables = Record<PropertyKey, never>;
 export type AppContextProviderQuery$data = {

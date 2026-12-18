@@ -1,6 +1,6 @@
 import { useReducer } from "react";
 import { ErrorMap, MutationName } from "./types";
-import type { Dispatch, Reducer } from "react";
+import type { Dispatch } from "react";
 import type { FieldValues, UseFormReturn } from "react-hook-form";
 import type { MutationParameters } from "relay-runtime";
 
@@ -14,8 +14,9 @@ export default function useMutationFormState<
   const initial: InitializerArgs<M, T> = { form, name };
 
   const [state, dispatch] = useReducer<
-    Reducer<State<M, T>, Action<M, T>>,
-    InitializerArgs<M, T>
+    State<M, T>,
+    InitializerArgs<M, T>,
+    [Action<M, T>]
   >(reducer, initial, initializer);
 
   return [state, dispatch];

@@ -262,12 +262,10 @@ export default function MutationForm<
     form.handleSubmit(submitHandler)(e);
   };
 
-  /* eslint-disable prettier/prettier */
-  const onSubmit = useMemo(() => form.handleSubmit(submitHandler), [
-    form,
-    submitHandler,
-  ]);
-  /* eslint-enable prettier/prettier */
+  const onSubmit = useMemo(
+    () => form.handleSubmit(submitHandler),
+    [form, submitHandler],
+  );
 
   const submitDisabled = useMemo(() => {
     const {

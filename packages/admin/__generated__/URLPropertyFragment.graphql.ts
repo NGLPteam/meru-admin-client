@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4883fbb42b39690fd179065d56440109>>
+ * @generated SignedSource<<9103f6b10c820706536cab7ccef26f24>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type URLPropertyFragment$data = {
   readonly url: {

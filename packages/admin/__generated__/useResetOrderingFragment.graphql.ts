@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2d99c0f79837db55a1b0110679396365>>
+ * @generated SignedSource<<a39b6037ec2a4bf5020c6ed679cb80c5>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type useResetOrderingFragment$data = {
   readonly destroyed?: boolean | null | undefined;

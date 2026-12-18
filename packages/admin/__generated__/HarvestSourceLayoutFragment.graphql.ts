@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<0ea9ba4b3a82e0bf732ae6ff7b6275f3>>
+ * @generated SignedSource<<e0e22fa022f3f83a98c8bfe96c9b09a4>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestSourceLayoutFragment$data = {
   readonly __typename: "HarvestSource";

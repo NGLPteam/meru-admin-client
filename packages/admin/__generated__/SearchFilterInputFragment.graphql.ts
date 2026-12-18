@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b865fe2c9452f58c53eb6f6e74f3dbc4>>
+ * @generated SignedSource<<d4661152e7f66e635b9583915a80b4b9>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type SearchOperator = "and" | "dateEquals" | "dateGTE" | "dateLTE" | "equals" | "inAny" | "matches" | "numericGTE" | "numericLTE" | "or" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type SearchFilterInputFragment$data = {

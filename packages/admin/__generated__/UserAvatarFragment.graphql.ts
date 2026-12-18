@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9d443501158b49a27c5a8a8d658e80cb>>
+ * @generated SignedSource<<1e28d48316371373a4f8de98336cae41>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserAvatarFragment$data = {
   readonly avatar: {

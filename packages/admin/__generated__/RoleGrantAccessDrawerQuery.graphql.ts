@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<ec57eebf1f7422e20efeb2934093d1b6>>
+ * @generated SignedSource<<65c7ae52b8b98b578c0f7831d9ed76a5>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type RoleGrantAccessDrawerQuery$variables = {
   onCollection: boolean;

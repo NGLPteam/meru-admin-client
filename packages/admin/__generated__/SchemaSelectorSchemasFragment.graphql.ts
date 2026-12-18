@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2eb8a58205ed31338191b2af50262c33>>
+ * @generated SignedSource<<95a8170ca68380a44530bb1038aecc51>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 export type SchemaKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type SchemaSelectorSchemasFragment$data = {

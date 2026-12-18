@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<2af75dca4bd1e0a64afb7402646c2f31>>
+ * @generated SignedSource<<9258d508e290c91ee555b84822bb580f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 export type HarvestMappingCreateInput = {

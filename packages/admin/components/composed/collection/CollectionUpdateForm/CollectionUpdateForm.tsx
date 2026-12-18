@@ -29,8 +29,9 @@ import type {
   CollectionUpdateFormMutation,
 } from "@/relay/CollectionUpdateFormMutation.graphql";
 
-// eslint-disable-next-line camelcase, prettier/prettier
-type SchemaErrors = CollectionUpdateForm_schemaErrorsFragment$data["schemaErrors"];
+// eslint-disable-next-line camelcase
+type SchemaErrors =
+  CollectionUpdateForm_schemaErrorsFragment$data["schemaErrors"];
 
 export default function CollectionUpdateForm({
   data,
@@ -62,10 +63,8 @@ export default function CollectionUpdateForm({
 
   const mutationName = "updateCollection";
 
-  // eslint-disable prettier/prettier
   const { fieldValues: schemaFieldValues, defaultValues: schemaDefaultValues } =
     useSchemaContext(fieldsData.context);
-  // eslint-enable prettier/prettier
 
   const schemaProperties = useSchemaProperties(fieldsData);
 
@@ -230,11 +229,10 @@ export default function CollectionUpdateForm({
   );
 }
 
-interface Props
-  extends Pick<
-    React.ComponentProps<typeof MutationForm>,
-    "onSuccess" | "onSaveAndClose" | "onCancel"
-  > {
+interface Props extends Pick<
+  React.ComponentProps<typeof MutationForm>,
+  "onSuccess" | "onSaveAndClose" | "onCancel"
+> {
   data: CollectionUpdateFormFragment$key;
 }
 

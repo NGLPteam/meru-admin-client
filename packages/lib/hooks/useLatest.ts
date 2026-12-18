@@ -1,6 +1,6 @@
-import { useRef, MutableRefObject } from "react";
+import { useRef, RefObject } from "react";
 
-const useLatest = <T>(value: T): MutableRefObject<T> => {
+const useLatest = <T>(value: T): RefObject<T> => {
   const ref = useRef<T>(value);
 
   ref.current = value;

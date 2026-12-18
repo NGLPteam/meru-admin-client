@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<29a80ef13f2c294a00f19f24cb16ada9>>
+ * @generated SignedSource<<c9d94c3670235468e97d97de092e04aa>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type membersManageSlugCommunitiesPagesQuery$variables = {
   page: number;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<0f66300a4e3a568e09debfd9d265e486>>
+ * @generated SignedSource<<e68039f133af0557b7cb9c5e6b12d3de>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaFormFieldsFragment$data = {
   readonly properties: ReadonlyArray<{

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<cf74e9d891c93ba4ce0432c23c1b9789>>
+ * @generated SignedSource<<916b330233350a5375843b1b2fbaa6e5>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type GlobalSettingsEditDrawerQuery$variables = Record<PropertyKey, never>;
 export type GlobalSettingsEditDrawerQuery$data = {

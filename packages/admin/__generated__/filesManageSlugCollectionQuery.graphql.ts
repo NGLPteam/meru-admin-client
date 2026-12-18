@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<610dc838e66537c20a78553dcddf1a6c>>
+ * @generated SignedSource<<ef2a9fc212662f3d8551464381b5c262>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type filesManageSlugCollectionQuery$variables = {
   page: number;

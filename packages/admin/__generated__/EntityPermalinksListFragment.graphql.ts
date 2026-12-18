@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b2b95eb9a67fb41bd903a942a5761610>>
+ * @generated SignedSource<<6f6104373fb4b61836f4f2bc82d8cbb1>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type EntityPermalinksListFragment$data = {
   readonly permalinks?: ReadonlyArray<{

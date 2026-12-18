@@ -19,6 +19,12 @@ export default function useDisclosureState({
   const disclosureRef = useRef<HTMLButtonElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
+  // state can optionally be controlled externally
+  function close() {
+    if (typeof onBlur === "function") onBlur();
+    else setVisible(false);
+  }
+
   function handleBlur(
     event: React.FocusEvent<HTMLButtonElement | HTMLDivElement>,
   ) {
@@ -28,13 +34,12 @@ export default function useDisclosureState({
       disclosureRef.current.contains(event.relatedTarget)
     )
       return;
-    // state can optionally be controlled externally
-    typeof onBlur === "function" ? onBlur() : setVisible(false);
+    close();
   }
 
   function handleKeyDown(event: React.KeyboardEvent) {
     if (event.key !== "Escape") return;
-    typeof onBlur === "function" ? onBlur() : setVisible(false);
+    close();
     if (disclosureRef.current) disclosureRef.current.focus();
   }
 

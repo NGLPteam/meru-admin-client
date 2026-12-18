@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8f2c71cedcbf75a8bbf8d049edfd226b>>
+ * @generated SignedSource<<43b7f74af6835cd46545dbc9cbbe12fc>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ModelListPageFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"ModelPageCountActionsFragment" | "ModelPaginationFragment">;

@@ -5,7 +5,7 @@ import get from "lodash/get";
 import * as resources from "./locales";
 
 export const updateI18n = (lang: string) => {
-  i18n.language !== lang && i18n.changeLanguage(lang);
+  if (i18n.language !== lang) i18n.changeLanguage(lang);
 };
 
 export const DEFAULT_LNG = "en";

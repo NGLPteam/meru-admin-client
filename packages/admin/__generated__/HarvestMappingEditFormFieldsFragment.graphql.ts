@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<db32b80665f37eb5ed1e230ca6de40ce>>
+ * @generated SignedSource<<275596de8a488a9abca28cdac9c29cf7>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestMetadataFormat = "ESPLORO" | "JATS" | "METS" | "MODS" | "OAIDC" | "PRESSBOOKS" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMappingEditFormFieldsFragment$data = {

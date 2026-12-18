@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f5150f2428a7c878d6cd9e80be009440>>
+ * @generated SignedSource<<a130e33415d536fc5f7c5445e185e281>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type HarvestMessageLevel = "DEBUG" | "ERROR" | "FATAL" | "INFO" | "TRACE" | "WARN" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type HarvestMessageFragment$data = {

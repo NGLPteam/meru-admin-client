@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<aca12e74a46d8f8ee4b2efa5e6f2e640>>
+ * @generated SignedSource<<971243b40a36ae9801cbb114e9e0ba24>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ContributionUpdateFormFieldsFragment$data = {
   readonly innerPosition?: number | null | undefined;

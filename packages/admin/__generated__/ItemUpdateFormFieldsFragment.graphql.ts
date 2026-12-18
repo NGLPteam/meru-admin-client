@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<9f4f399c3c744be6517a8cf77142d486>>
+ * @generated SignedSource<<72d4aa5f1addc2431e724ca6d61726b3>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type EntityVisibility = "HIDDEN" | "LIMITED" | "VISIBLE" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type ItemUpdateFormFieldsFragment$data = {

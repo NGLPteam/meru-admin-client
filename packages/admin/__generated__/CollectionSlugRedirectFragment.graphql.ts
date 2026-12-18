@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<eb1f38dfe1699f723ba7e8ac432f7e47>>
+ * @generated SignedSource<<be47694bd3c6df9d665a7131c53cdd25>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CollectionSlugRedirectFragment$data = {
   readonly collections: {

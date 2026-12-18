@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a442645a3cc2ca5156560d3a5e1a4d7a>>
+ * @generated SignedSource<<2d429512559617332175ab788d79d215>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type EntityLinkOperator = "CONTAINS" | "REFERENCES" | "%future added value";
 export type SchemaKind = "COLLECTION" | "COMMUNITY" | "ITEM" | "%future added value";
 import { FragmentRefs } from "relay-runtime";

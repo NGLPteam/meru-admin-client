@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<361552c548efdcbc209a90cb210bede2>>
+ * @generated SignedSource<<b1f2e1b05be512ff046ef89969f8adc7>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type FloatPropertyFragment$data = {
   readonly defaultFloat: number | null | undefined;

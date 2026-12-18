@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<b41463b0fea416f460d2eee2743e64e5>>
+ * @generated SignedSource<<ff22bd0f3f83e51d832e2ffb72d62ff4>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type ApplySchemaPropertiesInput = {
   clientMutationId?: string | null | undefined;
   entityId: string;

@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<8206ec18898274da1af0cd6a126b2e39>>
+ * @generated SignedSource<<3f43a58bd235451e3a9637ecbd035cf8>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type NodeRoleSelectQuery$variables = {
   id: string;

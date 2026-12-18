@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<fad7115c57da5514e954b26a82e2801b>>
+ * @generated SignedSource<<c4c0b869d79ec701bd8a19f076c49afa>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SiteLogoMode = "NONE" | "SANS_TEXT" | "WITH_TEXT" | "%future added value";
 export type UploadStorage = "CACHE" | "%future added value";

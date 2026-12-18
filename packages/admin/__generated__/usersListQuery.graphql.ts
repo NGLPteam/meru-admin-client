@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<e8a531356f82ec9852644a696cad3686>>
+ * @generated SignedSource<<611c5e3018333f360b26207b41b15d7e>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserOrder = "ADMINS_FIRST" | "ADMINS_LAST" | "ADMINS_OLDEST" | "ADMINS_RECENT" | "EMAIL_ASCENDING" | "EMAIL_DESCENDING" | "NAME_ASCENDING" | "NAME_DESCENDING" | "OLDEST" | "RECENT" | "%future added value";
 export type usersListQuery$variables = {

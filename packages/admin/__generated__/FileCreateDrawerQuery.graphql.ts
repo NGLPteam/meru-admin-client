@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<a654462214d92400562e5c581e9e778b>>
+ * @generated SignedSource<<d281ac22a4bdb25b447b92a09a97ba0f>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type FileCreateDrawerQuery$variables = {
   slug: string;
 };

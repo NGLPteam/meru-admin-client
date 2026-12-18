@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<f009b5b81b746812daaf81706abda86e>>
+ * @generated SignedSource<<46b93fd8daaf20a316c7cf695bd531ff>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 export type HarvestPruneMode = "EVERYTHING" | "UNMODIFIED" | "%future added value";
 export type HarvestSourcePruneEntitiesInput = {
   clientMutationId?: string | null | undefined;

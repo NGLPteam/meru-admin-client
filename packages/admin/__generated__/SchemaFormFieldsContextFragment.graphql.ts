@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<3e73fe3a50a676e72b37c6edaecf9c11>>
+ * @generated SignedSource<<bc0fadff819802c23899650964867098>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ReaderFragment, RefetchableFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type SchemaFormFieldsContextFragment$data = {
   readonly context: {
@@ -22,6 +22,8 @@ export type SchemaFormFieldsContextFragment$key = {
   readonly " $fragmentSpreads": FragmentRefs<"SchemaFormFieldsContextFragment">;
 };
 
+import SchemaFormFieldsContextRefetchQuery_graphql from './SchemaFormFieldsContextRefetchQuery.graphql';
+
 const node: ReaderFragment = {
   "argumentDefinitions": [],
   "kind": "Fragment",
@@ -31,7 +33,7 @@ const node: ReaderFragment = {
       "fragmentPathInResult": [
         "node"
       ],
-      "operation": require('./SchemaFormFieldsContextRefetchQuery.graphql'),
+      "operation": SchemaFormFieldsContextRefetchQuery_graphql,
       "identifierInfo": {
         "identifierField": "id",
         "identifierQueryVariableName": "id"

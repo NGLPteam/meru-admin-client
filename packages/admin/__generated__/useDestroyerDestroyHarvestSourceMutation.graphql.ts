@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4de709fd57b258fa65d76545eb62b147>>
+ * @generated SignedSource<<c440fcf394a07924fca9cb8209870def>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type HarvestSourceDestroyInput = {
   clientMutationId?: string | null | undefined;

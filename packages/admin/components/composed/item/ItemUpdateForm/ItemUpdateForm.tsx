@@ -29,7 +29,7 @@ import type {
   ItemUpdateFormMutation,
 } from "@/relay/ItemUpdateFormMutation.graphql";
 
-// eslint-disable-next-line camelcase, prettier/prettier
+// eslint-disable-next-line camelcase
 type SchemaErrors = ItemUpdateForm_schemaErrorsFragment$data["schemaErrors"];
 
 export default function ItemUpdateForm({
@@ -45,11 +45,8 @@ export default function ItemUpdateForm({
   const item = useFragment<ItemUpdateFormFragment$key>(fragment, data);
   const { itemId = "", ...fieldsData } = item;
 
-  // eslint-disable-next-line prettier/prettier
-  const {
-    fieldValues: schemaFieldValues,
-    defaultValues: schemaDefaultValues,
-  } = useSchemaContext(fieldsData.context);
+  const { fieldValues: schemaFieldValues, defaultValues: schemaDefaultValues } =
+    useSchemaContext(fieldsData.context);
 
   const schemaProperties = useSchemaProperties(fieldsData);
 
@@ -227,11 +224,10 @@ export default function ItemUpdateForm({
   );
 }
 
-interface Props
-  extends Pick<
-    React.ComponentProps<typeof MutationForm>,
-    "onSuccess" | "onCancel" | "onSaveAndClose"
-  > {
+interface Props extends Pick<
+  React.ComponentProps<typeof MutationForm>,
+  "onSuccess" | "onCancel" | "onSaveAndClose"
+> {
   data: ItemUpdateFormFragment$key;
 }
 

@@ -13,13 +13,14 @@ ENV NODE_ENV=production
 ENV WDP_APP=admin
 WORKDIR /app
 COPY scripts ./scripts
-COPY package.json yarn.lock* .yarnrc.yml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY packages/eslint/package.json ./packages/eslint/
 COPY packages/tsconfig/package.json ./packages/tsconfig/
 COPY packages/lib/package.json ./packages/lib/
 COPY packages/admin/package.json ./packages/admin/
 
-RUN --mount=type=cache,target=/root/.yarn YARN_CACHE_FOLDER=/root/.yarn yarn install
+# NODE_ENV is production here, but the build also needs the dev dependencies.
+RUN --mount=type=cache,target=/pnpm/store pnpm install --frozen-lockfile --prod=false --store-dir=/pnpm/store
 
 FROM base AS builder
 
@@ -27,7 +28,6 @@ WORKDIR /app
 
 ENV HOSTNAME="0.0.0.0"
 ENV NODE_ENV=production
-ENV NEXT_SHARP_PATH=/app/node_modules/sharp
 ENV NEXT_TELEMETRY_DISABLED=1
 ENV PORT=3000
 ENV WDP_APP=admin
@@ -47,18 +47,17 @@ ENV NEXT_PUBLIC_ADMIN_URL="NP--ADMIN--URL"
 ENV NEXT_PUBLIC_API_URL="NP--API--URL"
 ENV NEXT_PUBLIC_TUS_URL="NP--TUS--URL"
 
-COPY --from=deps /app/.yarn ./.yarn
 COPY --from=deps /app/packages ./packages
 COPY --from=deps /app/node_modules ./node_modules
 COPY LICENSE LICENSE
-COPY package.json yarn.lock* .yarnrc.yml ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY scripts ./scripts
 COPY packages/eslint ./packages/eslint
 COPY packages/tsconfig ./packages/tsconfig
 COPY packages/lib ./packages/lib
 COPY packages/admin ./packages/admin
 
-RUN --mount=type=cache,target=/app/packages/admin/.next/cache yarn build:admin
+RUN --mount=type=cache,target=/app/packages/admin/.next/cache pnpm build:admin
 
 COPY docker/entrypoint.sh /app/entrypoint.sh
 
@@ -68,4 +67,4 @@ ENTRYPOINT ["/app/entrypoint.sh"]
 
 EXPOSE 3000
 
-CMD ["yarn", "start:admin"]
+CMD ["pnpm", "start:admin"]

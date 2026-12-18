@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<16f8ed7c9f9f5b8af6d678c917ebe775>>
+ * @generated SignedSource<<0ccaba40d5b38778830b9075974c8cec>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserUpdateDrawerQuery$variables = {
   userSlug: string;

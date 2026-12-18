@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<6cd95612804fb1ed9d03929ba1d26617>>
+ * @generated SignedSource<<d9a4d7bf02ae35d31c4ca467752b8e82>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type UserGrantCommunityAccessFormFragment$data = {
   readonly " $fragmentSpreads": FragmentRefs<"CommunitySelectFragment">;

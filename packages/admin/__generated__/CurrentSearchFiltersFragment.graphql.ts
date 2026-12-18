@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<3490fe43d6b2b2fed790b0cc16da1da2>>
+ * @generated SignedSource<<ebbf789d612767f9bfb24752f492464c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CurrentSearchFiltersFragment$data = {
   readonly coreProperties: ReadonlyArray<{

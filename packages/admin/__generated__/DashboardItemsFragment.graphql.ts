@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4bfdff8755d51b54409c60bd7c9ae8da>>
+ * @generated SignedSource<<452d325b141357199d5469f25e322c0c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type DashboardItemsFragment$data = {
   readonly viewer: {

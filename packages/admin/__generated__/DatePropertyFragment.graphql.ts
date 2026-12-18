@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<1d1ba25c1175b890735623ddb610234f>>
+ * @generated SignedSource<<b775c1b5f8b0d67691871f345a839291>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type DatePropertyFragment$data = {
   readonly date: string | null | undefined;

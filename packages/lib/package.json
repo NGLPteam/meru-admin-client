@@ -35,9 +35,9 @@
     "lodash": "*",
     "next": "*",
     "react": "*",
-    "react-confirm": "*",
     "react-dom": "*",
     "react-error-boundary": "*",
+    "react-i18next": "*",
     "react-relay": "*",
     "react-relay-network-modern": "*",
     "react-relay-network-modern-ssr": "*",
@@ -51,8 +51,10 @@
     "typescript": "*"
   },
   "devDependencies": {
-    "concurrently": "^8.2.2",
-    "depcheck": "^1.4.7",
-    "eslint": "^8.57.0"
+    "@wdp/eslint": "workspace:^",
+    "@wdp/tsconfig": "workspace:^",
+    "concurrently": "catalog:",
+    "depcheck": "catalog:",
+    "eslint": "catalog:"
   }
 }

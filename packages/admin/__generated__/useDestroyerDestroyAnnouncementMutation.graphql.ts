@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<4843847b9aa82975fd55400a31f29ef2>>
+ * @generated SignedSource<<ba7fe2a3fbec93e0a273a015ab2a56ef>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Mutation } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type DestroyAnnouncementInput = {
   announcementId: string;

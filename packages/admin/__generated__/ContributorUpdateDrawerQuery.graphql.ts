@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<7d53031c52ac8dbb9cdcf63e7ece9877>>
+ * @generated SignedSource<<502de1074c049d17bb78729490603460>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { ConcreteRequest, Query } from 'relay-runtime';
+import { ConcreteRequest } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type ContributorUpdateDrawerQuery$variables = {
   contributorSlug: string;

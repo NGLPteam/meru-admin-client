@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<e1a324e373bb5188f20ac51dba2f2bc4>>
+ * @generated SignedSource<<f7554f363265ec81f90d747c8e5cd5f7>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { InlineFragment, ReaderInlineDataFragment } from 'relay-runtime';
+import { ReaderInlineDataFragment } from 'relay-runtime';
 import { FragmentRefs } from "relay-runtime";
 export type CommunityNameColumnFragment$data = {
   readonly name: string;

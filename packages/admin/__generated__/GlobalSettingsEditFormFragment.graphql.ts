@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<d4dfdfbfd47989e5a0834f9eb28559fd>>
+ * @generated SignedSource<<e252235b17b478f150b3156409b2db83>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -8,7 +8,7 @@
 /* eslint-disable */
 // @ts-nocheck
 
-import { Fragment, ReaderFragment } from 'relay-runtime';
+import { ReaderFragment } from 'relay-runtime';
 export type SiteLogoMode = "NONE" | "SANS_TEXT" | "WITH_TEXT" | "%future added value";
 import { FragmentRefs } from "relay-runtime";
 export type GlobalSettingsEditFormFragment$data = {

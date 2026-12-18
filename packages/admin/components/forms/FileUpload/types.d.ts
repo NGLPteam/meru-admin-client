@@ -1,4 +1,4 @@
-import type { MutableRefObject } from "react";
+import type { RefObject } from "react";
 import type { UploadResult } from "uppy/@core";
 import type { UploadedFileInput } from "types/graphql-schema";
 
@@ -15,7 +15,7 @@ type Action =
 
 export type ActiveUpload = Promise<UploadResult<AssetMeta>>;
 
-export type ActiveUploadRef = MutableRefObject<ActiveUpload>;
+export type ActiveUploadRef = RefObject<ActiveUpload>;
 
 export type AssetMeta = Record<string, unknown>;
 
