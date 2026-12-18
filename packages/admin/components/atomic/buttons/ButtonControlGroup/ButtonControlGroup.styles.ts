@@ -26,7 +26,7 @@ export const ButtonWrapper = styled.div<WrapperProps>`
       $breakpoint,
     )}
 
-    ${({ $grid }) =>
+  ${({ $grid }) =>
     $grid && `display: grid; grid-template-columns: repeat(2, 1fr);`}
 `;
 

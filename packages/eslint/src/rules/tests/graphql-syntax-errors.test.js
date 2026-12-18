@@ -5,18 +5,15 @@ const testGQLSyntax = ruleTester.run("graphql-syntax-errors", gqlSyntaxRule, {
   valid: [
     {
       filename: "path/to/Form.js",
-      code:
-        "const FormQuery = graphql(`query Form {...RentalItemUpdateFragment ...RSCFetchFragment}`);",
+      code: "const FormQuery = graphql(`query Form {...RentalItemUpdateFragment ...RSCFetchFragment}`);",
     },
     {
       filename: "path/to/Format.js",
-      code:
-        "const FormatFragment = graphql(`fragment FormatFragment on Format { slug title }`);",
+      code: "const FormatFragment = graphql(`fragment FormatFragment on Format { slug title }`);",
     },
     {
       filename: "path/to/Mutation.js",
-      code:
-        "const RentalItemUpdate = graphql(`mutation MutationRentalItemUpdate($input: UpdateRentalItemInput!) { updateRentalItem(input: $input) {...MutationFormFragment rentalItem { id title } }}`);",
+      code: "const RentalItemUpdate = graphql(`mutation MutationRentalItemUpdate($input: UpdateRentalItemInput!) { updateRentalItem(input: $input) {...MutationFormFragment rentalItem { id title } }}`);",
     },
   ],
   invalid: [
@@ -53,8 +50,7 @@ const testGQLSyntax = ruleTester.run("graphql-syntax-errors", gqlSyntaxRule, {
     },
     {
       filename: "path/to/TestComponent.js",
-      code:
-        "test;\ngraphql(`fragment TestComponentFragment on User { ${x} }`);",
+      code: "test;\ngraphql(`fragment TestComponentFragment on User { ${x} }`);",
       errors: [
         {
           message: "graphql templates do not support ${...} interpolations.",
@@ -62,8 +58,7 @@ const testGQLSyntax = ruleTester.run("graphql-syntax-errors", gqlSyntaxRule, {
       ],
     },
     {
-      code:
-        "graphql(`fragment TestFragment on User { id } fragment TestFragment2 on User { id }`);",
+      code: "graphql(`fragment TestFragment on User { id } fragment TestFragment2 on User { id }`);",
       errors: [
         {
           message: "graphql templates can only contain a single definition.",

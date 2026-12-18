@@ -89,7 +89,8 @@ export function aBaseInput() {
     padding: var(--input-padding);
     color: var(--color-base);
     text-align: var(--input-text-align, left);
-    transition: var(--background-transition), var(--color-transition),
+    transition:
+      var(--background-transition), var(--color-transition),
       var(--border-transition), var(--opacity-transition);
 
     &:focus,
@@ -141,19 +142,22 @@ export function aButton(secondary?: boolean) {
     --button-focus-color: var(--brand50);
     --button-disabled-opacity: 0.35;
 
-    ${secondary &&
-    css`
-      --button-background-color: var(--button-background);
-      --button-text-color: var(--accent-color);
-      --button-hover-color: var(--brand20);
-      --button-focus-color: var(--brand20);
-      --button-disabled-opacity: 0.4;
-    `}
+    ${
+      secondary &&
+      css`
+        --button-background-color: var(--button-background);
+        --button-text-color: var(--accent-color);
+        --button-hover-color: var(--brand20);
+        --button-focus-color: var(--brand20);
+        --button-disabled-opacity: 0.4;
+      `
+    }
 
     border: 1px solid transparent;
     background-color: var(--button-background-color);
     color: var(--button-text-color);
-    transition: var(--color-transition), var(--border-transition),
+    transition:
+      var(--color-transition), var(--border-transition),
       var(--background-transition), var(--opacity-transition);
 
     &:hover {
