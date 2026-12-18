@@ -1,6 +1,6 @@
 # The Node version in the FROM line below is managed from mise.toml by
 # mise/tasks/sync-tool-versions. Change it there, not here.
-FROM node:24.22.3-trixie-slim AS base
+FROM node:24.24.0-trixie-slim AS base
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends nano && \
@@ -33,7 +33,9 @@ ENV PORT=3000
 ENV WDP_APP=admin
 
 # COMMON ENVS
+# x-release-please-start-version
 ENV NEXT_PUBLIC_VERSION="1.0.0"
+# x-release-please-end
 ENV NEXT_PUBLIC_ORDER_PATH_OPTIONS="props.volume.sortable_number,props.sortable_number,props.id"
 
 # SCRAMBLED RUNTIME ENVS
