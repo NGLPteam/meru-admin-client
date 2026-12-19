@@ -38,6 +38,3 @@ npm-debug.log*
 .eslintcache
 
 tsconfig.tsbuildinfo
-
-# Turbo
-.turbo
