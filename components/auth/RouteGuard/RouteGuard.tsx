@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useSignInOut } from "@wdp/lib/api/hooks/useIsAuthenticated";
+import { useSignInOut } from "lib/api/hooks/useIsAuthenticated";
 import { useRouter } from "next/router";
 import { useIsAuthorized } from "hooks";
 import { useViewerContext } from "contexts";

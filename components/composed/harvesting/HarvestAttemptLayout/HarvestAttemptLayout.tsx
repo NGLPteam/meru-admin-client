@@ -1,7 +1,7 @@
 import { graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
 import startCase from "lodash/startCase";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import { useChildRouteLinks, useMaybeFragment, useRouteSlug } from "hooks";
 import { PageHeader, BackToAll } from "components/layout";
 import { ButtonControlRoute, ButtonControlGroup } from "components/atomic";

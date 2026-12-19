@@ -1,6 +1,6 @@
 import React, { createContext } from "react";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import {
   GlobalContextFragment$data,
   GlobalContextFragment$key,

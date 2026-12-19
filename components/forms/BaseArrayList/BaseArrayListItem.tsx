@@ -1,6 +1,6 @@
 import React, { forwardRef, Ref } from "react";
 import { Portal } from "reakit/Portal";
-import { useIsMounted } from "@wdp/lib/hooks";
+import { useIsMounted } from "lib/hooks";
 import { IconFactory } from "components/factories";
 import * as Styled from "./BaseArrayList.styles";
 

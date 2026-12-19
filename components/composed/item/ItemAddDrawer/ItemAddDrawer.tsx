@@ -1,7 +1,7 @@
 import * as React from "react";
 import { graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import Drawer from "components/layout/Drawer";
 import ItemAddForm from "components/composed/item/ItemAddForm";
 import type { ItemAddDrawerQuery as Query } from "@/relay/ItemAddDrawerQuery.graphql";

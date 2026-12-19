@@ -1,4 +1,4 @@
-/packages/*/__generated__/**/* binary
-/packages/*/__schema__/**/* binary
-/packages/*/schema.graphql binary
-/packages/*/types/graphql-schema.d.ts binary
+/__generated__/**/* binary
+/__schema__/**/* binary
+/schema.graphql binary
+/types/graphql-schema.d.ts binary

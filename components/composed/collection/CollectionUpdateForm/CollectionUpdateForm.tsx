@@ -1,7 +1,7 @@
 import { GraphQLTaggedNode, readInlineData } from "relay-runtime";
 import { useFragment, graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { getDateOnly } from "@wdp/lib/helpers";
+import { getDateOnly } from "lib/helpers";
 import pick from "lodash/pick";
 import MutationForm, {
   useRenderForm,

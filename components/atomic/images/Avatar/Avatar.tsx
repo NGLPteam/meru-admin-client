@@ -1,5 +1,5 @@
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { IconFactory } from "components/factories";
 import { AvatarFragment$key } from "@/relay/AvatarFragment.graphql";
 import Image from "../Image";

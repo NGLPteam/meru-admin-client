@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import EntityAnnouncementsList from "components/composed/announcements/EntityAnnouncementsList";
 import type { announcementsManageSlugItemsPagesQuery as Query } from "@/relay/announcementsManageSlugItemsPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function ItemAnnouncements({ queryRef }: Props) {
   const { item } = usePreloadedQuery<Query>(query, queryRef);

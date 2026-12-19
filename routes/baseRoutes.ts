@@ -1,4 +1,4 @@
-import type { BaseRoute } from "@wdp/lib/routes";
+import type { BaseRoute } from "lib/routes";
 
 export const baseRoutes: BaseRoute[] = [
   {

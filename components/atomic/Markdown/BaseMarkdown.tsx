@@ -1,6 +1,6 @@
 import ReactMarkdown from "react-markdown";
 import rehypeRaw from "rehype-raw";
-import { useIsMounted } from "@wdp/lib/hooks";
+import { useIsMounted } from "lib/hooks";
 import { ErrorBoundary } from "react-error-boundary";
 import { MessageBlock } from "components/atomic";
 

@@ -1,5 +1,5 @@
 import { usePreloadedQuery, graphql, PreloadedQuery } from "react-relay";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import { useBaseListQueryVars } from "hooks";
 import { LoadingPage } from "components/atomic/loading";
 import CommunityList from "components/composed/community/CommunityList";

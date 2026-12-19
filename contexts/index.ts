@@ -1,8 +1,8 @@
-export { QueryStateContext } from "@wdp/lib/api/contexts";
+export { QueryStateContext } from "lib/api/contexts";
 export {
   default as PageContext,
   PageContextProvider,
-} from "@wdp/lib/api/contexts/PageContext";
+} from "lib/api/contexts/PageContext";
 export { default as AppContextProvider } from "./AppContextProvider";
 export {
   default as ViewerContext,

@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { graphql } from "react-relay";
 import appData from "fixtures/app.data";
 import { InstallationLogo } from "components/global";

@@ -1,6 +1,6 @@
 import { graphql, useFragment } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { useLatestPresentValue } from "@wdp/lib/hooks";
+import { useLatestPresentValue } from "lib/hooks";
 import ModelListPage from "components/composed/model/ModelListPage";
 import { useDestroyer, useDrawerHelper, useSearchQueryVars } from "hooks";
 import ModelColumns from "components/composed/model/ModelColumns";

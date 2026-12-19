@@ -1,6 +1,6 @@
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { useTranslation } from "react-i18next";
 import { PrecisionDateFragment$key } from "@/relay/PrecisionDateFragment.graphql";
 import type { DatePrecision } from "types/graphql-schema";

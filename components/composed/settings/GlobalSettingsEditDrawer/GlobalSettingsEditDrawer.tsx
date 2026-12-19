@@ -5,7 +5,7 @@ import GlobalSettingsEditForm from "components/composed/settings/GlobalSettingsE
 import Drawer from "components/layout/Drawer";
 import DrawerActions from "components/layout/Drawer/DrawerActions";
 import ClearInstanceCache from "components/atomic/buttons/ButtonControl/patterns/ButtonControlClearInstanceCache";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import { useViewerContext } from "contexts";
 import type { GlobalSettingsEditDrawerQuery as Query } from "__generated__/GlobalSettingsEditDrawerQuery.graphql";
 import type { DialogProps } from "reakit/Dialog";

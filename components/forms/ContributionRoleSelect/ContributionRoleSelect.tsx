@@ -1,6 +1,6 @@
 import { forwardRef, Ref, useMemo } from "react";
 import { graphql } from "react-relay";
-import { useAuthenticatedQuery } from "@wdp/lib/api/hooks";
+import { useAuthenticatedQuery } from "lib/api/hooks";
 import Select from "components/forms/Select";
 import { ContributionRoleSelectQuery as Query } from "@/relay/ContributionRoleSelectQuery.graphql";
 import type { ControlledVocabularyItemSet } from "types/controlled-vocabulary-item-sets";

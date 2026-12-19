@@ -1,5 +1,5 @@
 import { useRouter } from "next/router";
-import routeQueryArrayToString from "@wdp/lib/routes/helpers/routeQueryArrayToString";
+import routeQueryArrayToString from "lib/routes/helpers/routeQueryArrayToString";
 
 export default function useRouteSlug(): string | undefined | null {
   const router = useRouter();

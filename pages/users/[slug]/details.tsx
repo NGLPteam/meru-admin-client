@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import UserUpdateForm from "components/composed/user/UserUpdateForm";
 import type { detailsManageSlugUsersPagesQuery as Query } from "@/relay/detailsManageSlugUsersPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function UserDetails({ queryRef }: Props) {
   const { user } = usePreloadedQuery<Query>(query, queryRef);

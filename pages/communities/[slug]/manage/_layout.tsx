@@ -6,7 +6,7 @@ import {
   useLazyLoadQuery,
 } from "react-relay";
 import { OperationType } from "relay-runtime";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import { LoadingPage, LoadingCircle } from "components/atomic";
 import { useRouteSlug, useBaseListQueryVars, useSearchQueryVars } from "hooks";
 import ErrorPage from "next/error";

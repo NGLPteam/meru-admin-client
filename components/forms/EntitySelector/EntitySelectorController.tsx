@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { graphql } from "react-relay";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import { LoadingCircle } from "components/atomic";
 import { EntitySelectorControllerCommunitiesQuery as Query } from "@/relay/EntitySelectorControllerCommunitiesQuery.graphql";
 import {

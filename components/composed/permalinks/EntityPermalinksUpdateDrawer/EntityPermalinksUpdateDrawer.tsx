@@ -4,7 +4,7 @@ import { useDestroyer, useDrawerHelper } from "hooks";
 import EntityPermalinksUpdateForm from "components/composed/permalinks/EntityPermalinksUpdateForm";
 import Drawer from "components/layout/Drawer";
 import DrawerActions from "components/layout/Drawer/DrawerActions";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import type { DialogProps } from "reakit/Dialog";
 import type {
   EntityPermalinksUpdateDrawerQuery as Query,

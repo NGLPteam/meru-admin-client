@@ -1,8 +1,5 @@
 import { useEffect, useState } from "react";
-import {
-  normalizeRouteQueryArray,
-  routeQueryArrayToString,
-} from "@wdp/lib/routes";
+import { normalizeRouteQueryArray, routeQueryArrayToString } from "lib/routes";
 import { useRouter } from "next/router";
 import { getPredicates } from "helpers/search";
 import { EntityOrder, SearchPredicateInput } from "types/graphql-schema";

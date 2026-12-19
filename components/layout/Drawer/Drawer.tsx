@@ -5,7 +5,7 @@ import { useQueryStateContext } from "hooks";
 import LoadingCircle from "components/atomic/loading/LoadingCircle";
 import usePreventBodyScroll from "components/layout/Modal/hooks/usePreventBodyScroll";
 import * as Styled from "./Drawer.styles";
-import type { BaseRoute } from "@wdp/lib/routes";
+import type { BaseRoute } from "lib/routes";
 import type { DialogProps } from "reakit/Dialog";
 
 /**

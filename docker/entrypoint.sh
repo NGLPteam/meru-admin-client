@@ -12,7 +12,7 @@ unscramble_env() {
 
   echo "value: ${!actual}"
 
-  find /app/packages/admin/.next \( -type d -name .git -prune \) -o -type f -print0 | xargs -0 sed -i "s|${scrambled}|${!actual}|g"
+  find /app/.next \( -type d -name .git -prune \) -o -type f -print0 | xargs -0 sed -i "s|${scrambled}|${!actual}|g"
 }
 
 echo "Unscrambling runtime env vars"

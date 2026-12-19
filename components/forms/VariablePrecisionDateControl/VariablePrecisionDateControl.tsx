@@ -1,6 +1,6 @@
 import { graphql } from "react-relay";
 import { Controller, useFormContext } from "react-hook-form";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { Forms } from "components/api/MutationForm";
 import type { VariablePrecisionDateControlFragment$key } from "@/relay/VariablePrecisionDateControlFragment.graphql";
 

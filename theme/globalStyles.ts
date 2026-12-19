@@ -1,5 +1,5 @@
 import { createGlobalStyle } from "styled-components";
-import { baseResets } from "@wdp/lib/theme";
+import { baseResets } from "lib/theme";
 import baseFonts from "./base/fonts";
 import baseRoot from "./base/root";
 import baseTypography from "./base/typography";

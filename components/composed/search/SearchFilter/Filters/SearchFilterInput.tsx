@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { graphql, useFragment } from "react-relay";
 import { useFormContext } from "react-hook-form";
-import { getFilterInputLabel, getFilterInputType } from "@wdp/lib/search";
+import { getFilterInputLabel, getFilterInputType } from "lib/search";
 import { Input } from "components/forms";
 import {
   SearchFilterInputFragment$key,

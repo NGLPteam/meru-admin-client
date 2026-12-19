@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { pxToRem } from "@wdp/lib/theme/functions";
+import { pxToRem } from "lib/theme/functions";
 import { spin } from "theme/base/animations";
 
 const CIRCLE_SIZE = pxToRem(80);

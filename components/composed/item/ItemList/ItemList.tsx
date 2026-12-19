@@ -1,5 +1,5 @@
 import { graphql, useFragment } from "react-relay";
-import { useLatestPresentValue } from "@wdp/lib/hooks";
+import { useLatestPresentValue } from "lib/hooks";
 import { useDestroyer, useDrawerHelper, useSearchQueryVars } from "hooks";
 import { ALL_VIEW_OPTIONS } from "utils/view-options";
 import ModelListPage from "components/composed/model/ModelListPage";

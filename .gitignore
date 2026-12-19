@@ -4,15 +4,15 @@ node_modules
 .pnp.*
 
 # testing
-/packages/admin/coverage
+/coverage
 
 # next.js
-/packages/admin/.next/
-/packages/admin/out
-/packages/admin/next-env.d.ts
+/.next/
+/out
+/next-env.d.ts
 
 # production
-/packages/admin/build
+/build
 
 # misc
 .DS_Store

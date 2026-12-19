@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import EntityHarvestRecordsList from "components/composed/harvesting/EntityHarvestRecordsList";
 import type { recordsItemQuery as Query } from "@/relay/recordsItemQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function ItemRecords({ queryRef }: Props) {
   const { item } = usePreloadedQuery<Query>(query, queryRef);

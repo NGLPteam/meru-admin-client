@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import EntityOrderingList from "components/composed/ordering/EntityOrderingList";
 import type { orderManageSlugOrderingsPagesQuery as Query } from "@/relay/orderManageSlugOrderingsPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CollectionOrder({ queryRef }: Props) {
   const { collection } = usePreloadedQuery<Query>(query, queryRef);

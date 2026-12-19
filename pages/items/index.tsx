@@ -1,6 +1,6 @@
 import { usePreloadedQuery, graphql, PreloadedQuery } from "react-relay";
 import { useSearchQueryVars, useBaseListQueryVars } from "hooks";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import ItemList from "components/composed/item/ItemList";
 import { LoadingPage } from "components/atomic";
 import HtmlHead from "components/global/HtmlHead";

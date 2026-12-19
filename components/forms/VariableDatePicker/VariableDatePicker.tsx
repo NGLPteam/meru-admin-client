@@ -6,7 +6,7 @@ import {
   getMonth,
   getDay,
   dateLeadingZero,
-} from "@wdp/lib/helpers/dates";
+} from "lib/helpers/dates";
 import Input from "components/forms/Input";
 import Fieldset from "components/forms/Fieldset";
 import * as Styled from "./VariableDatePicker.styles";

@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import RoleAccessList from "components/composed/role/RoleAccessList";
 import type { membersManageSlugCommunitiesPagesQuery as Query } from "@/relay/membersManageSlugCommunitiesPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CommunityMembers({ queryRef }: Props) {
   const { community } = usePreloadedQuery<Query>(query, queryRef);

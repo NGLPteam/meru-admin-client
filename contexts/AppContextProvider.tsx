@@ -1,7 +1,7 @@
 /** This context is for wrapping all app wide contexts */
 
 import { graphql } from "react-relay";
-import { useAuthenticatedQuery } from "@wdp/lib/api/hooks";
+import { useAuthenticatedQuery } from "lib/api/hooks";
 import {
   PageContextProvider,
   ViewerContextProvider,

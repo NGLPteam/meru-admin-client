@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { graphql } from "react-relay";
 import { useDrawerHelper } from "hooks";
 import { Drawer } from "components/layout";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import ContributionCreateForm from "../ContributionCreateForm";
 import type { ItemContributionCreateDrawerQuery as Query } from "__generated__/ItemContributionCreateDrawerQuery.graphql";
 import type { DialogProps } from "reakit/Dialog";

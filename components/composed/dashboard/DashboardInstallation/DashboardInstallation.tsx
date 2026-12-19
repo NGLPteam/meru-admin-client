@@ -1,4 +1,4 @@
-import { formatNumberToString } from "@wdp/lib/helpers";
+import { formatNumberToString } from "lib/helpers";
 import { useTranslation } from "react-i18next";
 import { graphql, useFragment } from "react-relay";
 import { ContentHeader } from "components/layout";

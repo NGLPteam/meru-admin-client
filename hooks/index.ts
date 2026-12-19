@@ -3,14 +3,14 @@ export {
   usePageContext,
   useQueryStateContext,
   useIsAuthenticated,
-} from "@wdp/lib/api/hooks";
-export { useSignInOut } from "@wdp/lib/api/hooks/useIsAuthenticated";
+} from "lib/api/hooks";
+export { useSignInOut } from "lib/api/hooks/useIsAuthenticated";
 export { default as useRouteSlug } from "./useRouteSlug";
 export { default as useBreadcrumbs } from "./useBreadcrumbs";
 export { default as useBaseListQueryVars } from "./useBaseListQueryVars";
 export { default as useHasRole } from "./useHasRole";
-export { default as useLatest } from "@wdp/lib/hooks/useLatest";
-export { default as usePrevious } from "@wdp/lib/hooks/usePrevious";
+export { default as useLatest } from "lib/hooks/useLatest";
+export { default as usePrevious } from "lib/hooks/usePrevious";
 export { default as useLatestPresentValue } from "./useLatestPresentValue";
 export { default as useMustBeAuthenticated } from "./useMustBeAuthenticated";
 export { default as useLockBodyScroll } from "./useLockBodyScroll";

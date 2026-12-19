@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import HarvestMetadataMappingCreateForm from "components/composed/harvesting/HarvestMetadataMappingCreateForm";
 import { LoadingPage, LoadingCircle } from "components/atomic/loading";
 import { PageHeader, BackToAll } from "components/layout";

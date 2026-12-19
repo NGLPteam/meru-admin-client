@@ -1,14 +1,14 @@
 import React, { useMemo } from "react";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { graphql } from "react-relay";
 import uniqBy from "lodash/uniqBy";
 import flatMap from "lodash/flatMap";
 import { useTranslation } from "react-i18next";
-import { filterSearchableProperties } from "@wdp/lib/search";
-import { removeEmptyKeys } from "@wdp/lib/helpers";
+import { filterSearchableProperties } from "lib/search";
+import { removeEmptyKeys } from "lib/helpers";
 import { useRouter } from "next/router";
 import omitBy from "lodash/omitBy";
-import { normalizeRouteQueryArray } from "@wdp/lib/routes";
+import { normalizeRouteQueryArray } from "lib/routes";
 import { Grid } from "components/forms";
 import { NullForm } from "components/api";
 import {

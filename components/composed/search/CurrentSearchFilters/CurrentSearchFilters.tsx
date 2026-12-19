@@ -2,10 +2,10 @@ import React, { useMemo } from "react";
 import flatMap from "lodash/flatMap";
 import uniqBy from "lodash/uniqBy";
 import { useRouter } from "next/router";
-import { filterSearchableProperties } from "@wdp/lib/search";
+import { filterSearchableProperties } from "lib/search";
 import { useTranslation } from "react-i18next";
 import { graphql, useFragment } from "react-relay";
-import { normalizeRouteQueryArray } from "@wdp/lib/routes";
+import { normalizeRouteQueryArray } from "lib/routes";
 import { ButtonControl } from "components/atomic";
 import {
   CurrentSearchFiltersFragment$data,

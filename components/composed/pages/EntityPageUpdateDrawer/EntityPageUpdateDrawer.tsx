@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { graphql } from "react-relay";
 import EntityPageUpdateForm from "components/composed/pages/EntityPageUpdateForm";
 import Drawer from "components/layout/Drawer";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import type { DialogProps } from "reakit/Dialog";
 
 import type { EntityPageUpdateDrawerQuery as Query } from "__generated__/EntityPageUpdateDrawerQuery.graphql";

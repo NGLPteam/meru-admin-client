@@ -1,6 +1,6 @@
 import { graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { Drawer } from "components/layout";
 import { SearchFilterDrawerFragment$key } from "@/relay/SearchFilterDrawerFragment.graphql";
 import SearchFilterForm from "../SearchFilterForm";

@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import RoleAccessList from "components/composed/role/RoleAccessList";
 import type { accessManageSlugItemsPagesQuery as Query } from "@/relay/accessManageSlugItemsPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function ItemAccess({ queryRef }: Props) {
   const { item } = usePreloadedQuery<Query>(query, queryRef);

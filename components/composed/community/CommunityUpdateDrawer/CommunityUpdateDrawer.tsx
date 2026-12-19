@@ -3,7 +3,7 @@ import { graphql } from "react-relay";
 import { useDrawerHelper, useDestroyer } from "hooks";
 import { useViewerContext } from "contexts";
 import { RouteHelper } from "routes";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import Drawer from "components/layout/Drawer";
 import DrawerActions from "components/layout/Drawer/DrawerActions";
 import CommunityUpdateForm from "components/composed/community/CommunityUpdateForm";

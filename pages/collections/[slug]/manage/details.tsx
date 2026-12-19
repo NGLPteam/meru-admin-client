@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import CollectionUpdateForm from "components/composed/collection/CollectionUpdateForm";
 import type { detailsManageSlugCollectionsPagesQuery as Query } from "@/relay/detailsManageSlugCollectionsPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CollectionDetails({ queryRef }: Props) {
   const { collection } = usePreloadedQuery<Query>(query, queryRef);

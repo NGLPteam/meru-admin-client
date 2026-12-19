@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import UserCollectionsList from "components/composed/user/UserCollectionsList";
 import type { collectionsManageSlugUsersPagesQuery as Query } from "@/relay/collectionsManageSlugUsersPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function UserCollections({ queryRef }: Props) {
   const { user } = usePreloadedQuery<Query>(query, queryRef);

@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import ItemList from "components/composed/item/ItemList";
 import Layout from "./_layout";
 import type { itemsSlugCollectionsPagesQuery as Query } from "__generated__/itemsSlugCollectionsPagesQuery.graphql";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CollectionChildItems({ queryRef }: Props) {
   const { collection } = usePreloadedQuery<Query>(query, queryRef);

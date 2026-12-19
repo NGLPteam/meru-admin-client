@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import { useIsAuthenticated, useSearchQueryVars } from "hooks";
 import SearchLayout from "components/composed/search/SearchLayout";
 import { query } from "components/composed/search/SearchLayout/SearchLayout";

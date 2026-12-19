@@ -1,6 +1,6 @@
 import React, { useMemo } from "react";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { useGlobalContext } from "contexts";
 import { ProviderBarFragment$key } from "@/relay/ProviderBarFragment.graphql";
 import * as Styled from "./ProviderBar.styles";

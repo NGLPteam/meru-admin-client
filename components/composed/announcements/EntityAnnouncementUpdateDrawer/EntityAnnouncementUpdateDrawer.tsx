@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import { graphql } from "react-relay";
 import EntityAnnouncementUpdateForm from "components/composed/announcements/EntityAnnouncementUpdateForm";
 import Drawer from "components/layout/Drawer";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import EntityAnnouncementDrawerActions from "./EntityAnnouncementDrawerActions";
 import type { DialogProps } from "reakit/Dialog";
 

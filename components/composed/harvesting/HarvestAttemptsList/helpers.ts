@@ -1,4 +1,4 @@
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import type { HarvestAttemptNode } from "./HarvestAttemptsList";
 
 export const getDateDisplay = (row: HarvestAttemptNode) => {

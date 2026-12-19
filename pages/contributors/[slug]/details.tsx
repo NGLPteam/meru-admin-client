@@ -1,7 +1,7 @@
 import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import ContributorUpdateForm from "components/composed/contributor/ContributorUpdateForm";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 import type { detailsSlugContributorsPagesQuery as Query } from "__generated__/detailsSlugContributorsPagesQuery.graphql";
 
 function ContributorDetails({ queryRef }: Props) {

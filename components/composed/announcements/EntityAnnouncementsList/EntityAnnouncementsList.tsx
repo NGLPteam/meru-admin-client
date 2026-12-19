@@ -1,6 +1,6 @@
 import { graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import { useDestroyer, useDrawerHelper, useMaybeFragment } from "hooks";
 import ModelListPage from "components/composed/model/ModelListPage";
 import ModelColumns from "components/composed/model/ModelColumns";

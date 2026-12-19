@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import HarvestMappingEditForm from "components/composed/harvesting/HarvestMappingEditForm";
 import type { detailsHarvestMappingQuery as Query } from "@/relay/detailsHarvestMappingQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function HarvestMappingDetails({ queryRef }: Props) {
   const { harvestMapping } = usePreloadedQuery<Query>(query, queryRef);

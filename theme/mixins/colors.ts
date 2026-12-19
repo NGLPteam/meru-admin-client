@@ -1,1 +1,1 @@
-export { hexToHSLA } from "@wdp/lib/theme/functions";
+export { hexToHSLA } from "lib/theme/functions";

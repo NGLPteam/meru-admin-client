@@ -3,7 +3,7 @@ import { useRouteSlug } from "hooks";
 import HarvestRecordsList from "components/composed/harvesting/HarvestRecordsList";
 import type { recordsHarvestAttemptQuery as Query } from "@/relay/recordsHarvestAttemptQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function HarvestAttemptRecords({ queryRef }: Props) {
   const { harvestAttempt } = usePreloadedQuery<Query>(query, queryRef);

@@ -1,5 +1,5 @@
 import { PreloadedQuery } from "react-relay";
-import { QueryLoaderWrapper } from "@wdp/lib/api/components";
+import { QueryLoaderWrapper } from "lib/api/components";
 import {
   useBaseListQueryVars,
   useIsAuthenticated,

@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import CommunityUpdateForm from "components/composed/community/CommunityUpdateForm";
 import type { detailsManageSlugCommunitiesPagesQuery as Query } from "@/relay/detailsManageSlugCommunitiesPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CommunityDetails({ queryRef }: Props) {
   const { community } = usePreloadedQuery<Query>(query, queryRef);

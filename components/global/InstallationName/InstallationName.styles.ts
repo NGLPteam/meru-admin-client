@@ -1,5 +1,5 @@
 import styled from "styled-components";
-import { pxToRem } from "@wdp/lib/theme/functions";
+import { pxToRem } from "lib/theme/functions";
 import { aLink } from "theme/mixins/appearance";
 
 export const Link = styled.a`

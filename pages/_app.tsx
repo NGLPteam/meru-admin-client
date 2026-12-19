@@ -3,19 +3,19 @@ import Head from "next/head";
 import { SSRKeycloakProvider, SSRCookies } from "@react-keycloak/ssr";
 import { RecordMap } from "relay-runtime/lib/store/RelayStoreTypes";
 import { useRouter } from "next/router";
-import { KeycloakRelayProvider, keycloakConfig } from "@wdp/lib/keycloak";
+import { KeycloakRelayProvider, keycloakConfig } from "lib/keycloak";
 import {
   parseCookies,
   useRemoveServerInjectedCSS,
   useDeserializeRecords,
-} from "@wdp/lib/app";
+} from "lib/app";
 import { AppContextProvider } from "contexts";
 import GlobalStyles from "theme";
 import { AppBody, DrawerController } from "components/global";
 import { RouteHelper } from "routes";
 import { Toast, LoadingPage } from "components/atomic";
 import { updateI18n } from "../i18n";
-import type { Page } from "@wdp/lib/types/page";
+import type { Page } from "lib/types/page";
 import type { KeycloakInitOptions } from "keycloak-js";
 import type { AppProps, AppContext } from "next/app";
 

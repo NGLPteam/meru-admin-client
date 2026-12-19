@@ -1,1 +1,1 @@
-export { pxToRem } from "@wdp/lib/theme/functions";
+export { pxToRem } from "lib/theme/functions";

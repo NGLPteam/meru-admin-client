@@ -5,7 +5,7 @@ import MutationForm, {
   Forms,
 } from "components/api/MutationForm";
 import MockInput from "components/forms/MockInput";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import { useTranslation } from "react-i18next";
 import EntitySelectorDisclosure from "components/forms/EntitySelector/EntitySelectorDisclosure";
 import ExtractionMappingTemplateInput from "components/forms/ExtractionMappingTemplateInput";

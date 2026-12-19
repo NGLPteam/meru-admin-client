@@ -6,7 +6,7 @@ import {
   useLazyLoadQuery,
 } from "react-relay";
 import { OperationType } from "relay-runtime";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import { LoadingPage } from "components/atomic";
 import { useRouteSlug, useBaseListQueryVars } from "hooks";
 import ContributorLayout from "components/composed/contributor/ContributorLayout";

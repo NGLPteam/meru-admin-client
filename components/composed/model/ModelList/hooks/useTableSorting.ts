@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
-import { useQueryVariablesContext } from "@wdp/lib/api/hooks";
+import { useQueryVariablesContext } from "lib/api/hooks";
 import { useRouter } from "next/router";
 import get from "lodash/get";
 import { mapSortBy, reverseMapSortBy, Orders } from "../helpers/mapSortBy";

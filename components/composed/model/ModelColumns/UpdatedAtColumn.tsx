@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import { UpdatableNode, PartialColumnish } from "./types";
 import { getAccessorProps } from "./helpers";
 import type { ColumnDef } from "@tanstack/react-table";

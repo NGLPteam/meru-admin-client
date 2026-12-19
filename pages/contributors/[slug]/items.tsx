@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import ItemContributionList from "components/composed/contribution/ItemContributionList";
 import type { itemsSlugContributorsPagesQuery as Query } from "@/relay/itemsSlugContributorsPagesQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function ContributorItemContributions({ queryRef }: Props) {
   const { contributor } = usePreloadedQuery<Query>(query, queryRef);

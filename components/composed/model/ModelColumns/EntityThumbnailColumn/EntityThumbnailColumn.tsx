@@ -1,6 +1,6 @@
 import { graphql, readInlineData } from "relay-runtime";
 import { useTranslation } from "react-i18next";
-import CoverPlaceholder from "@wdp/lib/atomic/CoverPlaceholder";
+import CoverPlaceholder from "lib/atomic/CoverPlaceholder";
 import { ImageLink } from "components/atomic";
 import { EntityThumbnailColumnFragment$key } from "@/relay/EntityThumbnailColumnFragment.graphql";
 import { PartialColumnish, Node } from "../types";

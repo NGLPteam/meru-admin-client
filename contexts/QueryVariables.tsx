@@ -5,7 +5,7 @@ import {
   SimpleOrder,
   ContributorOrder,
 } from "types/graphql-schema";
-import { QueryVariablesContextProvider as Provider } from "@wdp/lib/api/contexts";
+import { QueryVariablesContextProvider as Provider } from "lib/api/contexts";
 
 type Order = EntityOrder & ContributorOrder & SimpleOrder;
 

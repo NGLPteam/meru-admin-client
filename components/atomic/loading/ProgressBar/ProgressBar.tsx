@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import isNumber from "lodash/isNumber";
-import { useAutoProgress } from "@wdp/lib/hooks";
+import { useAutoProgress } from "lib/hooks";
 import * as Styled from "./ProgressBar.styles";
 
 /* Exported progress bar - determines if bar should show and if auto progress should be used */

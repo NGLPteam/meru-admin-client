@@ -1,4 +1,4 @@
-import { encodeSvg } from "@wdp/lib/helpers";
+import { encodeSvg } from "lib/helpers";
 import Props from "./iconType";
 
 export function encodedIconClose(props: Props): string {

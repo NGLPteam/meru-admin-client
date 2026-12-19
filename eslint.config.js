@@ -1,4 +1,4 @@
-const config = require("@wdp/eslint");
+const config = require("./lib/lint/config");
 
 module.exports = [
   ...config,

@@ -1,3 +1,3 @@
 export { RouteHelper } from "./RouteHelper";
 export { baseRoutes } from "./baseRoutes";
-export { routeQueryArrayToString } from "@wdp/lib/routes";
+export { routeQueryArrayToString } from "lib/routes";

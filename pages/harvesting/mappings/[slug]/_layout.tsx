@@ -7,7 +7,7 @@ import {
 } from "react-relay";
 import { OperationType } from "relay-runtime";
 import { useSearchParams } from "next/navigation";
-import { QueryTransitionWrapper } from "@wdp/lib/api/components";
+import { QueryTransitionWrapper } from "lib/api/components";
 import { ModelListProps } from "components/composed/model/ModelList";
 import { useRouteSlug, useBaseListQueryVars } from "hooks";
 import HarvestMappingLayout from "components/composed/harvesting/HarvestMappingLayout";

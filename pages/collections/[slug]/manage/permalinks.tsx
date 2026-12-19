@@ -2,7 +2,7 @@ import { graphql, usePreloadedQuery, PreloadedQuery } from "react-relay";
 import EntityPermalinksList from "components/composed/permalinks/EntityPermalinksList";
 import type { permalinksManageSlugCollectionPermalinksQuery as Query } from "@/relay/permalinksManageSlugCollectionPermalinksQuery.graphql";
 import Layout from "./_layout";
-import type { GetLayout } from "@wdp/lib/types/page";
+import type { GetLayout } from "lib/types/page";
 
 function CollectionPermalinks({ queryRef }: Props) {
   const { collection } = usePreloadedQuery<Query>(query, queryRef);

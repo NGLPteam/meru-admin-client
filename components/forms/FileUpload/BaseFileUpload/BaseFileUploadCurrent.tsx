@@ -1,4 +1,4 @@
-import { FileIconFactory } from "@wdp/lib/factories";
+import { FileIconFactory } from "lib/factories";
 import { useTranslation } from "react-i18next";
 import { AssetKind } from "types/graphql-schema";
 import * as Styled from "./BaseFileUpload.styles";

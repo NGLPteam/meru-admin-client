@@ -1,5 +1,5 @@
 import times from "lodash/times";
-import { useBoundingBox } from "@wdp/lib/hooks";
+import { useBoundingBox } from "lib/hooks";
 import { LoadingSkeleton } from "components/atomic";
 import * as Styled from "./Grid.styles";
 import GridItem from "./GridItem";

@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { graphql } from "react-relay";
 import Link from "next/link";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { useGlobalContext } from "contexts";
 import { Image } from "components/atomic";
 import { InstallationLogoFragment$key } from "@/relay/InstallationLogoFragment.graphql";

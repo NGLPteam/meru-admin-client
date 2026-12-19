@@ -1,7 +1,7 @@
 import { graphql } from "react-relay";
 import { useTranslation } from "react-i18next";
 import { useDrawerHelper } from "hooks";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import Drawer from "components/layout/Drawer";
 import FileEditForm from "../FileEditForm";
 import type { DialogProps } from "reakit/Dialog";

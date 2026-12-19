@@ -1,4 +1,4 @@
-import { pxToRem } from "@wdp/lib/theme/functions";
+import { pxToRem } from "lib/theme/functions";
 import styled from "styled-components";
 import { noInsetSupport } from "theme/mixins/base";
 

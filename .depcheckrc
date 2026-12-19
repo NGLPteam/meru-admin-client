@@ -16,7 +16,6 @@ ignores: [
    "__generated__",
    "fixtures",
    "utils",
-
-   "@wdp/eslint"
+   "lib"
 
 ]

@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { graphql, useFragment } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import capitalize from "lodash/capitalize";
 import { ContentHeader } from "components/layout";
 import ModelList from "components/composed/model/ModelList";

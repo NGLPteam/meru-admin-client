@@ -1,5 +1,5 @@
 import React, { useMemo } from "react";
-import useMaybeFragment from "@wdp/lib/api/hooks/useMaybeFragment";
+import useMaybeFragment from "lib/api/hooks/useMaybeFragment";
 import { graphql } from "react-relay";
 import { MessageBlock } from "components/atomic";
 import { useGlobalContext } from "contexts";

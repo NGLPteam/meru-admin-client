@@ -1,4 +1,4 @@
-import { Page } from "@wdp/lib/types/page";
+import { Page } from "lib/types/page";
 import { ErrorMessage } from "components/atomic";
 import HtmlHead from "components/global/HtmlHead";
 

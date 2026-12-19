@@ -12,7 +12,7 @@ import RelayServerSSR from "react-relay-network-modern-ssr/lib/server";
 import { RecordMap } from "relay-runtime/lib/store/RelayStoreTypes";
 import { ServerStyleSheet, StyleSheetManager } from "styled-components";
 
-import { initialEnvironment } from "@wdp/lib/app";
+import { initialEnvironment } from "lib/app";
 import AppBody from "components/global/AppBody";
 
 const FONTS = [

@@ -1,6 +1,6 @@
 import React, { createContext, useMemo } from "react";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { ViewerContextFragment$key } from "@/relay/ViewerContextFragment.graphql";
 import { AvatarFragment$key } from "@/relay/AvatarFragment.graphql";
 

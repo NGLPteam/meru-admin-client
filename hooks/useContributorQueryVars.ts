@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { routeQueryArrayToString } from "@wdp/lib/routes";
+import { routeQueryArrayToString } from "lib/routes";
 import { useRouter } from "next/router";
 import { ContributorOrder } from "types/graphql-schema";
 

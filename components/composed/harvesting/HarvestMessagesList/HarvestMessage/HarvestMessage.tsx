@@ -1,6 +1,6 @@
 import { graphql, useFragment } from "react-relay";
 import { useTranslation } from "react-i18next";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import NamedLink from "components/atomic/links/NamedLink";
 import type { HarvestMessageFragment$key } from "@/relay/HarvestMessageFragment.graphql";
 import * as Styled from "./HarvestMessage.styles";

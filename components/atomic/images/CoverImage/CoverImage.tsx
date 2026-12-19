@@ -1,5 +1,5 @@
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { CoverImageFragment$key } from "@/relay/CoverImageFragment.graphql";
 import Image from "../Image";
 

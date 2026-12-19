@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { ButtonControlRoute, ButtonControlConfirm } from "components/atomic";
 import { useDestroyer } from "hooks";
-import type { BaseRoute } from "@wdp/lib/routes";
+import type { BaseRoute } from "lib/routes";
 
 type LinkProps = React.ComponentProps<typeof ButtonControlRoute>;
 

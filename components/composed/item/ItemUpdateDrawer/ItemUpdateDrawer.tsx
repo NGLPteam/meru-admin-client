@@ -4,7 +4,7 @@ import Drawer from "components/layout/Drawer";
 import { RouteHelper } from "routes";
 import { useDrawerHelper, useDestroyer } from "hooks";
 import { useViewerContext } from "contexts";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import DrawerActions from "components/layout/Drawer/DrawerActions";
 import ItemUpdateForm from "components/composed/item/ItemUpdateForm";
 import EntityPurgeModal from "components/composed/entity/EntityPurgeModal";

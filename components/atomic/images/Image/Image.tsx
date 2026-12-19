@@ -1,6 +1,6 @@
 import * as React from "react";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { ImageFragment$key } from "@/relay/ImageFragment.graphql";
 import * as Styled from "./Image.styles";
 

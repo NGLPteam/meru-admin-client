@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { graphql } from "react-relay";
-import { useMaybeFragment } from "@wdp/lib/api/hooks";
+import { useMaybeFragment } from "lib/api/hooks";
 import { useViewerContext } from "contexts";
 import { useChildRouteLinksFragment$key } from "@/relay/useChildRouteLinksFragment.graphql";
 import { RouteHelper } from "../routes";

@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { graphql } from "react-relay";
 import { useDestroyer, useDrawerHelper } from "hooks";
-import { LazyLoadQueryWrapper } from "@wdp/lib/api/components";
+import { LazyLoadQueryWrapper } from "lib/api/components";
 import Drawer from "components/layout/Drawer";
 import DrawerActions from "components/layout/Drawer/DrawerActions";
 import ContributionUpdateForm from "components/composed/contribution/ContributionUpdateForm";

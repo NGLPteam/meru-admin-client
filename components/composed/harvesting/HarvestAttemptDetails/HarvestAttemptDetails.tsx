@@ -1,7 +1,7 @@
 import { useFragment, graphql } from "react-relay";
 import dynamic from "next/dynamic";
 import { Forms } from "components/api/MutationForm";
-import { formatDate } from "@wdp/lib/helpers";
+import { formatDate } from "lib/helpers";
 import MockInput from "components/forms/MockInput";
 import { FormFieldSkeleton } from "components/atomic/loading";
 import type { HarvestAttemptDetailsFragment$key } from "@/relay/HarvestAttemptDetailsFragment.graphql";
