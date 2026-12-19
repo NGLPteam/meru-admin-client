@@ -8,9 +8,5 @@ module.exports = {
     "**/relay.config.js",
     "**/.graphqlrc.ts",
     "**/graphql-schema.d.ts",
-    "**/.stylelintrc.js",
-    "**/*.xml.ts",
-    "**/tailwind.config.js",
-    "**/postcss.config.js",
   ],
 };

@@ -1,7 +1,7 @@
 {
-  "name": "wdp",
+  "name": "meru-admin-client",
   "version": "1.0.0",
-  "description": "NGLP Web Delivery Platform client application",
+  "description": "Meru admin client application",
   "main": "index.js",
   "engines": {
     "node": "24.x"
@@ -9,11 +9,8 @@
   "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "pnpm --filter @wdp/admin dev",
-    "build": "scripts/do.sh build",
-    "build:ci": "pnpm build:admin",
-    "build:admin": "pnpm --filter @wdp/admin build",
-    "start": "scripts/do.sh start",
-    "start:admin": "pnpm --filter @wdp/admin exec next start -p ${PORT:-3000}",
+    "build": "pnpm --filter @wdp/admin build",
+    "start": "pnpm --filter @wdp/admin exec next start -p ${PORT:-3000}",
     "lint": "concurrently -c \"auto\" \"pnpm:lint:*\"",
     "lint:admin": "pnpm --filter @wdp/admin lint",
     "lint:lib": "pnpm --filter @wdp/lib lint",
@@ -30,20 +27,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nglpteam/wdp-client.git"
+    "url": "git+https://github.com/NGLPteam/meru-admin-client.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/nglpteam/wdp-client/issues"
+    "url": "https://github.com/NGLPteam/meru-admin-client/issues"
   },
-  "homepage": "https://github.com/nglpteam/wdp-client#readme",
+  "homepage": "https://github.com/NGLPteam/meru-admin-client#readme",
   "devDependencies": {
     "concurrently": "catalog:",
-    "oxfmt": "catalog:",
-    "turbo": "^2.5.3"
-  },
-  "dependencies": {
-    "react-hook-form": "^7.93.0"
+    "oxfmt": "catalog:"
   }
 }
