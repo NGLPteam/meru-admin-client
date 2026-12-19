@@ -9,7 +9,7 @@
       "changelog-path": "CHANGELOG.md",
       "extra-files": [
         { "type": "generic", "path": "Dockerfile" },
-        { "type": "generic", "path": "packages/admin/.env" }
+        { "type": "generic", "path": ".env" }
       ],
       "changelog-sections": [
         { "type": "feat", "section": "Features" },

@@ -1,0 +1,10 @@
+import { pxToRem } from "lib/theme/functions";
+import styled from "styled-components";
+
+export const CheckboxesWrapper = styled.div`
+  margin-top: ${pxToRem(8)};
+
+  > * + * {
+    margin-top: ${pxToRem(16)};
+  }
+`;

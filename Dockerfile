@@ -12,10 +12,6 @@ FROM base AS deps
 ENV NODE_ENV=production
 WORKDIR /app
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-COPY packages/eslint/package.json ./packages/eslint/
-COPY packages/tsconfig/package.json ./packages/tsconfig/
-COPY packages/lib/package.json ./packages/lib/
-COPY packages/admin/package.json ./packages/admin/
 
 # NODE_ENV is production here, but the build also needs the dev dependencies.
 RUN --mount=type=cache,target=/pnpm/store pnpm install --frozen-lockfile --prod=false --store-dir=/pnpm/store
@@ -42,16 +38,10 @@ ENV NEXT_PUBLIC_FE_URL="NP--FE--URL"
 ENV NEXT_PUBLIC_API_URL="NP--API--URL"
 ENV NEXT_PUBLIC_TUS_URL="NP--TUS--URL"
 
-COPY --from=deps /app/packages ./packages
 COPY --from=deps /app/node_modules ./node_modules
-COPY LICENSE LICENSE
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
-COPY packages/eslint ./packages/eslint
-COPY packages/tsconfig ./packages/tsconfig
-COPY packages/lib ./packages/lib
-COPY packages/admin ./packages/admin
+COPY . ./
 
-RUN --mount=type=cache,target=/app/packages/admin/.next/cache pnpm build
+RUN --mount=type=cache,target=/app/.next/cache pnpm build
 
 COPY docker/entrypoint.sh /app/entrypoint.sh
 
