@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/NGLPteam/meru-admin-client/compare/v1.0.1...v1.0.2) (2026-12-29)
+
+
+### CI
+
+* skip CI, vercel deploys for release-please PRs ([950f389](https://github.com/NGLPteam/meru-admin-client/commit/950f389476aabe1399806c00bb622c20f1b8b968))
+* skip formatting of release-please manifest ([6e5472f](https://github.com/NGLPteam/meru-admin-client/commit/6e5472fd0be0afc05bd25fa33d136dc4425a5f51))
+
 ## [1.0.1](https://github.com/NGLPteam/meru-admin-client/compare/v1.0.0...v1.0.1) (2026-12-29)
 
 
