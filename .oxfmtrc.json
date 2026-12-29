@@ -8,6 +8,7 @@
     "**/schema.graphql",
     "**/types/graphql-schema.d.ts",
     "CHANGELOG.md",
+    ".release-please-manifest.json",
     "pnpm-lock.yaml"
   ]
 }
