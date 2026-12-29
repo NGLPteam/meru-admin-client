@@ -1,0 +1,18 @@
+# Changelog
+
+## [1.0.1](https://github.com/NGLPteam/meru-admin-client/compare/v1.0.0...v1.0.1) (2026-12-29)
+
+
+### CI
+
+* build docker image from the release-please workflow ([149f9e3](https://github.com/NGLPteam/meru-admin-client/commit/149f9e33f431af4b6cf2373aaf88936c6ff11564))
+* validate PR titles against conventional commits ([61a5446](https://github.com/NGLPteam/meru-admin-client/commit/61a544621601c631ada872980dc3b02999ac12d7))
+
+
+### Chores
+
+* configure release please and dependabot ([412e78a](https://github.com/NGLPteam/meru-admin-client/commit/412e78a89682271efc53df682ead1fd0db371ad5))
+* **deps:** add mise; do minor node & yarn upgrades ([dd9be4c](https://github.com/NGLPteam/meru-admin-client/commit/dd9be4c15bcb093fb4abb9a4f114c9e3fa2542a6))
+* **deps:** bump action dependencies ([9a869f7](https://github.com/NGLPteam/meru-admin-client/commit/9a869f7a2781b70db9f9c7803300f8ec706694fa))
+* **deps:** upgrade to React 19 and Next 16, switch to pnpm and oxfmt ([cf530cc](https://github.com/NGLPteam/meru-admin-client/commit/cf530cc56854fd69d804726367cdcb70e3fbec3f))
+* update API schema ([3a24d86](https://github.com/NGLPteam/meru-admin-client/commit/3a24d86640cedcf13019113a44d0dfec1a6f03b4))
