@@ -41,9 +41,9 @@
   "devDependencies": {
     "concurrently": "catalog:",
     "oxfmt": "catalog:",
-    "turbo": "^2.5.3"
+    "turbo": "^2.11.17"
   },
   "dependencies": {
-    "react-hook-form": "^7.93.0"
+    "react-hook-form": "^7.94.0"
   }
 }
