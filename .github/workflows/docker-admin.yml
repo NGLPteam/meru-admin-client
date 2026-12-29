@@ -1,10 +1,21 @@
 name: "Build & Push Docker (meru-admin)"
 
+# Called by release-please.yml on every push to main, so that a single build
+# can carry both the `latest` tag and, when a release was cut, the `release` tag.
+# workflow_dispatch allows rebuilding and pushing the image by hand.
 on:
-  push:
-    branches:
-      - main
-      - release
+  workflow_call:
+    inputs:
+      release:
+        description: "Whether this push created a release; adds the `release` tag."
+        type: boolean
+        default: false
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Also tag the image `release`"
+        type: boolean
+        default: false
 
 jobs:
   deploy:
@@ -20,7 +31,7 @@ jobs:
             registry.digitalocean.com/meru/meru-admin
           tags: |-
             type=raw,value=latest,enable={{is_default_branch}}
-            type=raw,value=release,enable=${{ github.ref == 'refs/heads/release' }}
+            type=raw,value=release,enable=${{ inputs.release }}
           labels: |-
             service=meru-admin
       - name: Set up Docker Buildx
