@@ -12,6 +12,8 @@ permissions: {}
 
 jobs:
   semantic-title:
+    # release-please generates its own conventional title for release PRs.
+    if: ${{ !startsWith(github.head_ref, 'release-please--') }}
     runs-on: ubuntu-latest
     permissions:
       pull-requests: read

@@ -8,8 +8,13 @@ on:
     branches:
       - main
 
+# Jobs are skipped on release-please PRs (head branch `release-please--*`).
+# Those PRs only bump the version and update the changelog, so there is
+# nothing to check. `github.head_ref` is empty on push events, so pushes to
+# main still run every job.
 jobs:
   lint-js:
+    if: ${{ !startsWith(github.head_ref, 'release-please--') }}
     runs-on: ubuntu-latest
     name: Lint Javascript
 
@@ -29,6 +34,7 @@ jobs:
         run: pnpm format:check
 
   build:
+    if: ${{ !startsWith(github.head_ref, 'release-please--') }}
     runs-on: ubuntu-latest
     name: "Ensure build completes"
     steps:
