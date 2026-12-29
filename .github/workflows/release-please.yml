@@ -1,8 +1,11 @@
 name: release-please
 
+# workflow_dispatch allows forcing a reconcile run (e.g. to refresh a stale
+# release PR) without an empty commit.
 on:
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -11,8 +14,21 @@ permissions:
 jobs:
   release-please:
     runs-on: ubuntu-latest
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
     steps:
       - uses: googleapis/release-please-action@v5
+        id: release
         with:
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
+
+  # Every push to main builds `latest`. Merging a release-please PR also tags
+  # the same image `release`.
+  docker:
+    needs: release-please
+    if: ${{ !cancelled() }}
+    uses: ./.github/workflows/docker-admin.yml
+    with:
+      release: ${{ needs.release-please.outputs.release_created == 'true' }}
+    secrets: inherit
