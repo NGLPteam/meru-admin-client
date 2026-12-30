@@ -31,7 +31,7 @@ ENV PORT=3000
 
 # COMMON ENVS
 # x-release-please-start-version
-ENV NEXT_PUBLIC_VERSION="1.0.2"
+ENV NEXT_PUBLIC_VERSION="1.0.3"
 # x-release-please-end
 
 # SCRAMBLED RUNTIME ENVS
