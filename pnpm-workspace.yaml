@@ -23,4 +23,4 @@ catalog:
   depcheck: ^1.4.7
   eslint: ^8.57.0
   graphql: ^16.8.1
-  oxfmt: ^0.83.0
+  oxfmt: ^0.84.0
