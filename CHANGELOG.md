@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/NGLPteam/meru-admin-client/compare/v1.0.2...v1.0.3) (2026-12-30)
+
+
+### Chores
+
+* remove monorepo leftovers ([6623a70](https://github.com/NGLPteam/meru-admin-client/commit/6623a70978c5d72ac21c02daf64f85817d2da2fc))
+
 ## [1.0.2](https://github.com/NGLPteam/meru-admin-client/compare/v1.0.1...v1.0.2) (2026-12-29)
 
 
