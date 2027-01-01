@@ -333,14 +333,14 @@ importers:
         specifier: ^9.1.0
         version: 9.1.0(@types/react@19.3.4)(react@19.3.1)(supports-color@8.1.1)
       react-relay:
-        specifier: ^20.1.1
-        version: 20.1.1(react@19.3.1)
+        specifier: ^21.0.1
+        version: 21.0.1(react@19.3.1)
       react-relay-network-modern:
         specifier: ^6.2.2
         version: 6.2.2(relay-runtime@20.1.1)
       react-relay-network-modern-ssr:
         specifier: ^1.4.0
-        version: 1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@20.1.1(react@19.3.1))
+        version: 1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@21.0.1(react@19.3.1))
       reakit:
         specifier: ^1.3.11
         version: 1.3.11(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -566,13 +566,13 @@ importers:
         version: 16.6.6(i18next@25.10.10(typescript@6.0.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       react-relay:
         specifier: '*'
-        version: 20.1.1(react@19.3.1)
+        version: 21.0.1(react@19.3.1)
       react-relay-network-modern:
         specifier: '*'
         version: 6.2.2(relay-runtime@20.1.1)
       react-relay-network-modern-ssr:
         specifier: '*'
-        version: 1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@20.1.1(react@19.3.1))
+        version: 1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@21.0.1(react@19.3.1))
       regenerator-runtime:
         specifier: '*'
         version: 0.14.1
@@ -4129,8 +4129,8 @@ packages:
     peerDependencies:
       relay-runtime: '>=1.4.0'
 
-  react-relay@20.1.1:
-    resolution: {integrity: sha512-pwl7wHHXCOx32dOg4TVNkhVojgGVvOBMo9pcMGeM1BIFYvmwGauKTtBB+qr5buXHGooCL8TXjMVg+ZLizIsbeQ==}
+  react-relay@21.0.1:
+    resolution: {integrity: sha512-08BBmpdolP8vslClnszG+g4vkcbVHvaoR0BDHyhicwpCfbtnVGe73/MfPja/xj30eLWSP5WPYNqZupTdEPZvtw==}
     peerDependencies:
       react: ^16.9.0 || ^17 || ^18 || ^19
 
@@ -4207,6 +4207,9 @@ packages:
 
   relay-runtime@20.1.1:
     resolution: {integrity: sha512-N98ZkkyuIHdXmHaPuljihM1QbFYXATF0gxA0CESFphszsQzXs9A/zZloVfzdOI/xg3B3CfM/5nozvIoeTDIcfw==}
+
+  relay-runtime@21.0.1:
+    resolution: {integrity: sha512-OS+We56sp6gkGVEcce9VCNOeg/sMbxT9unEoerQPgNAICHowSWrXNc6LJxF2OqjypxYF7kaLDSPPiaPii2Pw1g==}
 
   relay-test-utils@20.1.1:
     resolution: {integrity: sha512-9E6+smojY43XmBi7un5l+8xWpqq1AgJtNEJZHDOLbdF8NIOzxI1n/HF2zZeGbqVQWjpvl/EyqegL6LLrIIJpcA==}
@@ -9136,10 +9139,10 @@ snapshots:
       '@types/react': 19.3.4
       redux: 5.0.1
 
-  react-relay-network-modern-ssr@1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@20.1.1(react@19.3.1)):
+  react-relay-network-modern-ssr@1.4.0(graphql@16.8.1)(react-relay-network-modern@6.2.2(relay-runtime@20.1.1))(react-relay@21.0.1(react@19.3.1)):
     dependencies:
       graphql: 16.8.1
-      react-relay: 20.1.1(react@19.3.1)
+      react-relay: 21.0.1(react@19.3.1)
       react-relay-network-modern: 6.2.2(relay-runtime@20.1.1)
 
   react-relay-network-modern@6.2.2(relay-runtime@20.1.1):
@@ -9149,14 +9152,14 @@ snapshots:
       extract-files: 9.0.0
       relay-runtime: 20.1.1
 
-  react-relay@20.1.1(react@19.3.1):
+  react-relay@21.0.1(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.20
       fbjs: 3.0.4
       invariant: 2.2.4
       nullthrows: 1.1.1
       react: 19.3.1
-      relay-runtime: 20.1.1
+      relay-runtime: 21.0.1
     transitivePeerDependencies:
       - encoding
 
@@ -9251,6 +9254,14 @@ snapshots:
       - encoding
 
   relay-runtime@20.1.1:
+    dependencies:
+      '@babel/runtime': 7.29.20
+      fbjs: 3.0.4
+      invariant: 2.2.4
+    transitivePeerDependencies:
+      - encoding
+
+  relay-runtime@21.0.1:
     dependencies:
       '@babel/runtime': 7.29.20
       fbjs: 3.0.4
